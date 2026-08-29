@@ -1,0 +1,780 @@
+<?xml version="1.0" ?>
+<OBIEE_WEB_CATALOG name="ACME Enterprise Web Catalog" disclaimer="Synthetic RPD fixture used because Oracle RPD creation tooling is not available in this environment." label="DEMO / SYNTHETIC — NOT PRODUCTION DATA">
+  <Folders>
+    <Folder path="/shared" name="shared" id="FOLD_1"/>
+    <Folder path="/shared/Sales" name="Sales" id="FOLD_2"/>
+    <Folder path="/shared/Finance" name="Finance" id="FOLD_3"/>
+    <Folder path="/shared/Customer" name="Customer" id="FOLD_4"/>
+    <Folder path="/shared/Supply Chain" name="Supply Chain" id="FOLD_5"/>
+    <Folder path="/shared/HR" name="HR" id="FOLD_6"/>
+    <Folder path="/shared/Executive" name="Executive" id="FOLD_7"/>
+    <Folder path="/shared/Archive" name="Archive" id="FOLD_8"/>
+    <Folder path="/shared/Sandbox" name="Sandbox" id="FOLD_9"/>
+    <Folder path="/shared/Finance/Subfolder_1" name="Subfolder_1" id="FOLD_10"/>
+    <Folder path="/shared/Customer/Subfolder_2" name="Subfolder_2" id="FOLD_11"/>
+    <Folder path="/shared/Supply Chain/Subfolder_3" name="Subfolder_3" id="FOLD_12"/>
+    <Folder path="/shared/HR/Subfolder_4" name="Subfolder_4" id="FOLD_13"/>
+    <Folder path="/shared/Sales/Subfolder_5" name="Subfolder_5" id="FOLD_14"/>
+    <Folder path="/shared/Finance/Subfolder_6" name="Subfolder_6" id="FOLD_15"/>
+    <Folder path="/shared/Customer/Subfolder_7" name="Subfolder_7" id="FOLD_16"/>
+    <Folder path="/shared/Supply Chain/Subfolder_8" name="Subfolder_8" id="FOLD_17"/>
+    <Folder path="/shared/HR/Subfolder_9" name="Subfolder_9" id="FOLD_18"/>
+    <Folder path="/shared/Sales/Subfolder_10" name="Subfolder_10" id="FOLD_19"/>
+    <Folder path="/shared/Finance/Subfolder_11" name="Subfolder_11" id="FOLD_20"/>
+    <Folder path="/shared/Customer/Subfolder_12" name="Subfolder_12" id="FOLD_21"/>
+    <Folder path="/shared/Supply Chain/Subfolder_13" name="Subfolder_13" id="FOLD_22"/>
+    <Folder path="/shared/HR/Subfolder_14" name="Subfolder_14" id="FOLD_23"/>
+    <Folder path="/shared/Sales/Subfolder_15" name="Subfolder_15" id="FOLD_24"/>
+    <Folder path="/shared/Finance/Subfolder_16" name="Subfolder_16" id="FOLD_25"/>
+    <Folder path="/shared/Customer/Subfolder_17" name="Subfolder_17" id="FOLD_26"/>
+    <Folder path="/shared/Supply Chain/Subfolder_18" name="Subfolder_18" id="FOLD_27"/>
+    <Folder path="/shared/HR/Subfolder_19" name="Subfolder_19" id="FOLD_28"/>
+    <Folder path="/shared/Sales/Subfolder_20" name="Subfolder_20" id="FOLD_29"/>
+    <Folder path="/shared/Finance/Subfolder_21" name="Subfolder_21" id="FOLD_30"/>
+    <Folder path="/shared/Customer/Subfolder_22" name="Subfolder_22" id="FOLD_31"/>
+    <Folder path="/shared/Supply Chain/Subfolder_23" name="Subfolder_23" id="FOLD_32"/>
+    <Folder path="/shared/HR/Subfolder_24" name="Subfolder_24" id="FOLD_33"/>
+    <Folder path="/shared/Sales/Subfolder_25" name="Subfolder_25" id="FOLD_34"/>
+    <Folder path="/shared/Finance/Subfolder_26" name="Subfolder_26" id="FOLD_35"/>
+    <Folder path="/shared/Customer/Subfolder_27" name="Subfolder_27" id="FOLD_36"/>
+    <Folder path="/shared/Supply Chain/Subfolder_28" name="Subfolder_28" id="FOLD_37"/>
+    <Folder path="/shared/HR/Subfolder_29" name="Subfolder_29" id="FOLD_38"/>
+    <Folder path="/shared/Sales/Subfolder_30" name="Subfolder_30" id="FOLD_39"/>
+    <Folder path="/shared/Finance/Subfolder_31" name="Subfolder_31" id="FOLD_40"/>
+    <Folder path="/shared/Customer/Subfolder_32" name="Subfolder_32" id="FOLD_41"/>
+    <Folder path="/shared/Supply Chain/Subfolder_33" name="Subfolder_33" id="FOLD_42"/>
+    <Folder path="/shared/HR/Subfolder_34" name="Subfolder_34" id="FOLD_43"/>
+    <Folder path="/shared/Sales/Subfolder_35" name="Subfolder_35" id="FOLD_44"/>
+    <Folder path="/shared/Finance/Subfolder_36" name="Subfolder_36" id="FOLD_45"/>
+    <Folder path="/shared/Customer/Subfolder_37" name="Subfolder_37" id="FOLD_46"/>
+    <Folder path="/shared/Supply Chain/Subfolder_38" name="Subfolder_38" id="FOLD_47"/>
+    <Folder path="/shared/HR/Subfolder_39" name="Subfolder_39" id="FOLD_48"/>
+    <Folder path="/shared/Sales/Subfolder_40" name="Subfolder_40" id="FOLD_49"/>
+    <Folder path="/shared/Finance/Subfolder_41" name="Subfolder_41" id="FOLD_50"/>
+    <Folder path="/shared/Customer/Subfolder_42" name="Subfolder_42" id="FOLD_51"/>
+    <Folder path="/shared/Supply Chain/Subfolder_43" name="Subfolder_43" id="FOLD_52"/>
+    <Folder path="/shared/HR/Subfolder_44" name="Subfolder_44" id="FOLD_53"/>
+  </Folders>
+  <Dashboards>
+    <Dashboard name="Sales Executive Dashboard" path="/shared/Sales/Sales Executive Dashboard" id="DASH_1">
+      <RefAnalysis analysis_id="ANALYSIS_1"/>
+      <RefAnalysis analysis_id="ANALYSIS_2"/>
+      <RefAnalysis analysis_id="ANALYSIS_3"/>
+      <RefAnalysis analysis_id="ANALYSIS_4"/>
+      <RefAnalysis analysis_id="ANALYSIS_5"/>
+    </Dashboard>
+    <Dashboard name="Regional Sales Dashboard" path="/shared/Sales/Regional Sales Dashboard" id="DASH_2">
+      <RefAnalysis analysis_id="ANALYSIS_6"/>
+      <RefAnalysis analysis_id="ANALYSIS_7"/>
+      <RefAnalysis analysis_id="ANALYSIS_8"/>
+    </Dashboard>
+    <Dashboard name="Product Performance Dashboard" path="/shared/Sales/Product Performance Dashboard" id="DASH_3">
+      <RefAnalysis analysis_id="ANALYSIS_9"/>
+      <RefAnalysis analysis_id="ANALYSIS_10"/>
+      <RefAnalysis analysis_id="ANALYSIS_11"/>
+    </Dashboard>
+    <Dashboard name="Finance Executive Dashboard" path="/shared/Finance/Finance Executive Dashboard" id="DASH_4">
+      <RefAnalysis analysis_id="ANALYSIS_12"/>
+      <RefAnalysis analysis_id="ANALYSIS_13"/>
+      <RefAnalysis analysis_id="ANALYSIS_14"/>
+    </Dashboard>
+    <Dashboard name="Profitability Dashboard" path="/shared/Finance/Profitability Dashboard" id="DASH_5">
+      <RefAnalysis analysis_id="ANALYSIS_15"/>
+      <RefAnalysis analysis_id="ANALYSIS_16"/>
+      <RefAnalysis analysis_id="ANALYSIS_17"/>
+    </Dashboard>
+    <Dashboard name="Customer 360 Dashboard" path="/shared/Customer/Customer 360 Dashboard" id="DASH_6">
+      <RefAnalysis analysis_id="ANALYSIS_18"/>
+      <RefAnalysis analysis_id="ANALYSIS_19"/>
+      <RefAnalysis analysis_id="ANALYSIS_20"/>
+    </Dashboard>
+    <Dashboard name="Customer Revenue Dashboard" path="/shared/Customer/Customer Revenue Dashboard" id="DASH_7">
+      <RefAnalysis analysis_id="ANALYSIS_21"/>
+      <RefAnalysis analysis_id="ANALYSIS_22"/>
+      <RefAnalysis analysis_id="ANALYSIS_23"/>
+    </Dashboard>
+    <Dashboard name="Inventory Dashboard" path="/shared/Supply Chain/Inventory Dashboard" id="DASH_8">
+      <RefAnalysis analysis_id="ANALYSIS_24"/>
+      <RefAnalysis analysis_id="ANALYSIS_25"/>
+      <RefAnalysis analysis_id="ANALYSIS_26"/>
+    </Dashboard>
+    <Dashboard name="Supplier Performance Dashboard" path="/shared/Supply Chain/Supplier Performance Dashboard" id="DASH_9">
+      <RefAnalysis analysis_id="ANALYSIS_27"/>
+      <RefAnalysis analysis_id="ANALYSIS_28"/>
+    </Dashboard>
+    <Dashboard name="Workforce Dashboard" path="/shared/HR/Workforce Dashboard" id="DASH_10">
+      <RefAnalysis analysis_id="ANALYSIS_29"/>
+      <RefAnalysis analysis_id="ANALYSIS_30"/>
+      <RefAnalysis analysis_id="ANALYSIS_31"/>
+    </Dashboard>
+    <Dashboard name="Executive KPI Summary" path="/shared/Executive/Executive KPI Summary" id="DASH_11">
+      <RefAnalysis analysis_id="ANALYSIS_32"/>
+      <RefAnalysis analysis_id="ANALYSIS_33"/>
+    </Dashboard>
+    <Dashboard name="Quarterly Operations Review" path="/shared/Executive/Quarterly Operations Review" id="DASH_12">
+      <RefAnalysis analysis_id="ANALYSIS_34"/>
+      <RefAnalysis analysis_id="ANALYSIS_35"/>
+    </Dashboard>
+    <Dashboard name="Sales Pipeline Forecast" path="/shared/Sales/Sales Pipeline Forecast" id="DASH_13">
+      <RefAnalysis analysis_id="ANALYSIS_36"/>
+      <RefAnalysis analysis_id="ANALYSIS_37"/>
+    </Dashboard>
+    <Dashboard name="Discounts &amp; Promotions Analysis" path="/shared/Sales/Discounts &amp; Promotions Analysis" id="DASH_14">
+      <RefAnalysis analysis_id="ANALYSIS_38"/>
+      <RefAnalysis analysis_id="ANALYSIS_39"/>
+    </Dashboard>
+    <Dashboard name="Cash Flow &amp; Receivables" path="/shared/Finance/Cash Flow &amp; Receivables" id="DASH_15">
+      <RefAnalysis analysis_id="ANALYSIS_40"/>
+      <RefAnalysis analysis_id="ANALYSIS_41"/>
+    </Dashboard>
+    <Dashboard name="Budget vs Actual Variance" path="/shared/Finance/Budget vs Actual Variance" id="DASH_16">
+      <RefAnalysis analysis_id="ANALYSIS_42"/>
+      <RefAnalysis analysis_id="ANALYSIS_43"/>
+    </Dashboard>
+    <Dashboard name="Customer Retention &amp; Cohorts" path="/shared/Customer/Customer Retention &amp; Cohorts" id="DASH_17">
+      <RefAnalysis analysis_id="ANALYSIS_44"/>
+      <RefAnalysis analysis_id="ANALYSIS_45"/>
+    </Dashboard>
+    <Dashboard name="Supplier Risk Overview" path="/shared/Supply Chain/Supplier Risk Overview" id="DASH_18">
+      <RefAnalysis analysis_id="ANALYSIS_46"/>
+      <RefAnalysis analysis_id="ANALYSIS_47"/>
+    </Dashboard>
+    <Dashboard name="Overtime &amp; Salary Trends" path="/shared/HR/Overtime &amp; Salary Trends" id="DASH_19">
+      <RefAnalysis analysis_id="ANALYSIS_48"/>
+      <RefAnalysis analysis_id="ANALYSIS_49"/>
+    </Dashboard>
+    <Dashboard name="Legacy Sales Report Archive" path="/shared/Archive/Legacy Sales Report Archive" id="DASH_20">
+      <RefAnalysis analysis_id="ANALYSIS_50"/>
+      <RefAnalysis analysis_id="ANALYSIS_51"/>
+    </Dashboard>
+  </Dashboards>
+  <Analyses>
+    <Analysis name="Revenue Trend" path="/shared/Sales/Revenue Trend" id="ANALYSIS_1" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Date ID&quot;" pc_id="PC_SALES_FACT_SALES_DATE_ID"/>
+    </Analysis>
+    <Analysis name="Regional Revenue" path="/shared/Sales/Regional Revenue" id="ANALYSIS_2" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Date ID&quot;" pc_id="PC_SALES_FACT_SALES_DATE_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Employee ID&quot;" pc_id="PC_SALES_FACT_SALES_EMPLOYEE_ID"/>
+    </Analysis>
+    <Analysis name="Top Products" path="/shared/Sales/Top Products" id="ANALYSIS_3" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+    </Analysis>
+    <Analysis name="Order Metrics" path="/shared/Sales/Order Metrics" id="ANALYSIS_4" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Date ID&quot;" pc_id="PC_SALES_FACT_SALES_DATE_ID"/>
+    </Analysis>
+    <Analysis name="Margin Analysis" path="/shared/Sales/Margin Analysis" id="ANALYSIS_5" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Date ID&quot;" pc_id="PC_SALES_FACT_SALES_DATE_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Employee ID&quot;" pc_id="PC_SALES_FACT_SALES_EMPLOYEE_ID"/>
+    </Analysis>
+    <Analysis name="Regional Performance" path="/shared/Sales/Regional Performance" id="ANALYSIS_6" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+    </Analysis>
+    <Analysis name="Sales Rep Leaderboard" path="/shared/Sales/Sales Rep Leaderboard" id="ANALYSIS_7" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Date ID&quot;" pc_id="PC_SALES_FACT_SALES_DATE_ID"/>
+    </Analysis>
+    <Analysis name="Territory Breakdown" path="/shared/Sales/Territory Breakdown" id="ANALYSIS_8" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Date ID&quot;" pc_id="PC_SALES_FACT_SALES_DATE_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Employee ID&quot;" pc_id="PC_SALES_FACT_SALES_EMPLOYEE_ID"/>
+    </Analysis>
+    <Analysis name="Top Products" path="/shared/Sales/Top Products" id="ANALYSIS_9" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+    </Analysis>
+    <Analysis name="Margin Analysis" path="/shared/Sales/Margin Analysis" id="ANALYSIS_10" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Date ID&quot;" pc_id="PC_SALES_FACT_SALES_DATE_ID"/>
+    </Analysis>
+    <Analysis name="Category Mix" path="/shared/Sales/Category Mix" id="ANALYSIS_11" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Date ID&quot;" pc_id="PC_SALES_FACT_SALES_DATE_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Employee ID&quot;" pc_id="PC_SALES_FACT_SALES_EMPLOYEE_ID"/>
+    </Analysis>
+    <Analysis name="P&amp;L Overview" path="/shared/Finance/P&amp;L Overview" id="ANALYSIS_12" subject_area="Finance">
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Account ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Date ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_DATE_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment Amount&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT"/>
+    </Analysis>
+    <Analysis name="GL Balance Trend" path="/shared/Finance/GL Balance Trend" id="ANALYSIS_13" subject_area="Finance">
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Account ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Date ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_DATE_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment Amount&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Discount Taken&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN"/>
+    </Analysis>
+    <Analysis name="Payment Aging" path="/shared/Finance/Payment Aging" id="ANALYSIS_14" subject_area="Finance">
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Account ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Date ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_DATE_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment Amount&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Discount Taken&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Late Fee Charged&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_LATE_FEE"/>
+    </Analysis>
+    <Analysis name="Margin Analysis" path="/shared/Finance/Margin Analysis" id="ANALYSIS_15" subject_area="Finance">
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Account ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Date ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_DATE_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment Amount&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT"/>
+    </Analysis>
+    <Analysis name="Product Profitability" path="/shared/Finance/Product Profitability" id="ANALYSIS_16" subject_area="Finance">
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Account ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Date ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_DATE_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment Amount&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Discount Taken&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN"/>
+    </Analysis>
+    <Analysis name="Cost Analysis" path="/shared/Finance/Cost Analysis" id="ANALYSIS_17" subject_area="Finance">
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Account ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Date ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_DATE_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment Amount&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Discount Taken&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Late Fee Charged&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_LATE_FEE"/>
+    </Analysis>
+    <Analysis name="Customer Revenue Analysis" path="/shared/Customer/Customer Revenue Analysis" id="ANALYSIS_18" subject_area="Customer">
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Metric ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Customer ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Date ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Lifetime Value&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL"/>
+    </Analysis>
+    <Analysis name="Customer Churn Risk" path="/shared/Customer/Customer Churn Risk" id="ANALYSIS_19" subject_area="Customer">
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Metric ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Customer ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Date ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Lifetime Value&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Support Tickets Count&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_TICKET_COUNT"/>
+    </Analysis>
+    <Analysis name="Support Satisfaction" path="/shared/Customer/Support Satisfaction" id="ANALYSIS_20" subject_area="Customer">
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Metric ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Customer ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Date ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Lifetime Value&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Support Tickets Count&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_TICKET_COUNT"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Satisfaction Score&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_CSAT_SCORE"/>
+    </Analysis>
+    <Analysis name="Customer Revenue Analysis" path="/shared/Customer/Customer Revenue Analysis" id="ANALYSIS_21" subject_area="Customer">
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Metric ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Customer ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Date ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Lifetime Value&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL"/>
+    </Analysis>
+    <Analysis name="Customer Lifetime Value" path="/shared/Customer/Customer Lifetime Value" id="ANALYSIS_22" subject_area="Customer">
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Metric ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Customer ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Date ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Lifetime Value&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Support Tickets Count&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_TICKET_COUNT"/>
+    </Analysis>
+    <Analysis name="Account Tier Breakdown" path="/shared/Customer/Account Tier Breakdown" id="ANALYSIS_23" subject_area="Customer">
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Metric ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Customer ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Date ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Lifetime Value&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Support Tickets Count&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_TICKET_COUNT"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Satisfaction Score&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_CSAT_SCORE"/>
+    </Analysis>
+    <Analysis name="Stock On Hand" path="/shared/Supply Chain/Stock On Hand" id="ANALYSIS_24" subject_area="Supply Chain">
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Inventory Snapshot ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Product ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Supplier ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Date ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID"/>
+    </Analysis>
+    <Analysis name="Inventory Valuation" path="/shared/Supply Chain/Inventory Valuation" id="ANALYSIS_25" subject_area="Supply Chain">
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Inventory Snapshot ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Product ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Supplier ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Date ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Quantity On Hand&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_HAND"/>
+    </Analysis>
+    <Analysis name="Stockout Risk" path="/shared/Supply Chain/Stockout Risk" id="ANALYSIS_26" subject_area="Supply Chain">
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Inventory Snapshot ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Product ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Supplier ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Date ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Quantity On Hand&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_HAND"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Quantity On Order&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_ORDER"/>
+    </Analysis>
+    <Analysis name="Supplier Rating Scorecard" path="/shared/Supply Chain/Supplier Rating Scorecard" id="ANALYSIS_27" subject_area="Supply Chain">
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Inventory Snapshot ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Product ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Supplier ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Date ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID"/>
+    </Analysis>
+    <Analysis name="Lead Time Analytics" path="/shared/Supply Chain/Lead Time Analytics" id="ANALYSIS_28" subject_area="Supply Chain">
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Inventory Snapshot ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Product ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Supplier ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Date ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Quantity On Hand&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_HAND"/>
+    </Analysis>
+    <Analysis name="Workforce Headcount" path="/shared/HR/Workforce Headcount" id="ANALYSIS_29" subject_area="Human Resources">
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Payroll ID&quot;" pc_id="PC_HR_FACT_PAYROLL_PAYROLL_ID"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Employee ID&quot;" pc_id="PC_HR_FACT_PAYROLL_EMPLOYEE_ID"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Date ID&quot;" pc_id="PC_HR_FACT_PAYROLL_DATE_ID"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Base Salary Amount&quot;" pc_id="PC_HR_FACT_PAYROLL_BASE_SALARY"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Bonus Amount&quot;" pc_id="PC_HR_FACT_PAYROLL_BONUS_AMT"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Overtime Hours&quot;" pc_id="PC_HR_FACT_PAYROLL_OT_HOURS"/>
+    </Analysis>
+    <Analysis name="Payroll Summary" path="/shared/HR/Payroll Summary" id="ANALYSIS_30" subject_area="Human Resources">
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Payroll ID&quot;" pc_id="PC_HR_FACT_PAYROLL_PAYROLL_ID"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Employee ID&quot;" pc_id="PC_HR_FACT_PAYROLL_EMPLOYEE_ID"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Date ID&quot;" pc_id="PC_HR_FACT_PAYROLL_DATE_ID"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Base Salary Amount&quot;" pc_id="PC_HR_FACT_PAYROLL_BASE_SALARY"/>
+    </Analysis>
+    <Analysis name="Tenure Distribution" path="/shared/HR/Tenure Distribution" id="ANALYSIS_31" subject_area="Human Resources">
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Payroll ID&quot;" pc_id="PC_HR_FACT_PAYROLL_PAYROLL_ID"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Employee ID&quot;" pc_id="PC_HR_FACT_PAYROLL_EMPLOYEE_ID"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Date ID&quot;" pc_id="PC_HR_FACT_PAYROLL_DATE_ID"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Base Salary Amount&quot;" pc_id="PC_HR_FACT_PAYROLL_BASE_SALARY"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Bonus Amount&quot;" pc_id="PC_HR_FACT_PAYROLL_BONUS_AMT"/>
+    </Analysis>
+    <Analysis name="Executive KPI Summary Detail Analysis 1" path="/shared/Executive/Executive KPI Summary Detail Analysis 1" id="ANALYSIS_32" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Date ID&quot;" pc_id="PC_SALES_FACT_SALES_DATE_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Employee ID&quot;" pc_id="PC_SALES_FACT_SALES_EMPLOYEE_ID"/>
+    </Analysis>
+    <Analysis name="Executive KPI Summary Summary Analysis 2" path="/shared/Executive/Executive KPI Summary Summary Analysis 2" id="ANALYSIS_33" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+    </Analysis>
+    <Analysis name="Quarterly Operations Review Detail Analysis 1" path="/shared/Executive/Quarterly Operations Review Detail Analysis 1" id="ANALYSIS_34" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Date ID&quot;" pc_id="PC_SALES_FACT_SALES_DATE_ID"/>
+    </Analysis>
+    <Analysis name="Quarterly Operations Review Summary Analysis 2" path="/shared/Executive/Quarterly Operations Review Summary Analysis 2" id="ANALYSIS_35" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Date ID&quot;" pc_id="PC_SALES_FACT_SALES_DATE_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Employee ID&quot;" pc_id="PC_SALES_FACT_SALES_EMPLOYEE_ID"/>
+    </Analysis>
+    <Analysis name="Sales Pipeline Forecast Detail Analysis 1" path="/shared/Sales/Sales Pipeline Forecast Detail Analysis 1" id="ANALYSIS_36" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+    </Analysis>
+    <Analysis name="Sales Pipeline Forecast Summary Analysis 2" path="/shared/Sales/Sales Pipeline Forecast Summary Analysis 2" id="ANALYSIS_37" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Date ID&quot;" pc_id="PC_SALES_FACT_SALES_DATE_ID"/>
+    </Analysis>
+    <Analysis name="Discounts &amp; Promotions Analysis Detail Analysis 1" path="/shared/Sales/Discounts &amp; Promotions Analysis Detail Analysis 1" id="ANALYSIS_38" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Date ID&quot;" pc_id="PC_SALES_FACT_SALES_DATE_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Employee ID&quot;" pc_id="PC_SALES_FACT_SALES_EMPLOYEE_ID"/>
+    </Analysis>
+    <Analysis name="Discounts &amp; Promotions Analysis Summary Analysis 2" path="/shared/Sales/Discounts &amp; Promotions Analysis Summary Analysis 2" id="ANALYSIS_39" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+    </Analysis>
+    <Analysis name="Cash Flow &amp; Receivables Detail Analysis 1" path="/shared/Finance/Cash Flow &amp; Receivables Detail Analysis 1" id="ANALYSIS_40" subject_area="Finance">
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Account ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Date ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_DATE_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment Amount&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Discount Taken&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN"/>
+    </Analysis>
+    <Analysis name="Cash Flow &amp; Receivables Summary Analysis 2" path="/shared/Finance/Cash Flow &amp; Receivables Summary Analysis 2" id="ANALYSIS_41" subject_area="Finance">
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Account ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Date ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_DATE_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment Amount&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Discount Taken&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Late Fee Charged&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_LATE_FEE"/>
+    </Analysis>
+    <Analysis name="Budget vs Actual Variance Detail Analysis 1" path="/shared/Finance/Budget vs Actual Variance Detail Analysis 1" id="ANALYSIS_42" subject_area="Finance">
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Account ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Date ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_DATE_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment Amount&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT"/>
+    </Analysis>
+    <Analysis name="Budget vs Actual Variance Summary Analysis 2" path="/shared/Finance/Budget vs Actual Variance Summary Analysis 2" id="ANALYSIS_43" subject_area="Finance">
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Account ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Date ID&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_DATE_ID"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Payment Amount&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT"/>
+      <Column expr="&quot;Fact Payments&quot;.&quot;Discount Taken&quot;" pc_id="PC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN"/>
+    </Analysis>
+    <Analysis name="Customer Retention &amp; Cohorts Detail Analysis 1" path="/shared/Customer/Customer Retention &amp; Cohorts Detail Analysis 1" id="ANALYSIS_44" subject_area="Customer">
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Metric ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Customer ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Date ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Lifetime Value&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Support Tickets Count&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_TICKET_COUNT"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Satisfaction Score&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_CSAT_SCORE"/>
+    </Analysis>
+    <Analysis name="Customer Retention &amp; Cohorts Summary Analysis 2" path="/shared/Customer/Customer Retention &amp; Cohorts Summary Analysis 2" id="ANALYSIS_45" subject_area="Customer">
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Metric ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Customer ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Date ID&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID"/>
+      <Column expr="&quot;Fact Customer Metrics&quot;.&quot;Lifetime Value&quot;" pc_id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL"/>
+    </Analysis>
+    <Analysis name="Supplier Risk Overview Detail Analysis 1" path="/shared/Supply Chain/Supplier Risk Overview Detail Analysis 1" id="ANALYSIS_46" subject_area="Supply Chain">
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Inventory Snapshot ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Product ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Supplier ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Date ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Quantity On Hand&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_HAND"/>
+    </Analysis>
+    <Analysis name="Supplier Risk Overview Summary Analysis 2" path="/shared/Supply Chain/Supplier Risk Overview Summary Analysis 2" id="ANALYSIS_47" subject_area="Supply Chain">
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Inventory Snapshot ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Product ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Supplier ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Date ID&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Quantity On Hand&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_HAND"/>
+      <Column expr="&quot;Fact Inventory&quot;.&quot;Quantity On Order&quot;" pc_id="PC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_ORDER"/>
+    </Analysis>
+    <Analysis name="Overtime &amp; Salary Trends Detail Analysis 1" path="/shared/HR/Overtime &amp; Salary Trends Detail Analysis 1" id="ANALYSIS_48" subject_area="Human Resources">
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Payroll ID&quot;" pc_id="PC_HR_FACT_PAYROLL_PAYROLL_ID"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Employee ID&quot;" pc_id="PC_HR_FACT_PAYROLL_EMPLOYEE_ID"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Date ID&quot;" pc_id="PC_HR_FACT_PAYROLL_DATE_ID"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Base Salary Amount&quot;" pc_id="PC_HR_FACT_PAYROLL_BASE_SALARY"/>
+    </Analysis>
+    <Analysis name="Overtime &amp; Salary Trends Summary Analysis 2" path="/shared/HR/Overtime &amp; Salary Trends Summary Analysis 2" id="ANALYSIS_49" subject_area="Human Resources">
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Payroll ID&quot;" pc_id="PC_HR_FACT_PAYROLL_PAYROLL_ID"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Employee ID&quot;" pc_id="PC_HR_FACT_PAYROLL_EMPLOYEE_ID"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Date ID&quot;" pc_id="PC_HR_FACT_PAYROLL_DATE_ID"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Base Salary Amount&quot;" pc_id="PC_HR_FACT_PAYROLL_BASE_SALARY"/>
+      <Column expr="&quot;Fact Payroll&quot;.&quot;Bonus Amount&quot;" pc_id="PC_HR_FACT_PAYROLL_BONUS_AMT"/>
+    </Analysis>
+    <Analysis name="Legacy Sales Report Archive Detail Analysis 1" path="/shared/Archive/Legacy Sales Report Archive Detail Analysis 1" id="ANALYSIS_50" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Date ID&quot;" pc_id="PC_SALES_FACT_SALES_DATE_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Employee ID&quot;" pc_id="PC_SALES_FACT_SALES_EMPLOYEE_ID"/>
+    </Analysis>
+    <Analysis name="Legacy Sales Report Archive Summary Analysis 2" path="/shared/Archive/Legacy Sales Report Archive Summary Analysis 2" id="ANALYSIS_51" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Product ID&quot;" pc_id="PC_SALES_FACT_SALES_PRODUCT_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 52" path="/shared/Sales/Subfolder_13/AdHoc Analysis 52" id="ANALYSIS_52" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 53" path="/shared/Sales/Subfolder_14/AdHoc Analysis 53" id="ANALYSIS_53" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 54" path="/shared/Sales/Subfolder_15/AdHoc Analysis 54" id="ANALYSIS_54" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 55" path="/shared/Sales/Subfolder_16/AdHoc Analysis 55" id="ANALYSIS_55" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 56" path="/shared/Sales/Subfolder_17/AdHoc Analysis 56" id="ANALYSIS_56" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 57" path="/shared/Sales/Subfolder_18/AdHoc Analysis 57" id="ANALYSIS_57" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 58" path="/shared/Sales/Subfolder_19/AdHoc Analysis 58" id="ANALYSIS_58" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 59" path="/shared/Sales/Subfolder_20/AdHoc Analysis 59" id="ANALYSIS_59" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 60" path="/shared/Sales/Subfolder_21/AdHoc Analysis 60" id="ANALYSIS_60" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 61" path="/shared/Sales/Subfolder_22/AdHoc Analysis 61" id="ANALYSIS_61" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 62" path="/shared/Sales/Subfolder_23/AdHoc Analysis 62" id="ANALYSIS_62" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 63" path="/shared/Sales/Subfolder_24/AdHoc Analysis 63" id="ANALYSIS_63" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 64" path="/shared/Sales/Subfolder_25/AdHoc Analysis 64" id="ANALYSIS_64" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 65" path="/shared/Sales/Subfolder_26/AdHoc Analysis 65" id="ANALYSIS_65" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 66" path="/shared/Sales/Subfolder_27/AdHoc Analysis 66" id="ANALYSIS_66" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 67" path="/shared/Sales/Subfolder_28/AdHoc Analysis 67" id="ANALYSIS_67" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 68" path="/shared/Sales/Subfolder_29/AdHoc Analysis 68" id="ANALYSIS_68" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 69" path="/shared/Sales/Subfolder_30/AdHoc Analysis 69" id="ANALYSIS_69" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 70" path="/shared/Sales/Subfolder_31/AdHoc Analysis 70" id="ANALYSIS_70" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 71" path="/shared/Sales/Subfolder_32/AdHoc Analysis 71" id="ANALYSIS_71" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 72" path="/shared/Sales/Subfolder_33/AdHoc Analysis 72" id="ANALYSIS_72" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 73" path="/shared/Sales/Subfolder_34/AdHoc Analysis 73" id="ANALYSIS_73" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 74" path="/shared/Sales/Subfolder_35/AdHoc Analysis 74" id="ANALYSIS_74" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 75" path="/shared/Sales/Subfolder_36/AdHoc Analysis 75" id="ANALYSIS_75" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 76" path="/shared/Sales/Subfolder_37/AdHoc Analysis 76" id="ANALYSIS_76" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 77" path="/shared/Sales/Subfolder_38/AdHoc Analysis 77" id="ANALYSIS_77" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 78" path="/shared/Sales/Subfolder_39/AdHoc Analysis 78" id="ANALYSIS_78" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 79" path="/shared/Sales/Subfolder_40/AdHoc Analysis 79" id="ANALYSIS_79" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 80" path="/shared/Sales/Subfolder_1/AdHoc Analysis 80" id="ANALYSIS_80" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 81" path="/shared/Sales/Subfolder_2/AdHoc Analysis 81" id="ANALYSIS_81" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 82" path="/shared/Sales/Subfolder_3/AdHoc Analysis 82" id="ANALYSIS_82" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 83" path="/shared/Sales/Subfolder_4/AdHoc Analysis 83" id="ANALYSIS_83" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 84" path="/shared/Sales/Subfolder_5/AdHoc Analysis 84" id="ANALYSIS_84" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 85" path="/shared/Sales/Subfolder_6/AdHoc Analysis 85" id="ANALYSIS_85" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 86" path="/shared/Sales/Subfolder_7/AdHoc Analysis 86" id="ANALYSIS_86" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 87" path="/shared/Sales/Subfolder_8/AdHoc Analysis 87" id="ANALYSIS_87" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 88" path="/shared/Sales/Subfolder_9/AdHoc Analysis 88" id="ANALYSIS_88" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 89" path="/shared/Sales/Subfolder_10/AdHoc Analysis 89" id="ANALYSIS_89" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 90" path="/shared/Sales/Subfolder_11/AdHoc Analysis 90" id="ANALYSIS_90" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 91" path="/shared/Sales/Subfolder_12/AdHoc Analysis 91" id="ANALYSIS_91" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 92" path="/shared/Sales/Subfolder_13/AdHoc Analysis 92" id="ANALYSIS_92" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 93" path="/shared/Sales/Subfolder_14/AdHoc Analysis 93" id="ANALYSIS_93" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 94" path="/shared/Sales/Subfolder_15/AdHoc Analysis 94" id="ANALYSIS_94" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 95" path="/shared/Sales/Subfolder_16/AdHoc Analysis 95" id="ANALYSIS_95" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 96" path="/shared/Sales/Subfolder_17/AdHoc Analysis 96" id="ANALYSIS_96" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 97" path="/shared/Sales/Subfolder_18/AdHoc Analysis 97" id="ANALYSIS_97" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 98" path="/shared/Sales/Subfolder_19/AdHoc Analysis 98" id="ANALYSIS_98" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 99" path="/shared/Sales/Subfolder_20/AdHoc Analysis 99" id="ANALYSIS_99" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 100" path="/shared/Sales/Subfolder_21/AdHoc Analysis 100" id="ANALYSIS_100" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 101" path="/shared/Sales/Subfolder_22/AdHoc Analysis 101" id="ANALYSIS_101" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 102" path="/shared/Sales/Subfolder_23/AdHoc Analysis 102" id="ANALYSIS_102" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 103" path="/shared/Sales/Subfolder_24/AdHoc Analysis 103" id="ANALYSIS_103" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 104" path="/shared/Sales/Subfolder_25/AdHoc Analysis 104" id="ANALYSIS_104" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+    <Analysis name="AdHoc Analysis 105" path="/shared/Sales/Subfolder_26/AdHoc Analysis 105" id="ANALYSIS_105" subject_area="Sales">
+      <Column expr="&quot;Fact Sales&quot;.&quot;Sales ID&quot;" pc_id="PC_SALES_FACT_SALES_SALES_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Order ID&quot;" pc_id="PC_SALES_FACT_SALES_ORDER_ID"/>
+      <Column expr="&quot;Fact Sales&quot;.&quot;Customer ID&quot;" pc_id="PC_SALES_FACT_SALES_CUSTOMER_ID"/>
+    </Analysis>
+  </Analyses>
+</OBIEE_WEB_CATALOG>

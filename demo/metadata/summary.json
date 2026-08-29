@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-08-29T13:44:29.493754",
+  "disclaimer": "Synthetic RPD fixture used because Oracle RPD creation tooling is not available in this environment.",
+  "label": "DEMO / SYNTHETIC \u2014 NOT PRODUCTION DATA",
+  "counts": {
+    "subject_areas": 5,
+    "business_models": 5,
+    "logical_tables": 18,
+    "logical_columns": 110,
+    "physical_tables": 14,
+    "physical_columns": 99,
+    "dashboards": 20,
+    "analyses": 105,
+    "folders": 53
+  }
+}

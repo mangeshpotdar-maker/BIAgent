@@ -1,0 +1,449 @@
+<?xml version="1.0" ?>
+<OBIEE_REPOSITORY name="ACME Enterprise Analytics RPD" version="12.2.1.4.0" disclaimer="Synthetic RPD fixture used because Oracle RPD creation tooling is not available in this environment." label="DEMO / SYNTHETIC — NOT PRODUCTION DATA">
+  <PresentationLayer>
+    <SubjectArea name="Sales" id="SA_SALES">
+      <PresentationTable name="Fact Sales" id="PT_FACT_SALES_SALES">
+        <PresentationColumn name="Sales ID" id="PC_SALES_FACT_SALES_SALES_ID" logical_column_id="LC_SALES_FACT_SALES_SALES_ID"/>
+        <PresentationColumn name="Order ID" id="PC_SALES_FACT_SALES_ORDER_ID" logical_column_id="LC_SALES_FACT_SALES_ORDER_ID"/>
+        <PresentationColumn name="Customer ID" id="PC_SALES_FACT_SALES_CUSTOMER_ID" logical_column_id="LC_SALES_FACT_SALES_CUSTOMER_ID"/>
+        <PresentationColumn name="Product ID" id="PC_SALES_FACT_SALES_PRODUCT_ID" logical_column_id="LC_SALES_FACT_SALES_PRODUCT_ID"/>
+        <PresentationColumn name="Date ID" id="PC_SALES_FACT_SALES_DATE_ID" logical_column_id="LC_SALES_FACT_SALES_DATE_ID"/>
+        <PresentationColumn name="Employee ID" id="PC_SALES_FACT_SALES_EMPLOYEE_ID" logical_column_id="LC_SALES_FACT_SALES_EMPLOYEE_ID"/>
+        <PresentationColumn name="Gross Revenue" id="PC_SALES_FACT_SALES_GROSS_AMOUNT" logical_column_id="LC_SALES_FACT_SALES_GROSS_AMOUNT"/>
+        <PresentationColumn name="Discount Amount" id="PC_SALES_FACT_SALES_DISCOUNT_AMOUNT" logical_column_id="LC_SALES_FACT_SALES_DISCOUNT_AMOUNT"/>
+        <PresentationColumn name="Net Revenue" id="PC_SALES_FACT_SALES_NET_AMOUNT" logical_column_id="LC_SALES_FACT_SALES_NET_AMOUNT"/>
+        <PresentationColumn name="Cost" id="PC_SALES_FACT_SALES_COST_AMOUNT" logical_column_id="LC_SALES_FACT_SALES_COST_AMOUNT"/>
+        <PresentationColumn name="Gross Profit" id="PC_SALES_FACT_SALES_GROSS_PROFIT" logical_column_id="LC_SALES_FACT_SALES_GROSS_PROFIT"/>
+        <PresentationColumn name="Margin %" id="PC_SALES_FACT_SALES_MARGIN_PCT" logical_column_id="LC_SALES_FACT_SALES_MARGIN_PCT"/>
+        <PresentationColumn name="Units Sold" id="PC_SALES_FACT_SALES_QTY_SOLD" logical_column_id="LC_SALES_FACT_SALES_QTY_SOLD"/>
+        <PresentationColumn name="Order Count" id="PC_SALES_FACT_SALES_ORDER_COUNT" logical_column_id="LC_SALES_FACT_SALES_ORDER_COUNT"/>
+        <PresentationColumn name="Average Order Value" id="PC_SALES_FACT_SALES_AVG_ORDER_VAL" logical_column_id="LC_SALES_FACT_SALES_AVG_ORDER_VAL"/>
+        <PresentationColumn name="Synthetic Unmapped Flag" id="PC_ORPHAN_TEST_COL" logical_column_id="LC_NON_EXISTENT_9999"/>
+      </PresentationTable>
+      <PresentationTable name="Fact Orders" id="PT_FACT_ORDERS_SALES">
+        <PresentationColumn name="Order Key" id="PC_SALES_FACT_ORDERS_ORDER_KEY" logical_column_id="LC_SALES_FACT_ORDERS_ORDER_KEY"/>
+        <PresentationColumn name="Customer Key" id="PC_SALES_FACT_ORDERS_CUSTOMER_KEY" logical_column_id="LC_SALES_FACT_ORDERS_CUSTOMER_KEY"/>
+        <PresentationColumn name="Order Date Key" id="PC_SALES_FACT_ORDERS_ORDER_DATE_KEY" logical_column_id="LC_SALES_FACT_ORDERS_ORDER_DATE_KEY"/>
+        <PresentationColumn name="Order Total" id="PC_SALES_FACT_ORDERS_TOTAL_AMOUNT" logical_column_id="LC_SALES_FACT_ORDERS_TOTAL_AMOUNT"/>
+        <PresentationColumn name="Freight Cost" id="PC_SALES_FACT_ORDERS_FREIGHT_COST" logical_column_id="LC_SALES_FACT_ORDERS_FREIGHT_COST"/>
+        <PresentationColumn name="Tax Amount" id="PC_SALES_FACT_ORDERS_TAX_AMOUNT" logical_column_id="LC_SALES_FACT_ORDERS_TAX_AMOUNT"/>
+        <PresentationColumn name="Fulfillment Duration Days" id="PC_SALES_FACT_ORDERS_FULFILLMENT_DAYS" logical_column_id="LC_SALES_FACT_ORDERS_FULFILLMENT_DAYS"/>
+      </PresentationTable>
+      <PresentationTable name="Fact Legacy Sales" id="PT_FACT_LEGACY_SALES_SALES">
+        <PresentationColumn name="Legacy Sale ID" id="PC_SALES_FACT_LEGACY_SALES_LEGACY_ID" logical_column_id="LC_SALES_FACT_LEGACY_SALES_LEGACY_ID"/>
+        <PresentationColumn name="Legacy Revenue" id="PC_SALES_FACT_LEGACY_SALES_LEGACY_AMT" logical_column_id="LC_SALES_FACT_LEGACY_SALES_LEGACY_AMT"/>
+      </PresentationTable>
+      <PresentationTable name="Dim Customer" id="PT_DIM_CUSTOMER_SALES">
+        <PresentationColumn name="Customer ID" id="PC_SALES_DIM_CUSTOMER_CUSTOMER_ID" logical_column_id="LC_SALES_DIM_CUSTOMER_CUSTOMER_ID"/>
+        <PresentationColumn name="Customer Name" id="PC_SALES_DIM_CUSTOMER_CUST_NAME" logical_column_id="LC_SALES_DIM_CUSTOMER_CUST_NAME"/>
+        <PresentationColumn name="Customer Segment" id="PC_SALES_DIM_CUSTOMER_SEGMENT" logical_column_id="LC_SALES_DIM_CUSTOMER_SEGMENT"/>
+        <PresentationColumn name="Customer Region" id="PC_SALES_DIM_CUSTOMER_REGION" logical_column_id="LC_SALES_DIM_CUSTOMER_REGION"/>
+        <PresentationColumn name="Customer Country" id="PC_SALES_DIM_CUSTOMER_COUNTRY" logical_column_id="LC_SALES_DIM_CUSTOMER_COUNTRY"/>
+        <PresentationColumn name="Credit Limit" id="PC_SALES_DIM_CUSTOMER_CREDIT_LIMIT" logical_column_id="LC_SALES_DIM_CUSTOMER_CREDIT_LIMIT"/>
+        <PresentationColumn name="Account Status" id="PC_SALES_DIM_CUSTOMER_STATUS" logical_column_id="LC_SALES_DIM_CUSTOMER_STATUS"/>
+      </PresentationTable>
+      <PresentationTable name="Dim Product" id="PT_DIM_PRODUCT_SALES">
+        <PresentationColumn name="Product ID" id="PC_SALES_DIM_PRODUCT_PRODUCT_ID" logical_column_id="LC_SALES_DIM_PRODUCT_PRODUCT_ID"/>
+        <PresentationColumn name="Product Name" id="PC_SALES_DIM_PRODUCT_PROD_NAME" logical_column_id="LC_SALES_DIM_PRODUCT_PROD_NAME"/>
+        <PresentationColumn name="Product Category" id="PC_SALES_DIM_PRODUCT_CATEGORY" logical_column_id="LC_SALES_DIM_PRODUCT_CATEGORY"/>
+        <PresentationColumn name="Product Subcategory" id="PC_SALES_DIM_PRODUCT_SUBCATEGORY" logical_column_id="LC_SALES_DIM_PRODUCT_SUBCATEGORY"/>
+        <PresentationColumn name="Brand" id="PC_SALES_DIM_PRODUCT_BRAND" logical_column_id="LC_SALES_DIM_PRODUCT_BRAND"/>
+        <PresentationColumn name="Unit List Price" id="PC_SALES_DIM_PRODUCT_LIST_PRICE" logical_column_id="LC_SALES_DIM_PRODUCT_LIST_PRICE"/>
+        <PresentationColumn name="Unit Cost" id="PC_SALES_DIM_PRODUCT_UNIT_COST" logical_column_id="LC_SALES_DIM_PRODUCT_UNIT_COST"/>
+      </PresentationTable>
+      <PresentationTable name="Dim Date" id="PT_DIM_DATE_SALES">
+        <PresentationColumn name="Date ID" id="PC_SALES_DIM_DATE_DATE_ID" logical_column_id="LC_SALES_DIM_DATE_DATE_ID"/>
+        <PresentationColumn name="Full Date" id="PC_SALES_DIM_DATE_FULL_DATE" logical_column_id="LC_SALES_DIM_DATE_FULL_DATE"/>
+        <PresentationColumn name="Year" id="PC_SALES_DIM_DATE_YEAR_NUM" logical_column_id="LC_SALES_DIM_DATE_YEAR_NUM"/>
+        <PresentationColumn name="Quarter" id="PC_SALES_DIM_DATE_QUARTER_NAME" logical_column_id="LC_SALES_DIM_DATE_QUARTER_NAME"/>
+        <PresentationColumn name="Month" id="PC_SALES_DIM_DATE_MONTH_NAME" logical_column_id="LC_SALES_DIM_DATE_MONTH_NAME"/>
+        <PresentationColumn name="Month Number" id="PC_SALES_DIM_DATE_MONTH_NUM" logical_column_id="LC_SALES_DIM_DATE_MONTH_NUM"/>
+        <PresentationColumn name="Day of Week" id="PC_SALES_DIM_DATE_DAY_NAME" logical_column_id="LC_SALES_DIM_DATE_DAY_NAME"/>
+      </PresentationTable>
+      <PresentationTable name="Dim Employee" id="PT_DIM_EMPLOYEE_SALES">
+        <PresentationColumn name="Employee ID" id="PC_SALES_DIM_EMPLOYEE_EMPLOYEE_ID" logical_column_id="LC_SALES_DIM_EMPLOYEE_EMPLOYEE_ID"/>
+        <PresentationColumn name="Employee Name" id="PC_SALES_DIM_EMPLOYEE_EMP_NAME" logical_column_id="LC_SALES_DIM_EMPLOYEE_EMP_NAME"/>
+        <PresentationColumn name="Job Title" id="PC_SALES_DIM_EMPLOYEE_JOB_TITLE" logical_column_id="LC_SALES_DIM_EMPLOYEE_JOB_TITLE"/>
+        <PresentationColumn name="Department" id="PC_SALES_DIM_EMPLOYEE_DEPT_NAME" logical_column_id="LC_SALES_DIM_EMPLOYEE_DEPT_NAME"/>
+        <PresentationColumn name="Sales Region" id="PC_SALES_DIM_EMPLOYEE_SALES_REGION" logical_column_id="LC_SALES_DIM_EMPLOYEE_SALES_REGION"/>
+      </PresentationTable>
+    </SubjectArea>
+    <SubjectArea name="Finance" id="SA_FINANCE">
+      <PresentationTable name="Fact Payments" id="PT_FACT_PAYMENTS_FINANCE">
+        <PresentationColumn name="Payment ID" id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID" logical_column_id="LC_FINANCE_FACT_PAYMENTS_PAYMENT_ID"/>
+        <PresentationColumn name="Account ID" id="PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID" logical_column_id="LC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID"/>
+        <PresentationColumn name="Date ID" id="PC_FINANCE_FACT_PAYMENTS_DATE_ID" logical_column_id="LC_FINANCE_FACT_PAYMENTS_DATE_ID"/>
+        <PresentationColumn name="Payment Amount" id="PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT" logical_column_id="LC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT"/>
+        <PresentationColumn name="Discount Taken" id="PC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN" logical_column_id="LC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN"/>
+        <PresentationColumn name="Late Fee Charged" id="PC_FINANCE_FACT_PAYMENTS_LATE_FEE" logical_column_id="LC_FINANCE_FACT_PAYMENTS_LATE_FEE"/>
+        <PresentationColumn name="Processing Days" id="PC_FINANCE_FACT_PAYMENTS_PROC_DAYS" logical_column_id="LC_FINANCE_FACT_PAYMENTS_PROC_DAYS"/>
+      </PresentationTable>
+      <PresentationTable name="Fact General Ledger" id="PT_FACT_GL_BALANCES_FINANCE">
+        <PresentationColumn name="GL Entry ID" id="PC_FINANCE_FACT_GL_BALANCES_GL_ID" logical_column_id="LC_FINANCE_FACT_GL_BALANCES_GL_ID"/>
+        <PresentationColumn name="Account ID" id="PC_FINANCE_FACT_GL_BALANCES_ACCOUNT_ID" logical_column_id="LC_FINANCE_FACT_GL_BALANCES_ACCOUNT_ID"/>
+        <PresentationColumn name="Date ID" id="PC_FINANCE_FACT_GL_BALANCES_DATE_ID" logical_column_id="LC_FINANCE_FACT_GL_BALANCES_DATE_ID"/>
+        <PresentationColumn name="Debit Amount" id="PC_FINANCE_FACT_GL_BALANCES_DEBIT_AMT" logical_column_id="LC_FINANCE_FACT_GL_BALANCES_DEBIT_AMT"/>
+        <PresentationColumn name="Credit Amount" id="PC_FINANCE_FACT_GL_BALANCES_CREDIT_AMT" logical_column_id="LC_FINANCE_FACT_GL_BALANCES_CREDIT_AMT"/>
+        <PresentationColumn name="Net Balance" id="PC_FINANCE_FACT_GL_BALANCES_NET_BAL" logical_column_id="LC_FINANCE_FACT_GL_BALANCES_NET_BAL"/>
+        <PresentationColumn name="Budget Amount" id="PC_FINANCE_FACT_GL_BALANCES_BUDGET_AMT" logical_column_id="LC_FINANCE_FACT_GL_BALANCES_BUDGET_AMT"/>
+      </PresentationTable>
+      <PresentationTable name="Dim GL Account" id="PT_DIM_GL_ACCOUNT_FINANCE">
+        <PresentationColumn name="Account ID" id="PC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_ID" logical_column_id="LC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_ID"/>
+        <PresentationColumn name="Account Number" id="PC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_NUM" logical_column_id="LC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_NUM"/>
+        <PresentationColumn name="Account Name" id="PC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_NAME" logical_column_id="LC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_NAME"/>
+        <PresentationColumn name="Account Type" id="PC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_TYPE" logical_column_id="LC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_TYPE"/>
+        <PresentationColumn name="Financial Statement Line" id="PC_FINANCE_DIM_GL_ACCOUNT_FS_LINE" logical_column_id="LC_FINANCE_DIM_GL_ACCOUNT_FS_LINE"/>
+      </PresentationTable>
+      <PresentationTable name="Dim Date" id="PT_DIM_DATE_FINANCE">
+        <PresentationColumn name="Date ID" id="PC_FINANCE_DIM_DATE_DATE_ID" logical_column_id="LC_FINANCE_DIM_DATE_DATE_ID"/>
+        <PresentationColumn name="Full Date" id="PC_FINANCE_DIM_DATE_FULL_DATE" logical_column_id="LC_FINANCE_DIM_DATE_FULL_DATE"/>
+        <PresentationColumn name="Year" id="PC_FINANCE_DIM_DATE_YEAR_NUM" logical_column_id="LC_FINANCE_DIM_DATE_YEAR_NUM"/>
+        <PresentationColumn name="Quarter" id="PC_FINANCE_DIM_DATE_QUARTER_NAME" logical_column_id="LC_FINANCE_DIM_DATE_QUARTER_NAME"/>
+        <PresentationColumn name="Month" id="PC_FINANCE_DIM_DATE_MONTH_NAME" logical_column_id="LC_FINANCE_DIM_DATE_MONTH_NAME"/>
+      </PresentationTable>
+    </SubjectArea>
+    <SubjectArea name="Customer" id="SA_CUSTOMER">
+      <PresentationTable name="Fact Customer Metrics" id="PT_FACT_CUSTOMER_METRICS_CUSTOMER">
+        <PresentationColumn name="Metric ID" id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID" logical_column_id="LC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID"/>
+        <PresentationColumn name="Customer ID" id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID" logical_column_id="LC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID"/>
+        <PresentationColumn name="Date ID" id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID" logical_column_id="LC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID"/>
+        <PresentationColumn name="Lifetime Value" id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL" logical_column_id="LC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL"/>
+        <PresentationColumn name="Support Tickets Count" id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_TICKET_COUNT" logical_column_id="LC_CUSTOMER_FACT_CUSTOMER_METRICS_TICKET_COUNT"/>
+        <PresentationColumn name="Satisfaction Score" id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_CSAT_SCORE" logical_column_id="LC_CUSTOMER_FACT_CUSTOMER_METRICS_CSAT_SCORE"/>
+        <PresentationColumn name="Churn Risk Index" id="PC_CUSTOMER_FACT_CUSTOMER_METRICS_CHURN_RISK" logical_column_id="LC_CUSTOMER_FACT_CUSTOMER_METRICS_CHURN_RISK"/>
+      </PresentationTable>
+      <PresentationTable name="Dim Customer Details" id="PT_DIM_CUSTOMER_CUSTOMER">
+        <PresentationColumn name="Customer ID" id="PC_CUSTOMER_DIM_CUSTOMER_CUSTOMER_ID" logical_column_id="LC_CUSTOMER_DIM_CUSTOMER_CUSTOMER_ID"/>
+        <PresentationColumn name="Customer Name" id="PC_CUSTOMER_DIM_CUSTOMER_CUST_NAME" logical_column_id="LC_CUSTOMER_DIM_CUSTOMER_CUST_NAME"/>
+        <PresentationColumn name="Email Domain" id="PC_CUSTOMER_DIM_CUSTOMER_EMAIL_DOMAIN" logical_column_id="LC_CUSTOMER_DIM_CUSTOMER_EMAIL_DOMAIN"/>
+        <PresentationColumn name="Industry" id="PC_CUSTOMER_DIM_CUSTOMER_INDUSTRY" logical_column_id="LC_CUSTOMER_DIM_CUSTOMER_INDUSTRY"/>
+        <PresentationColumn name="Tier Level" id="PC_CUSTOMER_DIM_CUSTOMER_TIER_LEVEL" logical_column_id="LC_CUSTOMER_DIM_CUSTOMER_TIER_LEVEL"/>
+      </PresentationTable>
+    </SubjectArea>
+    <SubjectArea name="Supply Chain" id="SA_SUPPLY_CHAIN">
+      <PresentationTable name="Fact Inventory" id="PT_FACT_INVENTORY_SUPPLY_CHAIN">
+        <PresentationColumn name="Inventory Snapshot ID" id="PC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID" logical_column_id="LC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID"/>
+        <PresentationColumn name="Product ID" id="PC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID" logical_column_id="LC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID"/>
+        <PresentationColumn name="Supplier ID" id="PC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID" logical_column_id="LC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID"/>
+        <PresentationColumn name="Date ID" id="PC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID" logical_column_id="LC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID"/>
+        <PresentationColumn name="Quantity On Hand" id="PC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_HAND" logical_column_id="LC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_HAND"/>
+        <PresentationColumn name="Quantity On Order" id="PC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_ORDER" logical_column_id="LC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_ORDER"/>
+        <PresentationColumn name="Inventory Value" id="PC_SUPPLY_CHAIN_FACT_INVENTORY_INV_VAL" logical_column_id="LC_SUPPLY_CHAIN_FACT_INVENTORY_INV_VAL"/>
+        <PresentationColumn name="Stockout Days" id="PC_SUPPLY_CHAIN_FACT_INVENTORY_STOCKOUT_DAYS" logical_column_id="LC_SUPPLY_CHAIN_FACT_INVENTORY_STOCKOUT_DAYS"/>
+      </PresentationTable>
+      <PresentationTable name="Dim Supplier" id="PT_DIM_SUPPLIER_SUPPLY_CHAIN">
+        <PresentationColumn name="Supplier ID" id="PC_SUPPLY_CHAIN_DIM_SUPPLIER_SUPPLIER_ID" logical_column_id="LC_SUPPLY_CHAIN_DIM_SUPPLIER_SUPPLIER_ID"/>
+        <PresentationColumn name="Supplier Name" id="PC_SUPPLY_CHAIN_DIM_SUPPLIER_SUPP_NAME" logical_column_id="LC_SUPPLY_CHAIN_DIM_SUPPLIER_SUPP_NAME"/>
+        <PresentationColumn name="Supplier Rating" id="PC_SUPPLY_CHAIN_DIM_SUPPLIER_RATING" logical_column_id="LC_SUPPLY_CHAIN_DIM_SUPPLIER_RATING"/>
+        <PresentationColumn name="Lead Time Days" id="PC_SUPPLY_CHAIN_DIM_SUPPLIER_LEAD_TIME_DAYS" logical_column_id="LC_SUPPLY_CHAIN_DIM_SUPPLIER_LEAD_TIME_DAYS"/>
+      </PresentationTable>
+      <PresentationTable name="Dim Product" id="PT_DIM_PRODUCT_SUPPLY_CHAIN">
+        <PresentationColumn name="Product ID" id="PC_SUPPLY_CHAIN_DIM_PRODUCT_PRODUCT_ID" logical_column_id="LC_SUPPLY_CHAIN_DIM_PRODUCT_PRODUCT_ID"/>
+        <PresentationColumn name="Product Name" id="PC_SUPPLY_CHAIN_DIM_PRODUCT_PROD_NAME" logical_column_id="LC_SUPPLY_CHAIN_DIM_PRODUCT_PROD_NAME"/>
+      </PresentationTable>
+    </SubjectArea>
+    <SubjectArea name="Human Resources" id="SA_HR">
+      <PresentationTable name="Fact Payroll" id="PT_FACT_PAYROLL_HR">
+        <PresentationColumn name="Payroll ID" id="PC_HR_FACT_PAYROLL_PAYROLL_ID" logical_column_id="LC_HR_FACT_PAYROLL_PAYROLL_ID"/>
+        <PresentationColumn name="Employee ID" id="PC_HR_FACT_PAYROLL_EMPLOYEE_ID" logical_column_id="LC_HR_FACT_PAYROLL_EMPLOYEE_ID"/>
+        <PresentationColumn name="Date ID" id="PC_HR_FACT_PAYROLL_DATE_ID" logical_column_id="LC_HR_FACT_PAYROLL_DATE_ID"/>
+        <PresentationColumn name="Base Salary Amount" id="PC_HR_FACT_PAYROLL_BASE_SALARY" logical_column_id="LC_HR_FACT_PAYROLL_BASE_SALARY"/>
+        <PresentationColumn name="Bonus Amount" id="PC_HR_FACT_PAYROLL_BONUS_AMT" logical_column_id="LC_HR_FACT_PAYROLL_BONUS_AMT"/>
+        <PresentationColumn name="Overtime Hours" id="PC_HR_FACT_PAYROLL_OT_HOURS" logical_column_id="LC_HR_FACT_PAYROLL_OT_HOURS"/>
+      </PresentationTable>
+      <PresentationTable name="Dim Employee Details" id="PT_DIM_EMPLOYEE_HR">
+        <PresentationColumn name="Employee ID" id="PC_HR_DIM_EMPLOYEE_EMPLOYEE_ID" logical_column_id="LC_HR_DIM_EMPLOYEE_EMPLOYEE_ID"/>
+        <PresentationColumn name="Employee Name" id="PC_HR_DIM_EMPLOYEE_EMP_NAME" logical_column_id="LC_HR_DIM_EMPLOYEE_EMP_NAME"/>
+        <PresentationColumn name="Hire Date" id="PC_HR_DIM_EMPLOYEE_HIRE_DATE" logical_column_id="LC_HR_DIM_EMPLOYEE_HIRE_DATE"/>
+        <PresentationColumn name="Termination Date" id="PC_HR_DIM_EMPLOYEE_TERM_DATE" logical_column_id="LC_HR_DIM_EMPLOYEE_TERM_DATE"/>
+      </PresentationTable>
+    </SubjectArea>
+  </PresentationLayer>
+  <BusinessModelLayer>
+    <BusinessModel name="Sales Analytics" id="BM_SALES">
+      <LogicalTable name="Fact Sales" id="LT_FACT_SALES_SALES" type="Fact">
+        <LogicalColumn name="Sales ID" id="LC_SALES_FACT_SALES_SALES_ID" aggregation="PRIMARY_KEY"/>
+        <LogicalColumn name="Order ID" id="LC_SALES_FACT_SALES_ORDER_ID" aggregation="FOREIGN_KEY"/>
+        <LogicalColumn name="Customer ID" id="LC_SALES_FACT_SALES_CUSTOMER_ID" aggregation="FOREIGN_KEY"/>
+        <LogicalColumn name="Product ID" id="LC_SALES_FACT_SALES_PRODUCT_ID" aggregation="FOREIGN_KEY"/>
+        <LogicalColumn name="Date ID" id="LC_SALES_FACT_SALES_DATE_ID" aggregation="FOREIGN_KEY"/>
+        <LogicalColumn name="Employee ID" id="LC_SALES_FACT_SALES_EMPLOYEE_ID" aggregation="FOREIGN_KEY"/>
+        <LogicalColumn name="Gross Revenue" id="LC_SALES_FACT_SALES_GROSS_AMOUNT" aggregation="SUM"/>
+        <LogicalColumn name="Discount Amount" id="LC_SALES_FACT_SALES_DISCOUNT_AMOUNT" aggregation="SUM"/>
+        <LogicalColumn name="Net Revenue" id="LC_SALES_FACT_SALES_NET_AMOUNT" aggregation="SUM"/>
+        <LogicalColumn name="Cost" id="LC_SALES_FACT_SALES_COST_AMOUNT" aggregation="SUM"/>
+        <LogicalColumn name="Gross Profit" id="LC_SALES_FACT_SALES_GROSS_PROFIT" aggregation="SUM"/>
+        <LogicalColumn name="Margin %" id="LC_SALES_FACT_SALES_MARGIN_PCT" aggregation="CUSTOM"/>
+        <LogicalColumn name="Units Sold" id="LC_SALES_FACT_SALES_QTY_SOLD" aggregation="SUM"/>
+        <LogicalColumn name="Order Count" id="LC_SALES_FACT_SALES_ORDER_COUNT" aggregation="COUNT"/>
+        <LogicalColumn name="Average Order Value" id="LC_SALES_FACT_SALES_AVG_ORDER_VAL" aggregation="CUSTOM"/>
+      </LogicalTable>
+      <LogicalTable name="Fact Orders" id="LT_FACT_ORDERS_SALES" type="Fact">
+        <LogicalColumn name="Order Key" id="LC_SALES_FACT_ORDERS_ORDER_KEY" aggregation="PRIMARY_KEY"/>
+        <LogicalColumn name="Customer Key" id="LC_SALES_FACT_ORDERS_CUSTOMER_KEY" aggregation="FOREIGN_KEY"/>
+        <LogicalColumn name="Order Date Key" id="LC_SALES_FACT_ORDERS_ORDER_DATE_KEY" aggregation="FOREIGN_KEY"/>
+        <LogicalColumn name="Order Total" id="LC_SALES_FACT_ORDERS_TOTAL_AMOUNT" aggregation="SUM"/>
+        <LogicalColumn name="Freight Cost" id="LC_SALES_FACT_ORDERS_FREIGHT_COST" aggregation="SUM"/>
+        <LogicalColumn name="Tax Amount" id="LC_SALES_FACT_ORDERS_TAX_AMOUNT" aggregation="SUM"/>
+        <LogicalColumn name="Fulfillment Duration Days" id="LC_SALES_FACT_ORDERS_FULFILLMENT_DAYS" aggregation="AVG"/>
+      </LogicalTable>
+      <LogicalTable name="Fact Legacy Sales" id="LT_FACT_LEGACY_SALES_SALES" type="Fact">
+        <LogicalColumn name="Legacy Sale ID" id="LC_SALES_FACT_LEGACY_SALES_LEGACY_ID" aggregation="PRIMARY_KEY"/>
+        <LogicalColumn name="Legacy Revenue" id="LC_SALES_FACT_LEGACY_SALES_LEGACY_AMT" aggregation="SUM"/>
+      </LogicalTable>
+      <LogicalTable name="Dim Customer" id="LT_DIM_CUSTOMER_SALES" type="Dimension">
+        <LogicalColumn name="Customer ID" id="LC_SALES_DIM_CUSTOMER_CUSTOMER_ID" aggregation="NONE"/>
+        <LogicalColumn name="Customer Name" id="LC_SALES_DIM_CUSTOMER_CUST_NAME" aggregation="NONE"/>
+        <LogicalColumn name="Customer Segment" id="LC_SALES_DIM_CUSTOMER_SEGMENT" aggregation="NONE"/>
+        <LogicalColumn name="Customer Region" id="LC_SALES_DIM_CUSTOMER_REGION" aggregation="NONE"/>
+        <LogicalColumn name="Customer Country" id="LC_SALES_DIM_CUSTOMER_COUNTRY" aggregation="NONE"/>
+        <LogicalColumn name="Credit Limit" id="LC_SALES_DIM_CUSTOMER_CREDIT_LIMIT" aggregation="NONE"/>
+        <LogicalColumn name="Account Status" id="LC_SALES_DIM_CUSTOMER_STATUS" aggregation="NONE"/>
+      </LogicalTable>
+      <LogicalTable name="Dim Product" id="LT_DIM_PRODUCT_SALES" type="Dimension">
+        <LogicalColumn name="Product ID" id="LC_SALES_DIM_PRODUCT_PRODUCT_ID" aggregation="NONE"/>
+        <LogicalColumn name="Product Name" id="LC_SALES_DIM_PRODUCT_PROD_NAME" aggregation="NONE"/>
+        <LogicalColumn name="Product Category" id="LC_SALES_DIM_PRODUCT_CATEGORY" aggregation="NONE"/>
+        <LogicalColumn name="Product Subcategory" id="LC_SALES_DIM_PRODUCT_SUBCATEGORY" aggregation="NONE"/>
+        <LogicalColumn name="Brand" id="LC_SALES_DIM_PRODUCT_BRAND" aggregation="NONE"/>
+        <LogicalColumn name="Unit List Price" id="LC_SALES_DIM_PRODUCT_LIST_PRICE" aggregation="NONE"/>
+        <LogicalColumn name="Unit Cost" id="LC_SALES_DIM_PRODUCT_UNIT_COST" aggregation="NONE"/>
+      </LogicalTable>
+      <LogicalTable name="Dim Date" id="LT_DIM_DATE_SALES" type="Dimension">
+        <LogicalColumn name="Date ID" id="LC_SALES_DIM_DATE_DATE_ID" aggregation="NONE"/>
+        <LogicalColumn name="Full Date" id="LC_SALES_DIM_DATE_FULL_DATE" aggregation="NONE"/>
+        <LogicalColumn name="Year" id="LC_SALES_DIM_DATE_YEAR_NUM" aggregation="NONE"/>
+        <LogicalColumn name="Quarter" id="LC_SALES_DIM_DATE_QUARTER_NAME" aggregation="NONE"/>
+        <LogicalColumn name="Month" id="LC_SALES_DIM_DATE_MONTH_NAME" aggregation="NONE"/>
+        <LogicalColumn name="Month Number" id="LC_SALES_DIM_DATE_MONTH_NUM" aggregation="NONE"/>
+        <LogicalColumn name="Day of Week" id="LC_SALES_DIM_DATE_DAY_NAME" aggregation="NONE"/>
+      </LogicalTable>
+      <LogicalTable name="Dim Employee" id="LT_DIM_EMPLOYEE_SALES" type="Dimension">
+        <LogicalColumn name="Employee ID" id="LC_SALES_DIM_EMPLOYEE_EMPLOYEE_ID" aggregation="NONE"/>
+        <LogicalColumn name="Employee Name" id="LC_SALES_DIM_EMPLOYEE_EMP_NAME" aggregation="NONE"/>
+        <LogicalColumn name="Job Title" id="LC_SALES_DIM_EMPLOYEE_JOB_TITLE" aggregation="NONE"/>
+        <LogicalColumn name="Department" id="LC_SALES_DIM_EMPLOYEE_DEPT_NAME" aggregation="NONE"/>
+        <LogicalColumn name="Sales Region" id="LC_SALES_DIM_EMPLOYEE_SALES_REGION" aggregation="NONE"/>
+      </LogicalTable>
+    </BusinessModel>
+    <BusinessModel name="Finance Analytics" id="BM_FINANCE">
+      <LogicalTable name="Fact Payments" id="LT_FACT_PAYMENTS_FINANCE" type="Fact">
+        <LogicalColumn name="Payment ID" id="LC_FINANCE_FACT_PAYMENTS_PAYMENT_ID" aggregation="PRIMARY_KEY"/>
+        <LogicalColumn name="Account ID" id="LC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID" aggregation="FOREIGN_KEY"/>
+        <LogicalColumn name="Date ID" id="LC_FINANCE_FACT_PAYMENTS_DATE_ID" aggregation="FOREIGN_KEY"/>
+        <LogicalColumn name="Payment Amount" id="LC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT" aggregation="SUM"/>
+        <LogicalColumn name="Discount Taken" id="LC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN" aggregation="SUM"/>
+        <LogicalColumn name="Late Fee Charged" id="LC_FINANCE_FACT_PAYMENTS_LATE_FEE" aggregation="SUM"/>
+        <LogicalColumn name="Processing Days" id="LC_FINANCE_FACT_PAYMENTS_PROC_DAYS" aggregation="AVG"/>
+      </LogicalTable>
+      <LogicalTable name="Fact General Ledger" id="LT_FACT_GL_BALANCES_FINANCE" type="Fact">
+        <LogicalColumn name="GL Entry ID" id="LC_FINANCE_FACT_GL_BALANCES_GL_ID" aggregation="PRIMARY_KEY"/>
+        <LogicalColumn name="Account ID" id="LC_FINANCE_FACT_GL_BALANCES_ACCOUNT_ID" aggregation="FOREIGN_KEY"/>
+        <LogicalColumn name="Date ID" id="LC_FINANCE_FACT_GL_BALANCES_DATE_ID" aggregation="FOREIGN_KEY"/>
+        <LogicalColumn name="Debit Amount" id="LC_FINANCE_FACT_GL_BALANCES_DEBIT_AMT" aggregation="SUM"/>
+        <LogicalColumn name="Credit Amount" id="LC_FINANCE_FACT_GL_BALANCES_CREDIT_AMT" aggregation="SUM"/>
+        <LogicalColumn name="Net Balance" id="LC_FINANCE_FACT_GL_BALANCES_NET_BAL" aggregation="SUM"/>
+        <LogicalColumn name="Budget Amount" id="LC_FINANCE_FACT_GL_BALANCES_BUDGET_AMT" aggregation="SUM"/>
+      </LogicalTable>
+      <LogicalTable name="Dim GL Account" id="LT_DIM_GL_ACCOUNT_FINANCE" type="Dimension">
+        <LogicalColumn name="Account ID" id="LC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_ID" aggregation="NONE"/>
+        <LogicalColumn name="Account Number" id="LC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_NUM" aggregation="NONE"/>
+        <LogicalColumn name="Account Name" id="LC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_NAME" aggregation="NONE"/>
+        <LogicalColumn name="Account Type" id="LC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_TYPE" aggregation="NONE"/>
+        <LogicalColumn name="Financial Statement Line" id="LC_FINANCE_DIM_GL_ACCOUNT_FS_LINE" aggregation="NONE"/>
+      </LogicalTable>
+      <LogicalTable name="Dim Date" id="LT_DIM_DATE_FINANCE" type="Dimension">
+        <LogicalColumn name="Date ID" id="LC_FINANCE_DIM_DATE_DATE_ID" aggregation="NONE"/>
+        <LogicalColumn name="Full Date" id="LC_FINANCE_DIM_DATE_FULL_DATE" aggregation="NONE"/>
+        <LogicalColumn name="Year" id="LC_FINANCE_DIM_DATE_YEAR_NUM" aggregation="NONE"/>
+        <LogicalColumn name="Quarter" id="LC_FINANCE_DIM_DATE_QUARTER_NAME" aggregation="NONE"/>
+        <LogicalColumn name="Month" id="LC_FINANCE_DIM_DATE_MONTH_NAME" aggregation="NONE"/>
+      </LogicalTable>
+    </BusinessModel>
+    <BusinessModel name="Customer Analytics" id="BM_CUSTOMER">
+      <LogicalTable name="Fact Customer Metrics" id="LT_FACT_CUSTOMER_METRICS_CUSTOMER" type="Fact">
+        <LogicalColumn name="Metric ID" id="LC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID" aggregation="PRIMARY_KEY"/>
+        <LogicalColumn name="Customer ID" id="LC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID" aggregation="FOREIGN_KEY"/>
+        <LogicalColumn name="Date ID" id="LC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID" aggregation="FOREIGN_KEY"/>
+        <LogicalColumn name="Lifetime Value" id="LC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL" aggregation="MAX"/>
+        <LogicalColumn name="Support Tickets Count" id="LC_CUSTOMER_FACT_CUSTOMER_METRICS_TICKET_COUNT" aggregation="SUM"/>
+        <LogicalColumn name="Satisfaction Score" id="LC_CUSTOMER_FACT_CUSTOMER_METRICS_CSAT_SCORE" aggregation="AVG"/>
+        <LogicalColumn name="Churn Risk Index" id="LC_CUSTOMER_FACT_CUSTOMER_METRICS_CHURN_RISK" aggregation="AVG"/>
+      </LogicalTable>
+      <LogicalTable name="Dim Customer Details" id="LT_DIM_CUSTOMER_CUSTOMER" type="Dimension">
+        <LogicalColumn name="Customer ID" id="LC_CUSTOMER_DIM_CUSTOMER_CUSTOMER_ID" aggregation="NONE"/>
+        <LogicalColumn name="Customer Name" id="LC_CUSTOMER_DIM_CUSTOMER_CUST_NAME" aggregation="NONE"/>
+        <LogicalColumn name="Email Domain" id="LC_CUSTOMER_DIM_CUSTOMER_EMAIL_DOMAIN" aggregation="NONE"/>
+        <LogicalColumn name="Industry" id="LC_CUSTOMER_DIM_CUSTOMER_INDUSTRY" aggregation="NONE"/>
+        <LogicalColumn name="Tier Level" id="LC_CUSTOMER_DIM_CUSTOMER_TIER_LEVEL" aggregation="NONE"/>
+      </LogicalTable>
+    </BusinessModel>
+    <BusinessModel name="Supply Chain Analytics" id="BM_SUPPLY_CHAIN">
+      <LogicalTable name="Fact Inventory" id="LT_FACT_INVENTORY_SUPPLY_CHAIN" type="Fact">
+        <LogicalColumn name="Inventory Snapshot ID" id="LC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID" aggregation="PRIMARY_KEY"/>
+        <LogicalColumn name="Product ID" id="LC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID" aggregation="FOREIGN_KEY"/>
+        <LogicalColumn name="Supplier ID" id="LC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID" aggregation="FOREIGN_KEY"/>
+        <LogicalColumn name="Date ID" id="LC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID" aggregation="FOREIGN_KEY"/>
+        <LogicalColumn name="Quantity On Hand" id="LC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_HAND" aggregation="SUM"/>
+        <LogicalColumn name="Quantity On Order" id="LC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_ORDER" aggregation="SUM"/>
+        <LogicalColumn name="Inventory Value" id="LC_SUPPLY_CHAIN_FACT_INVENTORY_INV_VAL" aggregation="SUM"/>
+        <LogicalColumn name="Stockout Days" id="LC_SUPPLY_CHAIN_FACT_INVENTORY_STOCKOUT_DAYS" aggregation="SUM"/>
+      </LogicalTable>
+      <LogicalTable name="Dim Supplier" id="LT_DIM_SUPPLIER_SUPPLY_CHAIN" type="Dimension">
+        <LogicalColumn name="Supplier ID" id="LC_SUPPLY_CHAIN_DIM_SUPPLIER_SUPPLIER_ID" aggregation="NONE"/>
+        <LogicalColumn name="Supplier Name" id="LC_SUPPLY_CHAIN_DIM_SUPPLIER_SUPP_NAME" aggregation="NONE"/>
+        <LogicalColumn name="Supplier Rating" id="LC_SUPPLY_CHAIN_DIM_SUPPLIER_RATING" aggregation="NONE"/>
+        <LogicalColumn name="Lead Time Days" id="LC_SUPPLY_CHAIN_DIM_SUPPLIER_LEAD_TIME_DAYS" aggregation="NONE"/>
+      </LogicalTable>
+      <LogicalTable name="Dim Product" id="LT_DIM_PRODUCT_SUPPLY_CHAIN" type="Dimension">
+        <LogicalColumn name="Product ID" id="LC_SUPPLY_CHAIN_DIM_PRODUCT_PRODUCT_ID" aggregation="NONE"/>
+        <LogicalColumn name="Product Name" id="LC_SUPPLY_CHAIN_DIM_PRODUCT_PROD_NAME" aggregation="NONE"/>
+      </LogicalTable>
+    </BusinessModel>
+    <BusinessModel name="HR Analytics" id="BM_HR">
+      <LogicalTable name="Fact Payroll" id="LT_FACT_PAYROLL_HR" type="Fact">
+        <LogicalColumn name="Payroll ID" id="LC_HR_FACT_PAYROLL_PAYROLL_ID" aggregation="PRIMARY_KEY"/>
+        <LogicalColumn name="Employee ID" id="LC_HR_FACT_PAYROLL_EMPLOYEE_ID" aggregation="FOREIGN_KEY"/>
+        <LogicalColumn name="Date ID" id="LC_HR_FACT_PAYROLL_DATE_ID" aggregation="FOREIGN_KEY"/>
+        <LogicalColumn name="Base Salary Amount" id="LC_HR_FACT_PAYROLL_BASE_SALARY" aggregation="SUM"/>
+        <LogicalColumn name="Bonus Amount" id="LC_HR_FACT_PAYROLL_BONUS_AMT" aggregation="SUM"/>
+        <LogicalColumn name="Overtime Hours" id="LC_HR_FACT_PAYROLL_OT_HOURS" aggregation="SUM"/>
+      </LogicalTable>
+      <LogicalTable name="Dim Employee Details" id="LT_DIM_EMPLOYEE_HR" type="Dimension">
+        <LogicalColumn name="Employee ID" id="LC_HR_DIM_EMPLOYEE_EMPLOYEE_ID" aggregation="NONE"/>
+        <LogicalColumn name="Employee Name" id="LC_HR_DIM_EMPLOYEE_EMP_NAME" aggregation="NONE"/>
+        <LogicalColumn name="Hire Date" id="LC_HR_DIM_EMPLOYEE_HIRE_DATE" aggregation="NONE"/>
+        <LogicalColumn name="Termination Date" id="LC_HR_DIM_EMPLOYEE_TERM_DATE" aggregation="NONE"/>
+      </LogicalTable>
+    </BusinessModel>
+  </BusinessModelLayer>
+  <PhysicalLayer>
+    <PhysicalTable name="FACT_SALES" id="PHY_FACT_SALES">
+      <PhysicalColumn name="SALES_ID" id="PHYC_FACT_SALES_SALES_ID" type="INTEGER"/>
+      <PhysicalColumn name="ORDER_ID" id="PHYC_FACT_SALES_ORDER_ID" type="INTEGER"/>
+      <PhysicalColumn name="CUSTOMER_ID" id="PHYC_FACT_SALES_CUSTOMER_ID" type="INTEGER"/>
+      <PhysicalColumn name="PRODUCT_ID" id="PHYC_FACT_SALES_PRODUCT_ID" type="INTEGER"/>
+      <PhysicalColumn name="DATE_ID" id="PHYC_FACT_SALES_DATE_ID" type="INTEGER"/>
+      <PhysicalColumn name="EMPLOYEE_ID" id="PHYC_FACT_SALES_EMPLOYEE_ID" type="INTEGER"/>
+      <PhysicalColumn name="GROSS_AMOUNT" id="PHYC_FACT_SALES_GROSS_AMOUNT" type="DECIMAL(15,2)"/>
+      <PhysicalColumn name="DISCOUNT_AMOUNT" id="PHYC_FACT_SALES_DISCOUNT_AMOUNT" type="DECIMAL(15,2)"/>
+      <PhysicalColumn name="NET_AMOUNT" id="PHYC_FACT_SALES_NET_AMOUNT" type="DECIMAL(15,2)"/>
+      <PhysicalColumn name="COST_AMOUNT" id="PHYC_FACT_SALES_COST_AMOUNT" type="DECIMAL(15,2)"/>
+      <PhysicalColumn name="GROSS_PROFIT" id="PHYC_FACT_SALES_GROSS_PROFIT" type="DECIMAL(15,2)"/>
+      <PhysicalColumn name="MARGIN_PCT" id="PHYC_FACT_SALES_MARGIN_PCT" type="DECIMAL(5,2)"/>
+      <PhysicalColumn name="QTY_SOLD" id="PHYC_FACT_SALES_QTY_SOLD" type="INTEGER"/>
+      <PhysicalColumn name="ORDER_COUNT" id="PHYC_FACT_SALES_ORDER_COUNT" type="INTEGER"/>
+      <PhysicalColumn name="AVG_ORDER_VAL" id="PHYC_FACT_SALES_AVG_ORDER_VAL" type="DECIMAL(15,2)"/>
+    </PhysicalTable>
+    <PhysicalTable name="FACT_ORDERS" id="PHY_FACT_ORDERS">
+      <PhysicalColumn name="ORDER_KEY" id="PHYC_FACT_ORDERS_ORDER_KEY" type="INTEGER"/>
+      <PhysicalColumn name="CUSTOMER_KEY" id="PHYC_FACT_ORDERS_CUSTOMER_KEY" type="INTEGER"/>
+      <PhysicalColumn name="ORDER_DATE_KEY" id="PHYC_FACT_ORDERS_ORDER_DATE_KEY" type="INTEGER"/>
+      <PhysicalColumn name="TOTAL_AMOUNT" id="PHYC_FACT_ORDERS_TOTAL_AMOUNT" type="DECIMAL(15,2)"/>
+      <PhysicalColumn name="FREIGHT_COST" id="PHYC_FACT_ORDERS_FREIGHT_COST" type="DECIMAL(10,2)"/>
+      <PhysicalColumn name="TAX_AMOUNT" id="PHYC_FACT_ORDERS_TAX_AMOUNT" type="DECIMAL(10,2)"/>
+      <PhysicalColumn name="FULFILLMENT_DAYS" id="PHYC_FACT_ORDERS_FULFILLMENT_DAYS" type="INTEGER"/>
+    </PhysicalTable>
+    <PhysicalTable name="FACT_LEGACY_SALES" id="PHY_FACT_LEGACY_SALES">
+      <PhysicalColumn name="LEGACY_ID" id="PHYC_FACT_LEGACY_SALES_LEGACY_ID" type="INTEGER"/>
+      <PhysicalColumn name="LEGACY_AMT" id="PHYC_FACT_LEGACY_SALES_LEGACY_AMT" type="DECIMAL(15,2)"/>
+    </PhysicalTable>
+    <PhysicalTable name="DIM_CUSTOMER" id="PHY_DIM_CUSTOMER">
+      <PhysicalColumn name="CUSTOMER_ID" id="PHYC_DIM_CUSTOMER_CUSTOMER_ID" type="INTEGER"/>
+      <PhysicalColumn name="CUST_NAME" id="PHYC_DIM_CUSTOMER_CUST_NAME" type="VARCHAR(100)"/>
+      <PhysicalColumn name="SEGMENT" id="PHYC_DIM_CUSTOMER_SEGMENT" type="VARCHAR(50)"/>
+      <PhysicalColumn name="REGION" id="PHYC_DIM_CUSTOMER_REGION" type="VARCHAR(50)"/>
+      <PhysicalColumn name="COUNTRY" id="PHYC_DIM_CUSTOMER_COUNTRY" type="VARCHAR(50)"/>
+      <PhysicalColumn name="CREDIT_LIMIT" id="PHYC_DIM_CUSTOMER_CREDIT_LIMIT" type="DECIMAL(12,2)"/>
+      <PhysicalColumn name="STATUS" id="PHYC_DIM_CUSTOMER_STATUS" type="VARCHAR(20)"/>
+      <PhysicalColumn name="EMAIL_DOMAIN" id="PHYC_DIM_CUSTOMER_EMAIL_DOMAIN" type="VARCHAR(50)"/>
+      <PhysicalColumn name="INDUSTRY" id="PHYC_DIM_CUSTOMER_INDUSTRY" type="VARCHAR(50)"/>
+      <PhysicalColumn name="TIER_LEVEL" id="PHYC_DIM_CUSTOMER_TIER_LEVEL" type="VARCHAR(20)"/>
+    </PhysicalTable>
+    <PhysicalTable name="DIM_PRODUCT" id="PHY_DIM_PRODUCT">
+      <PhysicalColumn name="PRODUCT_ID" id="PHYC_DIM_PRODUCT_PRODUCT_ID" type="INTEGER"/>
+      <PhysicalColumn name="PROD_NAME" id="PHYC_DIM_PRODUCT_PROD_NAME" type="VARCHAR(100)"/>
+      <PhysicalColumn name="CATEGORY" id="PHYC_DIM_PRODUCT_CATEGORY" type="VARCHAR(50)"/>
+      <PhysicalColumn name="SUBCATEGORY" id="PHYC_DIM_PRODUCT_SUBCATEGORY" type="VARCHAR(50)"/>
+      <PhysicalColumn name="BRAND" id="PHYC_DIM_PRODUCT_BRAND" type="VARCHAR(50)"/>
+      <PhysicalColumn name="LIST_PRICE" id="PHYC_DIM_PRODUCT_LIST_PRICE" type="DECIMAL(10,2)"/>
+      <PhysicalColumn name="UNIT_COST" id="PHYC_DIM_PRODUCT_UNIT_COST" type="DECIMAL(10,2)"/>
+    </PhysicalTable>
+    <PhysicalTable name="DIM_DATE" id="PHY_DIM_DATE">
+      <PhysicalColumn name="DATE_ID" id="PHYC_DIM_DATE_DATE_ID" type="INTEGER"/>
+      <PhysicalColumn name="FULL_DATE" id="PHYC_DIM_DATE_FULL_DATE" type="DATE"/>
+      <PhysicalColumn name="YEAR_NUM" id="PHYC_DIM_DATE_YEAR_NUM" type="INTEGER"/>
+      <PhysicalColumn name="QUARTER_NAME" id="PHYC_DIM_DATE_QUARTER_NAME" type="VARCHAR(10)"/>
+      <PhysicalColumn name="MONTH_NAME" id="PHYC_DIM_DATE_MONTH_NAME" type="VARCHAR(20)"/>
+      <PhysicalColumn name="MONTH_NUM" id="PHYC_DIM_DATE_MONTH_NUM" type="INTEGER"/>
+      <PhysicalColumn name="DAY_NAME" id="PHYC_DIM_DATE_DAY_NAME" type="VARCHAR(15)"/>
+    </PhysicalTable>
+    <PhysicalTable name="DIM_EMPLOYEE" id="PHY_DIM_EMPLOYEE">
+      <PhysicalColumn name="EMPLOYEE_ID" id="PHYC_DIM_EMPLOYEE_EMPLOYEE_ID" type="INTEGER"/>
+      <PhysicalColumn name="EMP_NAME" id="PHYC_DIM_EMPLOYEE_EMP_NAME" type="VARCHAR(100)"/>
+      <PhysicalColumn name="JOB_TITLE" id="PHYC_DIM_EMPLOYEE_JOB_TITLE" type="VARCHAR(50)"/>
+      <PhysicalColumn name="DEPT_NAME" id="PHYC_DIM_EMPLOYEE_DEPT_NAME" type="VARCHAR(50)"/>
+      <PhysicalColumn name="SALES_REGION" id="PHYC_DIM_EMPLOYEE_SALES_REGION" type="VARCHAR(50)"/>
+      <PhysicalColumn name="HIRE_DATE" id="PHYC_DIM_EMPLOYEE_HIRE_DATE" type="DATE"/>
+      <PhysicalColumn name="TERM_DATE" id="PHYC_DIM_EMPLOYEE_TERM_DATE" type="DATE"/>
+    </PhysicalTable>
+    <PhysicalTable name="FACT_PAYMENTS" id="PHY_FACT_PAYMENTS">
+      <PhysicalColumn name="PAYMENT_ID" id="PHYC_FACT_PAYMENTS_PAYMENT_ID" type="INTEGER"/>
+      <PhysicalColumn name="ACCOUNT_ID" id="PHYC_FACT_PAYMENTS_ACCOUNT_ID" type="INTEGER"/>
+      <PhysicalColumn name="DATE_ID" id="PHYC_FACT_PAYMENTS_DATE_ID" type="INTEGER"/>
+      <PhysicalColumn name="PAYMENT_AMOUNT" id="PHYC_FACT_PAYMENTS_PAYMENT_AMOUNT" type="DECIMAL(15,2)"/>
+      <PhysicalColumn name="DISCOUNT_TAKEN" id="PHYC_FACT_PAYMENTS_DISCOUNT_TAKEN" type="DECIMAL(10,2)"/>
+      <PhysicalColumn name="LATE_FEE" id="PHYC_FACT_PAYMENTS_LATE_FEE" type="DECIMAL(10,2)"/>
+      <PhysicalColumn name="PROC_DAYS" id="PHYC_FACT_PAYMENTS_PROC_DAYS" type="INTEGER"/>
+    </PhysicalTable>
+    <PhysicalTable name="FACT_GL_BALANCES" id="PHY_FACT_GL_BALANCES">
+      <PhysicalColumn name="GL_ID" id="PHYC_FACT_GL_BALANCES_GL_ID" type="INTEGER"/>
+      <PhysicalColumn name="ACCOUNT_ID" id="PHYC_FACT_GL_BALANCES_ACCOUNT_ID" type="INTEGER"/>
+      <PhysicalColumn name="DATE_ID" id="PHYC_FACT_GL_BALANCES_DATE_ID" type="INTEGER"/>
+      <PhysicalColumn name="DEBIT_AMT" id="PHYC_FACT_GL_BALANCES_DEBIT_AMT" type="DECIMAL(15,2)"/>
+      <PhysicalColumn name="CREDIT_AMT" id="PHYC_FACT_GL_BALANCES_CREDIT_AMT" type="DECIMAL(15,2)"/>
+      <PhysicalColumn name="NET_BAL" id="PHYC_FACT_GL_BALANCES_NET_BAL" type="DECIMAL(15,2)"/>
+      <PhysicalColumn name="BUDGET_AMT" id="PHYC_FACT_GL_BALANCES_BUDGET_AMT" type="DECIMAL(15,2)"/>
+    </PhysicalTable>
+    <PhysicalTable name="DIM_GL_ACCOUNT" id="PHY_DIM_GL_ACCOUNT">
+      <PhysicalColumn name="ACCOUNT_ID" id="PHYC_DIM_GL_ACCOUNT_ACCOUNT_ID" type="INTEGER"/>
+      <PhysicalColumn name="ACCOUNT_NUM" id="PHYC_DIM_GL_ACCOUNT_ACCOUNT_NUM" type="VARCHAR(30)"/>
+      <PhysicalColumn name="ACCOUNT_NAME" id="PHYC_DIM_GL_ACCOUNT_ACCOUNT_NAME" type="VARCHAR(100)"/>
+      <PhysicalColumn name="ACCOUNT_TYPE" id="PHYC_DIM_GL_ACCOUNT_ACCOUNT_TYPE" type="VARCHAR(30)"/>
+      <PhysicalColumn name="FS_LINE" id="PHYC_DIM_GL_ACCOUNT_FS_LINE" type="VARCHAR(50)"/>
+    </PhysicalTable>
+    <PhysicalTable name="FACT_CUSTOMER_METRICS" id="PHY_FACT_CUSTOMER_METRICS">
+      <PhysicalColumn name="METRIC_ID" id="PHYC_FACT_CUSTOMER_METRICS_METRIC_ID" type="INTEGER"/>
+      <PhysicalColumn name="CUSTOMER_ID" id="PHYC_FACT_CUSTOMER_METRICS_CUSTOMER_ID" type="INTEGER"/>
+      <PhysicalColumn name="DATE_ID" id="PHYC_FACT_CUSTOMER_METRICS_DATE_ID" type="INTEGER"/>
+      <PhysicalColumn name="LIFETIME_VAL" id="PHYC_FACT_CUSTOMER_METRICS_LIFETIME_VAL" type="DECIMAL(15,2)"/>
+      <PhysicalColumn name="TICKET_COUNT" id="PHYC_FACT_CUSTOMER_METRICS_TICKET_COUNT" type="INTEGER"/>
+      <PhysicalColumn name="CSAT_SCORE" id="PHYC_FACT_CUSTOMER_METRICS_CSAT_SCORE" type="DECIMAL(3,2)"/>
+      <PhysicalColumn name="CHURN_RISK" id="PHYC_FACT_CUSTOMER_METRICS_CHURN_RISK" type="DECIMAL(5,2)"/>
+    </PhysicalTable>
+    <PhysicalTable name="FACT_INVENTORY" id="PHY_FACT_INVENTORY">
+      <PhysicalColumn name="SNAPSHOT_ID" id="PHYC_FACT_INVENTORY_SNAPSHOT_ID" type="INTEGER"/>
+      <PhysicalColumn name="PRODUCT_ID" id="PHYC_FACT_INVENTORY_PRODUCT_ID" type="INTEGER"/>
+      <PhysicalColumn name="SUPPLIER_ID" id="PHYC_FACT_INVENTORY_SUPPLIER_ID" type="INTEGER"/>
+      <PhysicalColumn name="DATE_ID" id="PHYC_FACT_INVENTORY_DATE_ID" type="INTEGER"/>
+      <PhysicalColumn name="QTY_ON_HAND" id="PHYC_FACT_INVENTORY_QTY_ON_HAND" type="INTEGER"/>
+      <PhysicalColumn name="QTY_ON_ORDER" id="PHYC_FACT_INVENTORY_QTY_ON_ORDER" type="INTEGER"/>
+      <PhysicalColumn name="INV_VAL" id="PHYC_FACT_INVENTORY_INV_VAL" type="DECIMAL(15,2)"/>
+      <PhysicalColumn name="STOCKOUT_DAYS" id="PHYC_FACT_INVENTORY_STOCKOUT_DAYS" type="INTEGER"/>
+    </PhysicalTable>
+    <PhysicalTable name="DIM_SUPPLIER" id="PHY_DIM_SUPPLIER">
+      <PhysicalColumn name="SUPPLIER_ID" id="PHYC_DIM_SUPPLIER_SUPPLIER_ID" type="INTEGER"/>
+      <PhysicalColumn name="SUPP_NAME" id="PHYC_DIM_SUPPLIER_SUPP_NAME" type="VARCHAR(100)"/>
+      <PhysicalColumn name="RATING" id="PHYC_DIM_SUPPLIER_RATING" type="VARCHAR(10)"/>
+      <PhysicalColumn name="LEAD_TIME_DAYS" id="PHYC_DIM_SUPPLIER_LEAD_TIME_DAYS" type="INTEGER"/>
+    </PhysicalTable>
+    <PhysicalTable name="FACT_PAYROLL" id="PHY_FACT_PAYROLL">
+      <PhysicalColumn name="PAYROLL_ID" id="PHYC_FACT_PAYROLL_PAYROLL_ID" type="INTEGER"/>
+      <PhysicalColumn name="EMPLOYEE_ID" id="PHYC_FACT_PAYROLL_EMPLOYEE_ID" type="INTEGER"/>
+      <PhysicalColumn name="DATE_ID" id="PHYC_FACT_PAYROLL_DATE_ID" type="INTEGER"/>
+      <PhysicalColumn name="BASE_SALARY" id="PHYC_FACT_PAYROLL_BASE_SALARY" type="DECIMAL(12,2)"/>
+      <PhysicalColumn name="BONUS_AMT" id="PHYC_FACT_PAYROLL_BONUS_AMT" type="DECIMAL(12,2)"/>
+      <PhysicalColumn name="OT_HOURS" id="PHYC_FACT_PAYROLL_OT_HOURS" type="DECIMAL(6,2)"/>
+    </PhysicalTable>
+  </PhysicalLayer>
+</OBIEE_REPOSITORY>

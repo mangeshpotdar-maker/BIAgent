@@ -1,0 +1,5177 @@
+{
+  "catalog_name": "ACME Enterprise Web Catalog",
+  "disclaimer": "Synthetic RPD fixture used because Oracle RPD creation tooling is not available in this environment.",
+  "label": "DEMO / SYNTHETIC \u2014 NOT PRODUCTION DATA",
+  "folders": [
+    {
+      "folder_id": "FOLD_1",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": null,
+      "path": "/shared",
+      "name": "shared",
+      "owner": "administrator",
+      "permissions": "rwx-rwx-rwx"
+    },
+    {
+      "folder_id": "FOLD_2",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_1",
+      "path": "/shared/Sales",
+      "name": "Sales",
+      "owner": "sales_admin",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_3",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_1",
+      "path": "/shared/Finance",
+      "name": "Finance",
+      "owner": "fin_admin",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_4",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_1",
+      "path": "/shared/Customer",
+      "name": "Customer",
+      "owner": "crm_admin",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_5",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_1",
+      "path": "/shared/Supply Chain",
+      "name": "Supply Chain",
+      "owner": "scm_admin",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_6",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_1",
+      "path": "/shared/HR",
+      "name": "HR",
+      "owner": "hr_admin",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_7",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_1",
+      "path": "/shared/Executive",
+      "name": "Executive",
+      "owner": "exec_admin",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_8",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_1",
+      "path": "/shared/Archive",
+      "name": "Archive",
+      "owner": "sys_admin",
+      "permissions": "rwx---"
+    },
+    {
+      "folder_id": "FOLD_9",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_1",
+      "path": "/shared/Sandbox",
+      "name": "Sandbox",
+      "owner": "analyst",
+      "permissions": "rwx-rwx-rwx"
+    },
+    {
+      "folder_id": "FOLD_10",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_3",
+      "path": "/shared/Finance/Subfolder_1",
+      "name": "Subfolder_1",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_11",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_4",
+      "path": "/shared/Customer/Subfolder_2",
+      "name": "Subfolder_2",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_12",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_5",
+      "path": "/shared/Supply Chain/Subfolder_3",
+      "name": "Subfolder_3",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_13",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_6",
+      "path": "/shared/HR/Subfolder_4",
+      "name": "Subfolder_4",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_14",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_2",
+      "path": "/shared/Sales/Subfolder_5",
+      "name": "Subfolder_5",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_15",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_3",
+      "path": "/shared/Finance/Subfolder_6",
+      "name": "Subfolder_6",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_16",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_4",
+      "path": "/shared/Customer/Subfolder_7",
+      "name": "Subfolder_7",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_17",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_5",
+      "path": "/shared/Supply Chain/Subfolder_8",
+      "name": "Subfolder_8",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_18",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_6",
+      "path": "/shared/HR/Subfolder_9",
+      "name": "Subfolder_9",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_19",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_2",
+      "path": "/shared/Sales/Subfolder_10",
+      "name": "Subfolder_10",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_20",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_3",
+      "path": "/shared/Finance/Subfolder_11",
+      "name": "Subfolder_11",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_21",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_4",
+      "path": "/shared/Customer/Subfolder_12",
+      "name": "Subfolder_12",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_22",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_5",
+      "path": "/shared/Supply Chain/Subfolder_13",
+      "name": "Subfolder_13",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_23",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_6",
+      "path": "/shared/HR/Subfolder_14",
+      "name": "Subfolder_14",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_24",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_2",
+      "path": "/shared/Sales/Subfolder_15",
+      "name": "Subfolder_15",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_25",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_3",
+      "path": "/shared/Finance/Subfolder_16",
+      "name": "Subfolder_16",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_26",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_4",
+      "path": "/shared/Customer/Subfolder_17",
+      "name": "Subfolder_17",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_27",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_5",
+      "path": "/shared/Supply Chain/Subfolder_18",
+      "name": "Subfolder_18",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_28",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_6",
+      "path": "/shared/HR/Subfolder_19",
+      "name": "Subfolder_19",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_29",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_2",
+      "path": "/shared/Sales/Subfolder_20",
+      "name": "Subfolder_20",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_30",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_3",
+      "path": "/shared/Finance/Subfolder_21",
+      "name": "Subfolder_21",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_31",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_4",
+      "path": "/shared/Customer/Subfolder_22",
+      "name": "Subfolder_22",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_32",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_5",
+      "path": "/shared/Supply Chain/Subfolder_23",
+      "name": "Subfolder_23",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_33",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_6",
+      "path": "/shared/HR/Subfolder_24",
+      "name": "Subfolder_24",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_34",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_2",
+      "path": "/shared/Sales/Subfolder_25",
+      "name": "Subfolder_25",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_35",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_3",
+      "path": "/shared/Finance/Subfolder_26",
+      "name": "Subfolder_26",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_36",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_4",
+      "path": "/shared/Customer/Subfolder_27",
+      "name": "Subfolder_27",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_37",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_5",
+      "path": "/shared/Supply Chain/Subfolder_28",
+      "name": "Subfolder_28",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_38",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_6",
+      "path": "/shared/HR/Subfolder_29",
+      "name": "Subfolder_29",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_39",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_2",
+      "path": "/shared/Sales/Subfolder_30",
+      "name": "Subfolder_30",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_40",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_3",
+      "path": "/shared/Finance/Subfolder_31",
+      "name": "Subfolder_31",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_41",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_4",
+      "path": "/shared/Customer/Subfolder_32",
+      "name": "Subfolder_32",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_42",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_5",
+      "path": "/shared/Supply Chain/Subfolder_33",
+      "name": "Subfolder_33",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_43",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_6",
+      "path": "/shared/HR/Subfolder_34",
+      "name": "Subfolder_34",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_44",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_2",
+      "path": "/shared/Sales/Subfolder_35",
+      "name": "Subfolder_35",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_45",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_3",
+      "path": "/shared/Finance/Subfolder_36",
+      "name": "Subfolder_36",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_46",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_4",
+      "path": "/shared/Customer/Subfolder_37",
+      "name": "Subfolder_37",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_47",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_5",
+      "path": "/shared/Supply Chain/Subfolder_38",
+      "name": "Subfolder_38",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_48",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_6",
+      "path": "/shared/HR/Subfolder_39",
+      "name": "Subfolder_39",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_49",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_2",
+      "path": "/shared/Sales/Subfolder_40",
+      "name": "Subfolder_40",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_50",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_3",
+      "path": "/shared/Finance/Subfolder_41",
+      "name": "Subfolder_41",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_51",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_4",
+      "path": "/shared/Customer/Subfolder_42",
+      "name": "Subfolder_42",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_52",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_5",
+      "path": "/shared/Supply Chain/Subfolder_43",
+      "name": "Subfolder_43",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    },
+    {
+      "folder_id": "FOLD_53",
+      "catalog_id": "CAT_ACME_001",
+      "parent_folder_id": "FOLD_6",
+      "path": "/shared/HR/Subfolder_44",
+      "name": "Subfolder_44",
+      "owner": "analyst",
+      "permissions": "rwx-r-r"
+    }
+  ],
+  "dashboards": [
+    {
+      "dashboard_id": "DASH_1",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Sales Executive Dashboard",
+      "path": "/shared/Sales/Sales Executive Dashboard",
+      "owner": "bi_author",
+      "description": "High level executive sales KPI tracking.",
+      "last_modified": "2026-08-29T13:44:29.469002"
+    },
+    {
+      "dashboard_id": "DASH_2",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Regional Sales Dashboard",
+      "path": "/shared/Sales/Regional Sales Dashboard",
+      "owner": "bi_author",
+      "description": "Geographic breakout of revenue and sales reps.",
+      "last_modified": "2026-08-29T13:44:29.469142"
+    },
+    {
+      "dashboard_id": "DASH_3",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Product Performance Dashboard",
+      "path": "/shared/Sales/Product Performance Dashboard",
+      "owner": "bi_author",
+      "description": "Product profitability and unit sales analytics.",
+      "last_modified": "2026-08-29T13:44:29.469177"
+    },
+    {
+      "dashboard_id": "DASH_4",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_3",
+      "name": "Finance Executive Dashboard",
+      "path": "/shared/Finance/Finance Executive Dashboard",
+      "owner": "bi_author",
+      "description": "General ledger balances and revenue tracking.",
+      "last_modified": "2026-08-29T13:44:29.469211"
+    },
+    {
+      "dashboard_id": "DASH_5",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_3",
+      "name": "Profitability Dashboard",
+      "path": "/shared/Finance/Profitability Dashboard",
+      "owner": "bi_author",
+      "description": "Gross and net margin analysis by product and region.",
+      "last_modified": "2026-08-29T13:44:29.469244"
+    },
+    {
+      "dashboard_id": "DASH_6",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_4",
+      "name": "Customer 360 Dashboard",
+      "path": "/shared/Customer/Customer 360 Dashboard",
+      "owner": "bi_author",
+      "description": "Comprehensive customer profile and engagement.",
+      "last_modified": "2026-08-29T13:44:29.469278"
+    },
+    {
+      "dashboard_id": "DASH_7",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_4",
+      "name": "Customer Revenue Dashboard",
+      "path": "/shared/Customer/Customer Revenue Dashboard",
+      "owner": "bi_author",
+      "description": "Revenue by customer segment and account tier.",
+      "last_modified": "2026-08-29T13:44:29.469311"
+    },
+    {
+      "dashboard_id": "DASH_8",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_5",
+      "name": "Inventory Dashboard",
+      "path": "/shared/Supply Chain/Inventory Dashboard",
+      "owner": "bi_author",
+      "description": "Stock levels, valuation and stockouts.",
+      "last_modified": "2026-08-29T13:44:29.469344"
+    },
+    {
+      "dashboard_id": "DASH_9",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_5",
+      "name": "Supplier Performance Dashboard",
+      "path": "/shared/Supply Chain/Supplier Performance Dashboard",
+      "owner": "bi_author",
+      "description": "Supplier rating, lead time and fulfillment.",
+      "last_modified": "2026-08-29T13:44:29.469385"
+    },
+    {
+      "dashboard_id": "DASH_10",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_6",
+      "name": "Workforce Dashboard",
+      "path": "/shared/HR/Workforce Dashboard",
+      "owner": "bi_author",
+      "description": "Headcount, payroll and employee tenure.",
+      "last_modified": "2026-08-29T13:44:29.469408"
+    },
+    {
+      "dashboard_id": "DASH_11",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_7",
+      "name": "Executive KPI Summary",
+      "path": "/shared/Executive/Executive KPI Summary",
+      "owner": "bi_author",
+      "description": "Cross-domain executive summary",
+      "last_modified": "2026-08-29T13:44:29.469441"
+    },
+    {
+      "dashboard_id": "DASH_12",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_7",
+      "name": "Quarterly Operations Review",
+      "path": "/shared/Executive/Quarterly Operations Review",
+      "owner": "bi_author",
+      "description": "Quarterly operational results",
+      "last_modified": "2026-08-29T13:44:29.469467"
+    },
+    {
+      "dashboard_id": "DASH_13",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Sales Pipeline Forecast",
+      "path": "/shared/Sales/Sales Pipeline Forecast",
+      "owner": "bi_author",
+      "description": "Sales pipeline and quota attainment",
+      "last_modified": "2026-08-29T13:44:29.469492"
+    },
+    {
+      "dashboard_id": "DASH_14",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Discounts & Promotions Analysis",
+      "path": "/shared/Sales/Discounts & Promotions Analysis",
+      "owner": "bi_author",
+      "description": "Promotional impact on margin",
+      "last_modified": "2026-08-29T13:44:29.469514"
+    },
+    {
+      "dashboard_id": "DASH_15",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_3",
+      "name": "Cash Flow & Receivables",
+      "path": "/shared/Finance/Cash Flow & Receivables",
+      "owner": "bi_author",
+      "description": "Cash flow and accounts receivable status",
+      "last_modified": "2026-08-29T13:44:29.469541"
+    },
+    {
+      "dashboard_id": "DASH_16",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_3",
+      "name": "Budget vs Actual Variance",
+      "path": "/shared/Finance/Budget vs Actual Variance",
+      "owner": "bi_author",
+      "description": "Variance analysis by department",
+      "last_modified": "2026-08-29T13:44:29.469571"
+    },
+    {
+      "dashboard_id": "DASH_17",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_4",
+      "name": "Customer Retention & Cohorts",
+      "path": "/shared/Customer/Customer Retention & Cohorts",
+      "owner": "bi_author",
+      "description": "Cohort analysis and retention rates",
+      "last_modified": "2026-08-29T13:44:29.469593"
+    },
+    {
+      "dashboard_id": "DASH_18",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_5",
+      "name": "Supplier Risk Overview",
+      "path": "/shared/Supply Chain/Supplier Risk Overview",
+      "owner": "bi_author",
+      "description": "Supplier concentration and lead time risk",
+      "last_modified": "2026-08-29T13:44:29.469616"
+    },
+    {
+      "dashboard_id": "DASH_19",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_6",
+      "name": "Overtime & Salary Trends",
+      "path": "/shared/HR/Overtime & Salary Trends",
+      "owner": "bi_author",
+      "description": "Payroll cost trends and overtime analysis",
+      "last_modified": "2026-08-29T13:44:29.469642"
+    },
+    {
+      "dashboard_id": "DASH_20",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_8",
+      "name": "Legacy Sales Report Archive",
+      "path": "/shared/Archive/Legacy Sales Report Archive",
+      "owner": "bi_author",
+      "description": "Synthetic test condition: archive dashboard",
+      "last_modified": "2026-08-29T13:44:29.469669"
+    }
+  ],
+  "analyses": [
+    {
+      "analysis_id": "ANALYSIS_1",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Revenue Trend",
+      "path": "/shared/Sales/Revenue Trend",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Revenue Trend",
+      "last_modified": "2026-08-29T13:44:29.469026",
+      "complexity_score": 2.7
+    },
+    {
+      "analysis_id": "ANALYSIS_2",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Regional Revenue",
+      "path": "/shared/Sales/Regional Revenue",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Regional Revenue",
+      "last_modified": "2026-08-29T13:44:29.469046",
+      "complexity_score": 3.9
+    },
+    {
+      "analysis_id": "ANALYSIS_3",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Top Products",
+      "path": "/shared/Sales/Top Products",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Top Products",
+      "last_modified": "2026-08-29T13:44:29.469106",
+      "complexity_score": 5.1
+    },
+    {
+      "analysis_id": "ANALYSIS_4",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Order Metrics",
+      "path": "/shared/Sales/Order Metrics",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Order Metrics",
+      "last_modified": "2026-08-29T13:44:29.469120",
+      "complexity_score": 6.3
+    },
+    {
+      "analysis_id": "ANALYSIS_5",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Margin Analysis",
+      "path": "/shared/Sales/Margin Analysis",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Margin Analysis",
+      "last_modified": "2026-08-29T13:44:29.469131",
+      "complexity_score": 1.5
+    },
+    {
+      "analysis_id": "ANALYSIS_6",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Regional Performance",
+      "path": "/shared/Sales/Regional Performance",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Regional Performance",
+      "last_modified": "2026-08-29T13:44:29.469146",
+      "complexity_score": 2.7
+    },
+    {
+      "analysis_id": "ANALYSIS_7",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Sales Rep Leaderboard",
+      "path": "/shared/Sales/Sales Rep Leaderboard",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Sales Rep Leaderboard",
+      "last_modified": "2026-08-29T13:44:29.469157",
+      "complexity_score": 3.9
+    },
+    {
+      "analysis_id": "ANALYSIS_8",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Territory Breakdown",
+      "path": "/shared/Sales/Territory Breakdown",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Territory Breakdown",
+      "last_modified": "2026-08-29T13:44:29.469167",
+      "complexity_score": 5.1
+    },
+    {
+      "analysis_id": "ANALYSIS_9",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Top Products",
+      "path": "/shared/Sales/Top Products",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Top Products",
+      "last_modified": "2026-08-29T13:44:29.469181",
+      "complexity_score": 6.3
+    },
+    {
+      "analysis_id": "ANALYSIS_10",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Margin Analysis",
+      "path": "/shared/Sales/Margin Analysis",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Margin Analysis",
+      "last_modified": "2026-08-29T13:44:29.469191",
+      "complexity_score": 1.5
+    },
+    {
+      "analysis_id": "ANALYSIS_11",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Category Mix",
+      "path": "/shared/Sales/Category Mix",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Category Mix",
+      "last_modified": "2026-08-29T13:44:29.469201",
+      "complexity_score": 2.7
+    },
+    {
+      "analysis_id": "ANALYSIS_12",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_3",
+      "name": "P&L Overview",
+      "path": "/shared/Finance/P&L Overview",
+      "owner": "bi_author",
+      "subject_area": "Finance",
+      "description": "Analysis for P&L Overview",
+      "last_modified": "2026-08-29T13:44:29.469215",
+      "complexity_score": 3.9
+    },
+    {
+      "analysis_id": "ANALYSIS_13",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_3",
+      "name": "GL Balance Trend",
+      "path": "/shared/Finance/GL Balance Trend",
+      "owner": "bi_author",
+      "subject_area": "Finance",
+      "description": "Analysis for GL Balance Trend",
+      "last_modified": "2026-08-29T13:44:29.469225",
+      "complexity_score": 5.1
+    },
+    {
+      "analysis_id": "ANALYSIS_14",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_3",
+      "name": "Payment Aging",
+      "path": "/shared/Finance/Payment Aging",
+      "owner": "bi_author",
+      "subject_area": "Finance",
+      "description": "Analysis for Payment Aging",
+      "last_modified": "2026-08-29T13:44:29.469235",
+      "complexity_score": 6.3
+    },
+    {
+      "analysis_id": "ANALYSIS_15",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_3",
+      "name": "Margin Analysis",
+      "path": "/shared/Finance/Margin Analysis",
+      "owner": "bi_author",
+      "subject_area": "Finance",
+      "description": "Analysis for Margin Analysis",
+      "last_modified": "2026-08-29T13:44:29.469248",
+      "complexity_score": 1.5
+    },
+    {
+      "analysis_id": "ANALYSIS_16",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_3",
+      "name": "Product Profitability",
+      "path": "/shared/Finance/Product Profitability",
+      "owner": "bi_author",
+      "subject_area": "Finance",
+      "description": "Analysis for Product Profitability",
+      "last_modified": "2026-08-29T13:44:29.469258",
+      "complexity_score": 2.7
+    },
+    {
+      "analysis_id": "ANALYSIS_17",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_3",
+      "name": "Cost Analysis",
+      "path": "/shared/Finance/Cost Analysis",
+      "owner": "bi_author",
+      "subject_area": "Finance",
+      "description": "Analysis for Cost Analysis",
+      "last_modified": "2026-08-29T13:44:29.469268",
+      "complexity_score": 3.9
+    },
+    {
+      "analysis_id": "ANALYSIS_18",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_4",
+      "name": "Customer Revenue Analysis",
+      "path": "/shared/Customer/Customer Revenue Analysis",
+      "owner": "bi_author",
+      "subject_area": "Customer",
+      "description": "Analysis for Customer Revenue Analysis",
+      "last_modified": "2026-08-29T13:44:29.469282",
+      "complexity_score": 5.1
+    },
+    {
+      "analysis_id": "ANALYSIS_19",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_4",
+      "name": "Customer Churn Risk",
+      "path": "/shared/Customer/Customer Churn Risk",
+      "owner": "bi_author",
+      "subject_area": "Customer",
+      "description": "Analysis for Customer Churn Risk",
+      "last_modified": "2026-08-29T13:44:29.469292",
+      "complexity_score": 6.3
+    },
+    {
+      "analysis_id": "ANALYSIS_20",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_4",
+      "name": "Support Satisfaction",
+      "path": "/shared/Customer/Support Satisfaction",
+      "owner": "bi_author",
+      "subject_area": "Customer",
+      "description": "Analysis for Support Satisfaction",
+      "last_modified": "2026-08-29T13:44:29.469302",
+      "complexity_score": 1.5
+    },
+    {
+      "analysis_id": "ANALYSIS_21",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_4",
+      "name": "Customer Revenue Analysis",
+      "path": "/shared/Customer/Customer Revenue Analysis",
+      "owner": "bi_author",
+      "subject_area": "Customer",
+      "description": "Analysis for Customer Revenue Analysis",
+      "last_modified": "2026-08-29T13:44:29.469315",
+      "complexity_score": 2.7
+    },
+    {
+      "analysis_id": "ANALYSIS_22",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_4",
+      "name": "Customer Lifetime Value",
+      "path": "/shared/Customer/Customer Lifetime Value",
+      "owner": "bi_author",
+      "subject_area": "Customer",
+      "description": "Analysis for Customer Lifetime Value",
+      "last_modified": "2026-08-29T13:44:29.469325",
+      "complexity_score": 3.9
+    },
+    {
+      "analysis_id": "ANALYSIS_23",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_4",
+      "name": "Account Tier Breakdown",
+      "path": "/shared/Customer/Account Tier Breakdown",
+      "owner": "bi_author",
+      "subject_area": "Customer",
+      "description": "Analysis for Account Tier Breakdown",
+      "last_modified": "2026-08-29T13:44:29.469335",
+      "complexity_score": 5.1
+    },
+    {
+      "analysis_id": "ANALYSIS_24",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_5",
+      "name": "Stock On Hand",
+      "path": "/shared/Supply Chain/Stock On Hand",
+      "owner": "bi_author",
+      "subject_area": "Supply Chain",
+      "description": "Analysis for Stock On Hand",
+      "last_modified": "2026-08-29T13:44:29.469348",
+      "complexity_score": 6.3
+    },
+    {
+      "analysis_id": "ANALYSIS_25",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_5",
+      "name": "Inventory Valuation",
+      "path": "/shared/Supply Chain/Inventory Valuation",
+      "owner": "bi_author",
+      "subject_area": "Supply Chain",
+      "description": "Analysis for Inventory Valuation",
+      "last_modified": "2026-08-29T13:44:29.469358",
+      "complexity_score": 1.5
+    },
+    {
+      "analysis_id": "ANALYSIS_26",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_5",
+      "name": "Stockout Risk",
+      "path": "/shared/Supply Chain/Stockout Risk",
+      "owner": "bi_author",
+      "subject_area": "Supply Chain",
+      "description": "Analysis for Stockout Risk",
+      "last_modified": "2026-08-29T13:44:29.469368",
+      "complexity_score": 2.7
+    },
+    {
+      "analysis_id": "ANALYSIS_27",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_5",
+      "name": "Supplier Rating Scorecard",
+      "path": "/shared/Supply Chain/Supplier Rating Scorecard",
+      "owner": "bi_author",
+      "subject_area": "Supply Chain",
+      "description": "Analysis for Supplier Rating Scorecard",
+      "last_modified": "2026-08-29T13:44:29.469389",
+      "complexity_score": 3.9
+    },
+    {
+      "analysis_id": "ANALYSIS_28",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_5",
+      "name": "Lead Time Analytics",
+      "path": "/shared/Supply Chain/Lead Time Analytics",
+      "owner": "bi_author",
+      "subject_area": "Supply Chain",
+      "description": "Analysis for Lead Time Analytics",
+      "last_modified": "2026-08-29T13:44:29.469399",
+      "complexity_score": 5.1
+    },
+    {
+      "analysis_id": "ANALYSIS_29",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_6",
+      "name": "Workforce Headcount",
+      "path": "/shared/HR/Workforce Headcount",
+      "owner": "bi_author",
+      "subject_area": "Human Resources",
+      "description": "Analysis for Workforce Headcount",
+      "last_modified": "2026-08-29T13:44:29.469412",
+      "complexity_score": 6.3
+    },
+    {
+      "analysis_id": "ANALYSIS_30",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_6",
+      "name": "Payroll Summary",
+      "path": "/shared/HR/Payroll Summary",
+      "owner": "bi_author",
+      "subject_area": "Human Resources",
+      "description": "Analysis for Payroll Summary",
+      "last_modified": "2026-08-29T13:44:29.469422",
+      "complexity_score": 1.5
+    },
+    {
+      "analysis_id": "ANALYSIS_31",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_6",
+      "name": "Tenure Distribution",
+      "path": "/shared/HR/Tenure Distribution",
+      "owner": "bi_author",
+      "subject_area": "Human Resources",
+      "description": "Analysis for Tenure Distribution",
+      "last_modified": "2026-08-29T13:44:29.469432",
+      "complexity_score": 2.7
+    },
+    {
+      "analysis_id": "ANALYSIS_32",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_7",
+      "name": "Executive KPI Summary Detail Analysis 1",
+      "path": "/shared/Executive/Executive KPI Summary Detail Analysis 1",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Executive KPI Summary Detail Analysis 1",
+      "last_modified": "2026-08-29T13:44:29.469446",
+      "complexity_score": 3.9
+    },
+    {
+      "analysis_id": "ANALYSIS_33",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_7",
+      "name": "Executive KPI Summary Summary Analysis 2",
+      "path": "/shared/Executive/Executive KPI Summary Summary Analysis 2",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Executive KPI Summary Summary Analysis 2",
+      "last_modified": "2026-08-29T13:44:29.469458",
+      "complexity_score": 5.1
+    },
+    {
+      "analysis_id": "ANALYSIS_34",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_7",
+      "name": "Quarterly Operations Review Detail Analysis 1",
+      "path": "/shared/Executive/Quarterly Operations Review Detail Analysis 1",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Quarterly Operations Review Detail Analysis 1",
+      "last_modified": "2026-08-29T13:44:29.469471",
+      "complexity_score": 6.3
+    },
+    {
+      "analysis_id": "ANALYSIS_35",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_7",
+      "name": "Quarterly Operations Review Summary Analysis 2",
+      "path": "/shared/Executive/Quarterly Operations Review Summary Analysis 2",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Quarterly Operations Review Summary Analysis 2",
+      "last_modified": "2026-08-29T13:44:29.469482",
+      "complexity_score": 1.5
+    },
+    {
+      "analysis_id": "ANALYSIS_36",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Sales Pipeline Forecast Detail Analysis 1",
+      "path": "/shared/Sales/Sales Pipeline Forecast Detail Analysis 1",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Sales Pipeline Forecast Detail Analysis 1",
+      "last_modified": "2026-08-29T13:44:29.469495",
+      "complexity_score": 2.7
+    },
+    {
+      "analysis_id": "ANALYSIS_37",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Sales Pipeline Forecast Summary Analysis 2",
+      "path": "/shared/Sales/Sales Pipeline Forecast Summary Analysis 2",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Sales Pipeline Forecast Summary Analysis 2",
+      "last_modified": "2026-08-29T13:44:29.469505",
+      "complexity_score": 3.9
+    },
+    {
+      "analysis_id": "ANALYSIS_38",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Discounts & Promotions Analysis Detail Analysis 1",
+      "path": "/shared/Sales/Discounts & Promotions Analysis Detail Analysis 1",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Discounts & Promotions Analysis Detail Analysis 1",
+      "last_modified": "2026-08-29T13:44:29.469522",
+      "complexity_score": 5.1
+    },
+    {
+      "analysis_id": "ANALYSIS_39",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_2",
+      "name": "Discounts & Promotions Analysis Summary Analysis 2",
+      "path": "/shared/Sales/Discounts & Promotions Analysis Summary Analysis 2",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "Analysis for Discounts & Promotions Analysis Summary Analysis 2",
+      "last_modified": "2026-08-29T13:44:29.469533",
+      "complexity_score": 6.3
+    },
+    {
+      "analysis_id": "ANALYSIS_40",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_3",
+      "name": "Cash Flow & Receivables Detail Analysis 1",
+      "path": "/shared/Finance/Cash Flow & Receivables Detail Analysis 1",
+      "owner": "bi_author",
+      "subject_area": "Finance",
+      "description": "Analysis for Cash Flow & Receivables Detail Analysis 1",
+      "last_modified": "2026-08-29T13:44:29.469545",
+      "complexity_score": 1.5
+    },
+    {
+      "analysis_id": "ANALYSIS_41",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_3",
+      "name": "Cash Flow & Receivables Summary Analysis 2",
+      "path": "/shared/Finance/Cash Flow & Receivables Summary Analysis 2",
+      "owner": "bi_author",
+      "subject_area": "Finance",
+      "description": "Analysis for Cash Flow & Receivables Summary Analysis 2",
+      "last_modified": "2026-08-29T13:44:29.469558",
+      "complexity_score": 2.7
+    },
+    {
+      "analysis_id": "ANALYSIS_42",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_3",
+      "name": "Budget vs Actual Variance Detail Analysis 1",
+      "path": "/shared/Finance/Budget vs Actual Variance Detail Analysis 1",
+      "owner": "bi_author",
+      "subject_area": "Finance",
+      "description": "Analysis for Budget vs Actual Variance Detail Analysis 1",
+      "last_modified": "2026-08-29T13:44:29.469574",
+      "complexity_score": 3.9
+    },
+    {
+      "analysis_id": "ANALYSIS_43",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_3",
+      "name": "Budget vs Actual Variance Summary Analysis 2",
+      "path": "/shared/Finance/Budget vs Actual Variance Summary Analysis 2",
+      "owner": "bi_author",
+      "subject_area": "Finance",
+      "description": "Analysis for Budget vs Actual Variance Summary Analysis 2",
+      "last_modified": "2026-08-29T13:44:29.469584",
+      "complexity_score": 5.1
+    },
+    {
+      "analysis_id": "ANALYSIS_44",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_4",
+      "name": "Customer Retention & Cohorts Detail Analysis 1",
+      "path": "/shared/Customer/Customer Retention & Cohorts Detail Analysis 1",
+      "owner": "bi_author",
+      "subject_area": "Customer",
+      "description": "Analysis for Customer Retention & Cohorts Detail Analysis 1",
+      "last_modified": "2026-08-29T13:44:29.469597",
+      "complexity_score": 6.3
+    },
+    {
+      "analysis_id": "ANALYSIS_45",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_4",
+      "name": "Customer Retention & Cohorts Summary Analysis 2",
+      "path": "/shared/Customer/Customer Retention & Cohorts Summary Analysis 2",
+      "owner": "bi_author",
+      "subject_area": "Customer",
+      "description": "Analysis for Customer Retention & Cohorts Summary Analysis 2",
+      "last_modified": "2026-08-29T13:44:29.469607",
+      "complexity_score": 1.5
+    },
+    {
+      "analysis_id": "ANALYSIS_46",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_5",
+      "name": "Supplier Risk Overview Detail Analysis 1",
+      "path": "/shared/Supply Chain/Supplier Risk Overview Detail Analysis 1",
+      "owner": "bi_author",
+      "subject_area": "Supply Chain",
+      "description": "Analysis for Supplier Risk Overview Detail Analysis 1",
+      "last_modified": "2026-08-29T13:44:29.469622",
+      "complexity_score": 2.7
+    },
+    {
+      "analysis_id": "ANALYSIS_47",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_5",
+      "name": "Supplier Risk Overview Summary Analysis 2",
+      "path": "/shared/Supply Chain/Supplier Risk Overview Summary Analysis 2",
+      "owner": "bi_author",
+      "subject_area": "Supply Chain",
+      "description": "Analysis for Supplier Risk Overview Summary Analysis 2",
+      "last_modified": "2026-08-29T13:44:29.469632",
+      "complexity_score": 3.9
+    },
+    {
+      "analysis_id": "ANALYSIS_48",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_6",
+      "name": "Overtime & Salary Trends Detail Analysis 1",
+      "path": "/shared/HR/Overtime & Salary Trends Detail Analysis 1",
+      "owner": "bi_author",
+      "subject_area": "Human Resources",
+      "description": "Analysis for Overtime & Salary Trends Detail Analysis 1",
+      "last_modified": "2026-08-29T13:44:29.469646",
+      "complexity_score": 5.1
+    },
+    {
+      "analysis_id": "ANALYSIS_49",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_6",
+      "name": "Overtime & Salary Trends Summary Analysis 2",
+      "path": "/shared/HR/Overtime & Salary Trends Summary Analysis 2",
+      "owner": "bi_author",
+      "subject_area": "Human Resources",
+      "description": "Analysis for Overtime & Salary Trends Summary Analysis 2",
+      "last_modified": "2026-08-29T13:44:29.469660",
+      "complexity_score": 6.3
+    },
+    {
+      "analysis_id": "ANALYSIS_50",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_8",
+      "name": "Legacy Sales Report Archive Detail Analysis 1",
+      "path": "/shared/Archive/Legacy Sales Report Archive Detail Analysis 1",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "",
+      "last_modified": "2026-08-29T13:44:29.469673",
+      "complexity_score": 1.5
+    },
+    {
+      "analysis_id": "ANALYSIS_51",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_8",
+      "name": "Legacy Sales Report Archive Summary Analysis 2",
+      "path": "/shared/Archive/Legacy Sales Report Archive Summary Analysis 2",
+      "owner": "bi_author",
+      "subject_area": "Sales",
+      "description": "",
+      "last_modified": "2026-08-29T13:44:29.469686",
+      "complexity_score": 2.7
+    },
+    {
+      "analysis_id": "ANALYSIS_52",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 52",
+      "path": "/shared/Sales/Subfolder_13/AdHoc Analysis 52",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 52",
+      "last_modified": "2026-08-29T13:44:29.469698",
+      "complexity_score": 1.0
+    },
+    {
+      "analysis_id": "ANALYSIS_53",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 53",
+      "path": "/shared/Sales/Subfolder_14/AdHoc Analysis 53",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 53",
+      "last_modified": "2026-08-29T13:44:29.469711",
+      "complexity_score": 1.8
+    },
+    {
+      "analysis_id": "ANALYSIS_54",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_24",
+      "name": "AdHoc Analysis 54",
+      "path": "/shared/Sales/Subfolder_15/AdHoc Analysis 54",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 54",
+      "last_modified": "2026-08-29T13:44:29.469721",
+      "complexity_score": 2.6
+    },
+    {
+      "analysis_id": "ANALYSIS_55",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 55",
+      "path": "/shared/Sales/Subfolder_16/AdHoc Analysis 55",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 55",
+      "last_modified": "2026-08-29T13:44:29.469730",
+      "complexity_score": 3.4
+    },
+    {
+      "analysis_id": "ANALYSIS_56",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 56",
+      "path": "/shared/Sales/Subfolder_17/AdHoc Analysis 56",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 56",
+      "last_modified": "2026-08-29T13:44:29.469742",
+      "complexity_score": 1.0
+    },
+    {
+      "analysis_id": "ANALYSIS_57",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 57",
+      "path": "/shared/Sales/Subfolder_18/AdHoc Analysis 57",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 57",
+      "last_modified": "2026-08-29T13:44:29.469751",
+      "complexity_score": 1.8
+    },
+    {
+      "analysis_id": "ANALYSIS_58",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 58",
+      "path": "/shared/Sales/Subfolder_19/AdHoc Analysis 58",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 58",
+      "last_modified": "2026-08-29T13:44:29.469759",
+      "complexity_score": 2.6
+    },
+    {
+      "analysis_id": "ANALYSIS_59",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_29",
+      "name": "AdHoc Analysis 59",
+      "path": "/shared/Sales/Subfolder_20/AdHoc Analysis 59",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 59",
+      "last_modified": "2026-08-29T13:44:29.469768",
+      "complexity_score": 3.4
+    },
+    {
+      "analysis_id": "ANALYSIS_60",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 60",
+      "path": "/shared/Sales/Subfolder_21/AdHoc Analysis 60",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 60",
+      "last_modified": "2026-08-29T13:44:29.469776",
+      "complexity_score": 1.0
+    },
+    {
+      "analysis_id": "ANALYSIS_61",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 61",
+      "path": "/shared/Sales/Subfolder_22/AdHoc Analysis 61",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 61",
+      "last_modified": "2026-08-29T13:44:29.469785",
+      "complexity_score": 1.8
+    },
+    {
+      "analysis_id": "ANALYSIS_62",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 62",
+      "path": "/shared/Sales/Subfolder_23/AdHoc Analysis 62",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 62",
+      "last_modified": "2026-08-29T13:44:29.469793",
+      "complexity_score": 2.6
+    },
+    {
+      "analysis_id": "ANALYSIS_63",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 63",
+      "path": "/shared/Sales/Subfolder_24/AdHoc Analysis 63",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 63",
+      "last_modified": "2026-08-29T13:44:29.469802",
+      "complexity_score": 3.4
+    },
+    {
+      "analysis_id": "ANALYSIS_64",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_34",
+      "name": "AdHoc Analysis 64",
+      "path": "/shared/Sales/Subfolder_25/AdHoc Analysis 64",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 64",
+      "last_modified": "2026-08-29T13:44:29.469810",
+      "complexity_score": 1.0
+    },
+    {
+      "analysis_id": "ANALYSIS_65",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 65",
+      "path": "/shared/Sales/Subfolder_26/AdHoc Analysis 65",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 65",
+      "last_modified": "2026-08-29T13:44:29.469819",
+      "complexity_score": 1.8
+    },
+    {
+      "analysis_id": "ANALYSIS_66",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 66",
+      "path": "/shared/Sales/Subfolder_27/AdHoc Analysis 66",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 66",
+      "last_modified": "2026-08-29T13:44:29.469830",
+      "complexity_score": 2.6
+    },
+    {
+      "analysis_id": "ANALYSIS_67",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 67",
+      "path": "/shared/Sales/Subfolder_28/AdHoc Analysis 67",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 67",
+      "last_modified": "2026-08-29T13:44:29.469838",
+      "complexity_score": 3.4
+    },
+    {
+      "analysis_id": "ANALYSIS_68",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 68",
+      "path": "/shared/Sales/Subfolder_29/AdHoc Analysis 68",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 68",
+      "last_modified": "2026-08-29T13:44:29.469847",
+      "complexity_score": 1.0
+    },
+    {
+      "analysis_id": "ANALYSIS_69",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_39",
+      "name": "AdHoc Analysis 69",
+      "path": "/shared/Sales/Subfolder_30/AdHoc Analysis 69",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 69",
+      "last_modified": "2026-08-29T13:44:29.469855",
+      "complexity_score": 1.8
+    },
+    {
+      "analysis_id": "ANALYSIS_70",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 70",
+      "path": "/shared/Sales/Subfolder_31/AdHoc Analysis 70",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 70",
+      "last_modified": "2026-08-29T13:44:29.469866",
+      "complexity_score": 2.6
+    },
+    {
+      "analysis_id": "ANALYSIS_71",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 71",
+      "path": "/shared/Sales/Subfolder_32/AdHoc Analysis 71",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 71",
+      "last_modified": "2026-08-29T13:44:29.469878",
+      "complexity_score": 3.4
+    },
+    {
+      "analysis_id": "ANALYSIS_72",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 72",
+      "path": "/shared/Sales/Subfolder_33/AdHoc Analysis 72",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 72",
+      "last_modified": "2026-08-29T13:44:29.469887",
+      "complexity_score": 1.0
+    },
+    {
+      "analysis_id": "ANALYSIS_73",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 73",
+      "path": "/shared/Sales/Subfolder_34/AdHoc Analysis 73",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 73",
+      "last_modified": "2026-08-29T13:44:29.469895",
+      "complexity_score": 1.8
+    },
+    {
+      "analysis_id": "ANALYSIS_74",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_44",
+      "name": "AdHoc Analysis 74",
+      "path": "/shared/Sales/Subfolder_35/AdHoc Analysis 74",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 74",
+      "last_modified": "2026-08-29T13:44:29.469903",
+      "complexity_score": 2.6
+    },
+    {
+      "analysis_id": "ANALYSIS_75",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 75",
+      "path": "/shared/Sales/Subfolder_36/AdHoc Analysis 75",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 75",
+      "last_modified": "2026-08-29T13:44:29.469912",
+      "complexity_score": 3.4
+    },
+    {
+      "analysis_id": "ANALYSIS_76",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 76",
+      "path": "/shared/Sales/Subfolder_37/AdHoc Analysis 76",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 76",
+      "last_modified": "2026-08-29T13:44:29.469923",
+      "complexity_score": 1.0
+    },
+    {
+      "analysis_id": "ANALYSIS_77",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 77",
+      "path": "/shared/Sales/Subfolder_38/AdHoc Analysis 77",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 77",
+      "last_modified": "2026-08-29T13:44:29.469933",
+      "complexity_score": 1.8
+    },
+    {
+      "analysis_id": "ANALYSIS_78",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 78",
+      "path": "/shared/Sales/Subfolder_39/AdHoc Analysis 78",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 78",
+      "last_modified": "2026-08-29T13:44:29.469942",
+      "complexity_score": 2.6
+    },
+    {
+      "analysis_id": "ANALYSIS_79",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_49",
+      "name": "AdHoc Analysis 79",
+      "path": "/shared/Sales/Subfolder_40/AdHoc Analysis 79",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 79",
+      "last_modified": "2026-08-29T13:44:29.469955",
+      "complexity_score": 3.4
+    },
+    {
+      "analysis_id": "ANALYSIS_80",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 80",
+      "path": "/shared/Sales/Subfolder_1/AdHoc Analysis 80",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 80",
+      "last_modified": "2026-08-29T13:44:29.469964",
+      "complexity_score": 1.0
+    },
+    {
+      "analysis_id": "ANALYSIS_81",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 81",
+      "path": "/shared/Sales/Subfolder_2/AdHoc Analysis 81",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 81",
+      "last_modified": "2026-08-29T13:44:29.469972",
+      "complexity_score": 1.8
+    },
+    {
+      "analysis_id": "ANALYSIS_82",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 82",
+      "path": "/shared/Sales/Subfolder_3/AdHoc Analysis 82",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 82",
+      "last_modified": "2026-08-29T13:44:29.469981",
+      "complexity_score": 2.6
+    },
+    {
+      "analysis_id": "ANALYSIS_83",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 83",
+      "path": "/shared/Sales/Subfolder_4/AdHoc Analysis 83",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 83",
+      "last_modified": "2026-08-29T13:44:29.469991",
+      "complexity_score": 3.4
+    },
+    {
+      "analysis_id": "ANALYSIS_84",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_14",
+      "name": "AdHoc Analysis 84",
+      "path": "/shared/Sales/Subfolder_5/AdHoc Analysis 84",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 84",
+      "last_modified": "2026-08-29T13:44:29.470000",
+      "complexity_score": 1.0
+    },
+    {
+      "analysis_id": "ANALYSIS_85",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 85",
+      "path": "/shared/Sales/Subfolder_6/AdHoc Analysis 85",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 85",
+      "last_modified": "2026-08-29T13:44:29.470008",
+      "complexity_score": 1.8
+    },
+    {
+      "analysis_id": "ANALYSIS_86",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 86",
+      "path": "/shared/Sales/Subfolder_7/AdHoc Analysis 86",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 86",
+      "last_modified": "2026-08-29T13:44:29.470017",
+      "complexity_score": 2.6
+    },
+    {
+      "analysis_id": "ANALYSIS_87",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 87",
+      "path": "/shared/Sales/Subfolder_8/AdHoc Analysis 87",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 87",
+      "last_modified": "2026-08-29T13:44:29.470025",
+      "complexity_score": 3.4
+    },
+    {
+      "analysis_id": "ANALYSIS_88",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 88",
+      "path": "/shared/Sales/Subfolder_9/AdHoc Analysis 88",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 88",
+      "last_modified": "2026-08-29T13:44:29.470036",
+      "complexity_score": 1.0
+    },
+    {
+      "analysis_id": "ANALYSIS_89",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_19",
+      "name": "AdHoc Analysis 89",
+      "path": "/shared/Sales/Subfolder_10/AdHoc Analysis 89",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 89",
+      "last_modified": "2026-08-29T13:44:29.470045",
+      "complexity_score": 1.8
+    },
+    {
+      "analysis_id": "ANALYSIS_90",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 90",
+      "path": "/shared/Sales/Subfolder_11/AdHoc Analysis 90",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 90",
+      "last_modified": "2026-08-29T13:44:29.470131",
+      "complexity_score": 2.6
+    },
+    {
+      "analysis_id": "ANALYSIS_91",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 91",
+      "path": "/shared/Sales/Subfolder_12/AdHoc Analysis 91",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 91",
+      "last_modified": "2026-08-29T13:44:29.470145",
+      "complexity_score": 3.4
+    },
+    {
+      "analysis_id": "ANALYSIS_92",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 92",
+      "path": "/shared/Sales/Subfolder_13/AdHoc Analysis 92",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 92",
+      "last_modified": "2026-08-29T13:44:29.470154",
+      "complexity_score": 1.0
+    },
+    {
+      "analysis_id": "ANALYSIS_93",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 93",
+      "path": "/shared/Sales/Subfolder_14/AdHoc Analysis 93",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 93",
+      "last_modified": "2026-08-29T13:44:29.470162",
+      "complexity_score": 1.8
+    },
+    {
+      "analysis_id": "ANALYSIS_94",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_24",
+      "name": "AdHoc Analysis 94",
+      "path": "/shared/Sales/Subfolder_15/AdHoc Analysis 94",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 94",
+      "last_modified": "2026-08-29T13:44:29.470172",
+      "complexity_score": 2.6
+    },
+    {
+      "analysis_id": "ANALYSIS_95",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 95",
+      "path": "/shared/Sales/Subfolder_16/AdHoc Analysis 95",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 95",
+      "last_modified": "2026-08-29T13:44:29.470183",
+      "complexity_score": 3.4
+    },
+    {
+      "analysis_id": "ANALYSIS_96",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 96",
+      "path": "/shared/Sales/Subfolder_17/AdHoc Analysis 96",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 96",
+      "last_modified": "2026-08-29T13:44:29.470194",
+      "complexity_score": 1.0
+    },
+    {
+      "analysis_id": "ANALYSIS_97",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 97",
+      "path": "/shared/Sales/Subfolder_18/AdHoc Analysis 97",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 97",
+      "last_modified": "2026-08-29T13:44:29.470205",
+      "complexity_score": 1.8
+    },
+    {
+      "analysis_id": "ANALYSIS_98",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 98",
+      "path": "/shared/Sales/Subfolder_19/AdHoc Analysis 98",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 98",
+      "last_modified": "2026-08-29T13:44:29.470215",
+      "complexity_score": 2.6
+    },
+    {
+      "analysis_id": "ANALYSIS_99",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_29",
+      "name": "AdHoc Analysis 99",
+      "path": "/shared/Sales/Subfolder_20/AdHoc Analysis 99",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 99",
+      "last_modified": "2026-08-29T13:44:29.470224",
+      "complexity_score": 3.4
+    },
+    {
+      "analysis_id": "ANALYSIS_100",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 100",
+      "path": "/shared/Sales/Subfolder_21/AdHoc Analysis 100",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 100",
+      "last_modified": "2026-08-29T13:44:29.470233",
+      "complexity_score": 1.0
+    },
+    {
+      "analysis_id": "ANALYSIS_101",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 101",
+      "path": "/shared/Sales/Subfolder_22/AdHoc Analysis 101",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 101",
+      "last_modified": "2026-08-29T13:44:29.470286",
+      "complexity_score": 1.8
+    },
+    {
+      "analysis_id": "ANALYSIS_102",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 102",
+      "path": "/shared/Sales/Subfolder_23/AdHoc Analysis 102",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 102",
+      "last_modified": "2026-08-29T13:44:29.470295",
+      "complexity_score": 2.6
+    },
+    {
+      "analysis_id": "ANALYSIS_103",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 103",
+      "path": "/shared/Sales/Subfolder_24/AdHoc Analysis 103",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 103",
+      "last_modified": "2026-08-29T13:44:29.470303",
+      "complexity_score": 3.4
+    },
+    {
+      "analysis_id": "ANALYSIS_104",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_34",
+      "name": "AdHoc Analysis 104",
+      "path": "/shared/Sales/Subfolder_25/AdHoc Analysis 104",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 104",
+      "last_modified": "2026-08-29T13:44:29.470314",
+      "complexity_score": 1.0
+    },
+    {
+      "analysis_id": "ANALYSIS_105",
+      "catalog_id": "CAT_ACME_001",
+      "folder_id": "FOLD_1",
+      "name": "AdHoc Analysis 105",
+      "path": "/shared/Sales/Subfolder_26/AdHoc Analysis 105",
+      "owner": "analyst",
+      "subject_area": "Sales",
+      "description": "Ad-hoc analysis 105",
+      "last_modified": "2026-08-29T13:44:29.470323",
+      "complexity_score": 1.8
+    }
+  ],
+  "dashboard_analyses": [
+    {
+      "dashboard_id": "DASH_1",
+      "analysis_id": "ANALYSIS_1",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_1",
+      "analysis_id": "ANALYSIS_2",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_1",
+      "analysis_id": "ANALYSIS_3",
+      "page_name": "Page 1",
+      "section_name": "Section 3"
+    },
+    {
+      "dashboard_id": "DASH_1",
+      "analysis_id": "ANALYSIS_4",
+      "page_name": "Page 2",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_1",
+      "analysis_id": "ANALYSIS_5",
+      "page_name": "Page 2",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_2",
+      "analysis_id": "ANALYSIS_6",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_2",
+      "analysis_id": "ANALYSIS_7",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_2",
+      "analysis_id": "ANALYSIS_8",
+      "page_name": "Page 1",
+      "section_name": "Section 3"
+    },
+    {
+      "dashboard_id": "DASH_3",
+      "analysis_id": "ANALYSIS_9",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_3",
+      "analysis_id": "ANALYSIS_10",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_3",
+      "analysis_id": "ANALYSIS_11",
+      "page_name": "Page 1",
+      "section_name": "Section 3"
+    },
+    {
+      "dashboard_id": "DASH_4",
+      "analysis_id": "ANALYSIS_12",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_4",
+      "analysis_id": "ANALYSIS_13",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_4",
+      "analysis_id": "ANALYSIS_14",
+      "page_name": "Page 1",
+      "section_name": "Section 3"
+    },
+    {
+      "dashboard_id": "DASH_5",
+      "analysis_id": "ANALYSIS_15",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_5",
+      "analysis_id": "ANALYSIS_16",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_5",
+      "analysis_id": "ANALYSIS_17",
+      "page_name": "Page 1",
+      "section_name": "Section 3"
+    },
+    {
+      "dashboard_id": "DASH_6",
+      "analysis_id": "ANALYSIS_18",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_6",
+      "analysis_id": "ANALYSIS_19",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_6",
+      "analysis_id": "ANALYSIS_20",
+      "page_name": "Page 1",
+      "section_name": "Section 3"
+    },
+    {
+      "dashboard_id": "DASH_7",
+      "analysis_id": "ANALYSIS_21",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_7",
+      "analysis_id": "ANALYSIS_22",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_7",
+      "analysis_id": "ANALYSIS_23",
+      "page_name": "Page 1",
+      "section_name": "Section 3"
+    },
+    {
+      "dashboard_id": "DASH_8",
+      "analysis_id": "ANALYSIS_24",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_8",
+      "analysis_id": "ANALYSIS_25",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_8",
+      "analysis_id": "ANALYSIS_26",
+      "page_name": "Page 1",
+      "section_name": "Section 3"
+    },
+    {
+      "dashboard_id": "DASH_9",
+      "analysis_id": "ANALYSIS_27",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_9",
+      "analysis_id": "ANALYSIS_28",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_10",
+      "analysis_id": "ANALYSIS_29",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_10",
+      "analysis_id": "ANALYSIS_30",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_10",
+      "analysis_id": "ANALYSIS_31",
+      "page_name": "Page 1",
+      "section_name": "Section 3"
+    },
+    {
+      "dashboard_id": "DASH_11",
+      "analysis_id": "ANALYSIS_32",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_11",
+      "analysis_id": "ANALYSIS_33",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_12",
+      "analysis_id": "ANALYSIS_34",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_12",
+      "analysis_id": "ANALYSIS_35",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_13",
+      "analysis_id": "ANALYSIS_36",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_13",
+      "analysis_id": "ANALYSIS_37",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_14",
+      "analysis_id": "ANALYSIS_38",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_14",
+      "analysis_id": "ANALYSIS_39",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_15",
+      "analysis_id": "ANALYSIS_40",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_15",
+      "analysis_id": "ANALYSIS_41",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_16",
+      "analysis_id": "ANALYSIS_42",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_16",
+      "analysis_id": "ANALYSIS_43",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_17",
+      "analysis_id": "ANALYSIS_44",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_17",
+      "analysis_id": "ANALYSIS_45",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_18",
+      "analysis_id": "ANALYSIS_46",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_18",
+      "analysis_id": "ANALYSIS_47",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_19",
+      "analysis_id": "ANALYSIS_48",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_19",
+      "analysis_id": "ANALYSIS_49",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    },
+    {
+      "dashboard_id": "DASH_20",
+      "analysis_id": "ANALYSIS_50",
+      "page_name": "Page 1",
+      "section_name": "Section 1"
+    },
+    {
+      "dashboard_id": "DASH_20",
+      "analysis_id": "ANALYSIS_51",
+      "page_name": "Page 1",
+      "section_name": "Section 2"
+    }
+  ],
+  "analysis_columns": [
+    {
+      "analysis_id": "ANALYSIS_1",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_1",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_1",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_1",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_1",
+      "presentation_column_id": "PC_SALES_FACT_SALES_DATE_ID",
+      "column_expression": "\"Fact Sales\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_2",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_2",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_2",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_2",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_2",
+      "presentation_column_id": "PC_SALES_FACT_SALES_DATE_ID",
+      "column_expression": "\"Fact Sales\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_2",
+      "presentation_column_id": "PC_SALES_FACT_SALES_EMPLOYEE_ID",
+      "column_expression": "\"Fact Sales\".\"Employee ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 6
+    },
+    {
+      "analysis_id": "ANALYSIS_3",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_3",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_3",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_3",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_4",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_4",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_4",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_4",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_4",
+      "presentation_column_id": "PC_SALES_FACT_SALES_DATE_ID",
+      "column_expression": "\"Fact Sales\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_5",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_5",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_5",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_5",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_5",
+      "presentation_column_id": "PC_SALES_FACT_SALES_DATE_ID",
+      "column_expression": "\"Fact Sales\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_5",
+      "presentation_column_id": "PC_SALES_FACT_SALES_EMPLOYEE_ID",
+      "column_expression": "\"Fact Sales\".\"Employee ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 6
+    },
+    {
+      "analysis_id": "ANALYSIS_6",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_6",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_6",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_6",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_7",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_7",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_7",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_7",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_7",
+      "presentation_column_id": "PC_SALES_FACT_SALES_DATE_ID",
+      "column_expression": "\"Fact Sales\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_8",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_8",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_8",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_8",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_8",
+      "presentation_column_id": "PC_SALES_FACT_SALES_DATE_ID",
+      "column_expression": "\"Fact Sales\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_8",
+      "presentation_column_id": "PC_SALES_FACT_SALES_EMPLOYEE_ID",
+      "column_expression": "\"Fact Sales\".\"Employee ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 6
+    },
+    {
+      "analysis_id": "ANALYSIS_9",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_9",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_9",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_9",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_10",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_10",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_10",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_10",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_10",
+      "presentation_column_id": "PC_SALES_FACT_SALES_DATE_ID",
+      "column_expression": "\"Fact Sales\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_11",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_11",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_11",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_11",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_11",
+      "presentation_column_id": "PC_SALES_FACT_SALES_DATE_ID",
+      "column_expression": "\"Fact Sales\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_11",
+      "presentation_column_id": "PC_SALES_FACT_SALES_EMPLOYEE_ID",
+      "column_expression": "\"Fact Sales\".\"Employee ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 6
+    },
+    {
+      "analysis_id": "ANALYSIS_12",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID",
+      "column_expression": "\"Fact Payments\".\"Payment ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_12",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID",
+      "column_expression": "\"Fact Payments\".\"Account ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_12",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DATE_ID",
+      "column_expression": "\"Fact Payments\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_12",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT",
+      "column_expression": "\"Fact Payments\".\"Payment Amount\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_13",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID",
+      "column_expression": "\"Fact Payments\".\"Payment ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_13",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID",
+      "column_expression": "\"Fact Payments\".\"Account ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_13",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DATE_ID",
+      "column_expression": "\"Fact Payments\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_13",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT",
+      "column_expression": "\"Fact Payments\".\"Payment Amount\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_13",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN",
+      "column_expression": "\"Fact Payments\".\"Discount Taken\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_14",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID",
+      "column_expression": "\"Fact Payments\".\"Payment ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_14",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID",
+      "column_expression": "\"Fact Payments\".\"Account ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_14",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DATE_ID",
+      "column_expression": "\"Fact Payments\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_14",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT",
+      "column_expression": "\"Fact Payments\".\"Payment Amount\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_14",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN",
+      "column_expression": "\"Fact Payments\".\"Discount Taken\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_14",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_LATE_FEE",
+      "column_expression": "\"Fact Payments\".\"Late Fee Charged\"",
+      "usage_type": "FILTER",
+      "sequence_no": 6
+    },
+    {
+      "analysis_id": "ANALYSIS_15",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID",
+      "column_expression": "\"Fact Payments\".\"Payment ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_15",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID",
+      "column_expression": "\"Fact Payments\".\"Account ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_15",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DATE_ID",
+      "column_expression": "\"Fact Payments\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_15",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT",
+      "column_expression": "\"Fact Payments\".\"Payment Amount\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_16",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID",
+      "column_expression": "\"Fact Payments\".\"Payment ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_16",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID",
+      "column_expression": "\"Fact Payments\".\"Account ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_16",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DATE_ID",
+      "column_expression": "\"Fact Payments\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_16",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT",
+      "column_expression": "\"Fact Payments\".\"Payment Amount\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_16",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN",
+      "column_expression": "\"Fact Payments\".\"Discount Taken\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_17",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID",
+      "column_expression": "\"Fact Payments\".\"Payment ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_17",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID",
+      "column_expression": "\"Fact Payments\".\"Account ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_17",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DATE_ID",
+      "column_expression": "\"Fact Payments\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_17",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT",
+      "column_expression": "\"Fact Payments\".\"Payment Amount\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_17",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN",
+      "column_expression": "\"Fact Payments\".\"Discount Taken\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_17",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_LATE_FEE",
+      "column_expression": "\"Fact Payments\".\"Late Fee Charged\"",
+      "usage_type": "FILTER",
+      "sequence_no": 6
+    },
+    {
+      "analysis_id": "ANALYSIS_18",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Metric ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_18",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_18",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_18",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL",
+      "column_expression": "\"Fact Customer Metrics\".\"Lifetime Value\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_19",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Metric ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_19",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_19",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_19",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL",
+      "column_expression": "\"Fact Customer Metrics\".\"Lifetime Value\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_19",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_TICKET_COUNT",
+      "column_expression": "\"Fact Customer Metrics\".\"Support Tickets Count\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_20",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Metric ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_20",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_20",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_20",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL",
+      "column_expression": "\"Fact Customer Metrics\".\"Lifetime Value\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_20",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_TICKET_COUNT",
+      "column_expression": "\"Fact Customer Metrics\".\"Support Tickets Count\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_20",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_CSAT_SCORE",
+      "column_expression": "\"Fact Customer Metrics\".\"Satisfaction Score\"",
+      "usage_type": "FILTER",
+      "sequence_no": 6
+    },
+    {
+      "analysis_id": "ANALYSIS_21",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Metric ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_21",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_21",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_21",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL",
+      "column_expression": "\"Fact Customer Metrics\".\"Lifetime Value\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_22",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Metric ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_22",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_22",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_22",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL",
+      "column_expression": "\"Fact Customer Metrics\".\"Lifetime Value\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_22",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_TICKET_COUNT",
+      "column_expression": "\"Fact Customer Metrics\".\"Support Tickets Count\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_23",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Metric ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_23",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_23",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_23",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL",
+      "column_expression": "\"Fact Customer Metrics\".\"Lifetime Value\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_23",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_TICKET_COUNT",
+      "column_expression": "\"Fact Customer Metrics\".\"Support Tickets Count\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_23",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_CSAT_SCORE",
+      "column_expression": "\"Fact Customer Metrics\".\"Satisfaction Score\"",
+      "usage_type": "FILTER",
+      "sequence_no": 6
+    },
+    {
+      "analysis_id": "ANALYSIS_24",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID",
+      "column_expression": "\"Fact Inventory\".\"Inventory Snapshot ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_24",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID",
+      "column_expression": "\"Fact Inventory\".\"Product ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_24",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID",
+      "column_expression": "\"Fact Inventory\".\"Supplier ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_24",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID",
+      "column_expression": "\"Fact Inventory\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_25",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID",
+      "column_expression": "\"Fact Inventory\".\"Inventory Snapshot ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_25",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID",
+      "column_expression": "\"Fact Inventory\".\"Product ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_25",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID",
+      "column_expression": "\"Fact Inventory\".\"Supplier ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_25",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID",
+      "column_expression": "\"Fact Inventory\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_25",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_HAND",
+      "column_expression": "\"Fact Inventory\".\"Quantity On Hand\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_26",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID",
+      "column_expression": "\"Fact Inventory\".\"Inventory Snapshot ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_26",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID",
+      "column_expression": "\"Fact Inventory\".\"Product ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_26",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID",
+      "column_expression": "\"Fact Inventory\".\"Supplier ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_26",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID",
+      "column_expression": "\"Fact Inventory\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_26",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_HAND",
+      "column_expression": "\"Fact Inventory\".\"Quantity On Hand\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_26",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_ORDER",
+      "column_expression": "\"Fact Inventory\".\"Quantity On Order\"",
+      "usage_type": "FILTER",
+      "sequence_no": 6
+    },
+    {
+      "analysis_id": "ANALYSIS_27",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID",
+      "column_expression": "\"Fact Inventory\".\"Inventory Snapshot ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_27",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID",
+      "column_expression": "\"Fact Inventory\".\"Product ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_27",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID",
+      "column_expression": "\"Fact Inventory\".\"Supplier ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_27",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID",
+      "column_expression": "\"Fact Inventory\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_28",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID",
+      "column_expression": "\"Fact Inventory\".\"Inventory Snapshot ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_28",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID",
+      "column_expression": "\"Fact Inventory\".\"Product ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_28",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID",
+      "column_expression": "\"Fact Inventory\".\"Supplier ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_28",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID",
+      "column_expression": "\"Fact Inventory\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_28",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_HAND",
+      "column_expression": "\"Fact Inventory\".\"Quantity On Hand\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_29",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_PAYROLL_ID",
+      "column_expression": "\"Fact Payroll\".\"Payroll ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_29",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_EMPLOYEE_ID",
+      "column_expression": "\"Fact Payroll\".\"Employee ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_29",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_DATE_ID",
+      "column_expression": "\"Fact Payroll\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_29",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_BASE_SALARY",
+      "column_expression": "\"Fact Payroll\".\"Base Salary Amount\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_29",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_BONUS_AMT",
+      "column_expression": "\"Fact Payroll\".\"Bonus Amount\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_29",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_OT_HOURS",
+      "column_expression": "\"Fact Payroll\".\"Overtime Hours\"",
+      "usage_type": "FILTER",
+      "sequence_no": 6
+    },
+    {
+      "analysis_id": "ANALYSIS_30",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_PAYROLL_ID",
+      "column_expression": "\"Fact Payroll\".\"Payroll ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_30",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_EMPLOYEE_ID",
+      "column_expression": "\"Fact Payroll\".\"Employee ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_30",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_DATE_ID",
+      "column_expression": "\"Fact Payroll\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_30",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_BASE_SALARY",
+      "column_expression": "\"Fact Payroll\".\"Base Salary Amount\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_31",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_PAYROLL_ID",
+      "column_expression": "\"Fact Payroll\".\"Payroll ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_31",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_EMPLOYEE_ID",
+      "column_expression": "\"Fact Payroll\".\"Employee ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_31",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_DATE_ID",
+      "column_expression": "\"Fact Payroll\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_31",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_BASE_SALARY",
+      "column_expression": "\"Fact Payroll\".\"Base Salary Amount\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_31",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_BONUS_AMT",
+      "column_expression": "\"Fact Payroll\".\"Bonus Amount\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_32",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_32",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_32",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_32",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_32",
+      "presentation_column_id": "PC_SALES_FACT_SALES_DATE_ID",
+      "column_expression": "\"Fact Sales\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_32",
+      "presentation_column_id": "PC_SALES_FACT_SALES_EMPLOYEE_ID",
+      "column_expression": "\"Fact Sales\".\"Employee ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 6
+    },
+    {
+      "analysis_id": "ANALYSIS_33",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_33",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_33",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_33",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_34",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_34",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_34",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_34",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_34",
+      "presentation_column_id": "PC_SALES_FACT_SALES_DATE_ID",
+      "column_expression": "\"Fact Sales\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_35",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_35",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_35",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_35",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_35",
+      "presentation_column_id": "PC_SALES_FACT_SALES_DATE_ID",
+      "column_expression": "\"Fact Sales\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_35",
+      "presentation_column_id": "PC_SALES_FACT_SALES_EMPLOYEE_ID",
+      "column_expression": "\"Fact Sales\".\"Employee ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 6
+    },
+    {
+      "analysis_id": "ANALYSIS_36",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_36",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_36",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_36",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_37",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_37",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_37",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_37",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_37",
+      "presentation_column_id": "PC_SALES_FACT_SALES_DATE_ID",
+      "column_expression": "\"Fact Sales\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_38",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_38",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_38",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_38",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_38",
+      "presentation_column_id": "PC_SALES_FACT_SALES_DATE_ID",
+      "column_expression": "\"Fact Sales\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_38",
+      "presentation_column_id": "PC_SALES_FACT_SALES_EMPLOYEE_ID",
+      "column_expression": "\"Fact Sales\".\"Employee ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 6
+    },
+    {
+      "analysis_id": "ANALYSIS_39",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_39",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_39",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_39",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_40",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID",
+      "column_expression": "\"Fact Payments\".\"Payment ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_40",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID",
+      "column_expression": "\"Fact Payments\".\"Account ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_40",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DATE_ID",
+      "column_expression": "\"Fact Payments\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_40",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT",
+      "column_expression": "\"Fact Payments\".\"Payment Amount\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_40",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN",
+      "column_expression": "\"Fact Payments\".\"Discount Taken\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_41",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID",
+      "column_expression": "\"Fact Payments\".\"Payment ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_41",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID",
+      "column_expression": "\"Fact Payments\".\"Account ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_41",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DATE_ID",
+      "column_expression": "\"Fact Payments\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_41",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT",
+      "column_expression": "\"Fact Payments\".\"Payment Amount\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_41",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN",
+      "column_expression": "\"Fact Payments\".\"Discount Taken\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_41",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_LATE_FEE",
+      "column_expression": "\"Fact Payments\".\"Late Fee Charged\"",
+      "usage_type": "FILTER",
+      "sequence_no": 6
+    },
+    {
+      "analysis_id": "ANALYSIS_42",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID",
+      "column_expression": "\"Fact Payments\".\"Payment ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_42",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID",
+      "column_expression": "\"Fact Payments\".\"Account ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_42",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DATE_ID",
+      "column_expression": "\"Fact Payments\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_42",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT",
+      "column_expression": "\"Fact Payments\".\"Payment Amount\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_43",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID",
+      "column_expression": "\"Fact Payments\".\"Payment ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_43",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID",
+      "column_expression": "\"Fact Payments\".\"Account ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_43",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DATE_ID",
+      "column_expression": "\"Fact Payments\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_43",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT",
+      "column_expression": "\"Fact Payments\".\"Payment Amount\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_43",
+      "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN",
+      "column_expression": "\"Fact Payments\".\"Discount Taken\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_44",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Metric ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_44",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_44",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_44",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL",
+      "column_expression": "\"Fact Customer Metrics\".\"Lifetime Value\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_44",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_TICKET_COUNT",
+      "column_expression": "\"Fact Customer Metrics\".\"Support Tickets Count\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_44",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_CSAT_SCORE",
+      "column_expression": "\"Fact Customer Metrics\".\"Satisfaction Score\"",
+      "usage_type": "FILTER",
+      "sequence_no": 6
+    },
+    {
+      "analysis_id": "ANALYSIS_45",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Metric ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_45",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_45",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID",
+      "column_expression": "\"Fact Customer Metrics\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_45",
+      "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL",
+      "column_expression": "\"Fact Customer Metrics\".\"Lifetime Value\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_46",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID",
+      "column_expression": "\"Fact Inventory\".\"Inventory Snapshot ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_46",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID",
+      "column_expression": "\"Fact Inventory\".\"Product ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_46",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID",
+      "column_expression": "\"Fact Inventory\".\"Supplier ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_46",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID",
+      "column_expression": "\"Fact Inventory\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_46",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_HAND",
+      "column_expression": "\"Fact Inventory\".\"Quantity On Hand\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_47",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID",
+      "column_expression": "\"Fact Inventory\".\"Inventory Snapshot ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_47",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID",
+      "column_expression": "\"Fact Inventory\".\"Product ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_47",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID",
+      "column_expression": "\"Fact Inventory\".\"Supplier ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_47",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID",
+      "column_expression": "\"Fact Inventory\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_47",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_HAND",
+      "column_expression": "\"Fact Inventory\".\"Quantity On Hand\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_47",
+      "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_ORDER",
+      "column_expression": "\"Fact Inventory\".\"Quantity On Order\"",
+      "usage_type": "FILTER",
+      "sequence_no": 6
+    },
+    {
+      "analysis_id": "ANALYSIS_48",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_PAYROLL_ID",
+      "column_expression": "\"Fact Payroll\".\"Payroll ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_48",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_EMPLOYEE_ID",
+      "column_expression": "\"Fact Payroll\".\"Employee ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_48",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_DATE_ID",
+      "column_expression": "\"Fact Payroll\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_48",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_BASE_SALARY",
+      "column_expression": "\"Fact Payroll\".\"Base Salary Amount\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_49",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_PAYROLL_ID",
+      "column_expression": "\"Fact Payroll\".\"Payroll ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_49",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_EMPLOYEE_ID",
+      "column_expression": "\"Fact Payroll\".\"Employee ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_49",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_DATE_ID",
+      "column_expression": "\"Fact Payroll\".\"Date ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_49",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_BASE_SALARY",
+      "column_expression": "\"Fact Payroll\".\"Base Salary Amount\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_49",
+      "presentation_column_id": "PC_HR_FACT_PAYROLL_BONUS_AMT",
+      "column_expression": "\"Fact Payroll\".\"Bonus Amount\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_50",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_50",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_50",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_50",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_50",
+      "presentation_column_id": "PC_SALES_FACT_SALES_DATE_ID",
+      "column_expression": "\"Fact Sales\".\"Date ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 5
+    },
+    {
+      "analysis_id": "ANALYSIS_50",
+      "presentation_column_id": "PC_SALES_FACT_SALES_EMPLOYEE_ID",
+      "column_expression": "\"Fact Sales\".\"Employee ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 6
+    },
+    {
+      "analysis_id": "ANALYSIS_51",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_51",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_51",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_51",
+      "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+      "column_expression": "\"Fact Sales\".\"Product ID\"",
+      "usage_type": "FILTER",
+      "sequence_no": 4
+    },
+    {
+      "analysis_id": "ANALYSIS_52",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_52",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_52",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_53",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_53",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_53",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_54",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_54",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_54",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_55",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_55",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_55",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_56",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_56",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_56",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_57",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_57",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_57",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_58",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_58",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_58",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_59",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_59",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_59",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_60",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_60",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_60",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_61",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_61",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_61",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_62",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_62",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_62",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_63",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_63",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_63",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_64",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_64",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_64",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_65",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_65",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_65",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_66",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_66",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_66",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_67",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_67",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_67",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_68",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_68",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_68",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_69",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_69",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_69",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_70",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_70",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_70",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_71",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_71",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_71",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_72",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_72",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_72",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_73",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_73",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_73",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_74",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_74",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_74",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_75",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_75",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_75",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_76",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_76",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_76",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_77",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_77",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_77",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_78",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_78",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_78",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_79",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_79",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_79",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_80",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_80",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_80",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_81",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_81",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_81",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_82",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_82",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_82",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_83",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_83",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_83",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_84",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_84",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_84",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_85",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_85",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_85",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_86",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_86",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_86",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_87",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_87",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_87",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_88",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_88",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_88",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_89",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_89",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_89",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_90",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_90",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_90",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_91",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_91",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_91",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_92",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_92",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_92",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_93",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_93",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_93",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_94",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_94",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_94",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_95",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_95",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_95",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_96",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_96",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_96",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_97",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_97",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_97",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_98",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_98",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_98",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_99",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_99",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_99",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_100",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_100",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_100",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_101",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_101",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_101",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_102",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_102",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_102",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_103",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_103",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_103",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_104",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_104",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_104",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    },
+    {
+      "analysis_id": "ANALYSIS_105",
+      "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+      "column_expression": "\"Fact Sales\".\"Sales ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 1
+    },
+    {
+      "analysis_id": "ANALYSIS_105",
+      "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+      "column_expression": "\"Fact Sales\".\"Order ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 2
+    },
+    {
+      "analysis_id": "ANALYSIS_105",
+      "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+      "column_expression": "\"Fact Sales\".\"Customer ID\"",
+      "usage_type": "SELECT",
+      "sequence_no": 3
+    }
+  ]
+}
