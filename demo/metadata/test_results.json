@@ -1,0 +1,73 @@
+{
+  "timestamp": "2026-08-29T13:57:25.690857",
+  "overall_status": "PASS",
+  "passed": 10,
+  "failed": 0,
+  "pass_rate": "100.0%",
+  "extraction_time": "0.59s",
+  "objects_extracted": 558,
+  "relationships_created": 658,
+  "issues_detected": 13,
+  "tests": [
+    {
+      "test": "RPD extraction",
+      "expected": "Successful",
+      "actual": "Extracted 380 RPD objects",
+      "status": "PASS"
+    },
+    {
+      "test": "Catalog extraction",
+      "expected": "Successful",
+      "actual": "Extracted 178 Catalog objects",
+      "status": "PASS"
+    },
+    {
+      "test": "Subject areas",
+      "expected": ">0",
+      "actual": "5 Subject Areas",
+      "status": "PASS"
+    },
+    {
+      "test": "Dashboard extraction",
+      "expected": ">0",
+      "actual": "20 Dashboards",
+      "status": "PASS"
+    },
+    {
+      "test": "Revenue lineage",
+      "expected": "Complete",
+      "actual": "111 Lineage Records Verified",
+      "status": "PASS"
+    },
+    {
+      "test": "FACT_SALES impact",
+      "expected": ">0 downstream",
+      "actual": "75 Downstream Analyses",
+      "status": "PASS"
+    },
+    {
+      "test": "Search",
+      "expected": "Revenue found",
+      "actual": "Answered: 'COLUMN_LINEAGE'",
+      "status": "PASS"
+    },
+    {
+      "test": "Duplicate detection",
+      "expected": "Test duplicate detected",
+      "actual": "7 Duplicates Found",
+      "status": "PASS"
+    },
+    {
+      "test": "Unused detection",
+      "expected": "Test object detected",
+      "actual": "4 Unused Tables Found",
+      "status": "PASS"
+    },
+    {
+      "test": "Health score",
+      "expected": "Calculated",
+      "actual": "77.0 / 100",
+      "status": "PASS"
+    }
+  ]
+}

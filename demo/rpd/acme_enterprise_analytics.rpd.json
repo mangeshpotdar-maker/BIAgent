@@ -1,0 +1,4110 @@
+{
+  "repository_name": "ACME Enterprise Analytics RPD",
+  "repository_version": "12.2.1.4.0",
+  "disclaimer": "Synthetic RPD fixture used because Oracle RPD creation tooling is not available in this environment.",
+  "label": "DEMO / SYNTHETIC \u2014 NOT PRODUCTION DATA",
+  "physical_databases": [
+    {
+      "database_id": "PDB_ORACLE_DW",
+      "name": "ACME_DATA_WAREHOUSE",
+      "database_type": "ORACLE 19c",
+      "version": "19.3.0.0",
+      "connection_pools": [
+        {
+          "pool_id": "CP_DW_MAIN",
+          "name": "DW_ANALYTICS_POOL",
+          "data_source": "jdbc:oracle:thin:@dw-prod.acme.com:1521/ORCLDW",
+          "username": "ACME_BI_READ",
+          "password_masked": "********",
+          "timeout_seconds": 300,
+          "max_connections": 50
+        }
+      ]
+    }
+  ],
+  "business_models": [
+    {
+      "business_model_id": "BM_SALES",
+      "name": "Sales Analytics",
+      "description": "Sales metrics, revenue, profit, orders, and customer purchase patterns.",
+      "logical_tables": [
+        {
+          "logical_table_id": "LT_FACT_SALES_SALES",
+          "business_model_id": "BM_SALES",
+          "name": "Fact Sales",
+          "description": "Logical Fact table for Fact Sales",
+          "table_type": "Fact",
+          "logical_level": "Detail",
+          "logical_columns": [
+            {
+              "logical_column_id": "LC_SALES_FACT_SALES_SALES_ID",
+              "logical_table_id": "LT_FACT_SALES_SALES",
+              "name": "Sales ID",
+              "description": "Logical column Sales ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "PRIMARY_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_SALES_SALES_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_SALES_ORDER_ID",
+              "logical_table_id": "LT_FACT_SALES_SALES",
+              "name": "Order ID",
+              "description": "Logical column Order ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "FOREIGN_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_SALES_ORDER_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_SALES_CUSTOMER_ID",
+              "logical_table_id": "LT_FACT_SALES_SALES",
+              "name": "Customer ID",
+              "description": "Logical column Customer ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "FOREIGN_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_SALES_CUSTOMER_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_SALES_PRODUCT_ID",
+              "logical_table_id": "LT_FACT_SALES_SALES",
+              "name": "Product ID",
+              "description": "Logical column Product ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "FOREIGN_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_SALES_PRODUCT_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_SALES_DATE_ID",
+              "logical_table_id": "LT_FACT_SALES_SALES",
+              "name": "Date ID",
+              "description": "Logical column Date ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "FOREIGN_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_SALES_DATE_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_SALES_EMPLOYEE_ID",
+              "logical_table_id": "LT_FACT_SALES_SALES",
+              "name": "Employee ID",
+              "description": "Logical column Employee ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "FOREIGN_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_SALES_EMPLOYEE_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_SALES_GROSS_AMOUNT",
+              "logical_table_id": "LT_FACT_SALES_SALES",
+              "name": "Gross Revenue",
+              "description": "",
+              "formula": null,
+              "data_type": "DECIMAL(15,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_SALES_GROSS_AMOUNT"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_SALES_DISCOUNT_AMOUNT",
+              "logical_table_id": "LT_FACT_SALES_SALES",
+              "name": "Discount Amount",
+              "description": "Logical column Discount Amount",
+              "formula": null,
+              "data_type": "DECIMAL(15,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_SALES_DISCOUNT_AMOUNT"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_SALES_NET_AMOUNT",
+              "logical_table_id": "LT_FACT_SALES_SALES",
+              "name": "Net Revenue",
+              "description": "Logical column Net Revenue",
+              "formula": null,
+              "data_type": "DECIMAL(15,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_SALES_NET_AMOUNT"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_SALES_COST_AMOUNT",
+              "logical_table_id": "LT_FACT_SALES_SALES",
+              "name": "Cost",
+              "description": "Logical column Cost",
+              "formula": null,
+              "data_type": "DECIMAL(15,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_SALES_COST_AMOUNT"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_SALES_GROSS_PROFIT",
+              "logical_table_id": "LT_FACT_SALES_SALES",
+              "name": "Gross Profit",
+              "description": "Logical column Gross Profit",
+              "formula": null,
+              "data_type": "DECIMAL(15,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_SALES_GROSS_PROFIT"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_SALES_MARGIN_PCT",
+              "logical_table_id": "LT_FACT_SALES_SALES",
+              "name": "Margin %",
+              "description": "Logical column Margin %",
+              "formula": "Logical Sales Revenue Gross Profit / Logical Sales Revenue Net Revenue",
+              "data_type": "DECIMAL(5,2)",
+              "aggregation_rule": "CUSTOM",
+              "is_measure": true,
+              "is_calculated": true,
+              "physical_mappings": [
+                "PHYC_FACT_SALES_MARGIN_PCT"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_SALES_QTY_SOLD",
+              "logical_table_id": "LT_FACT_SALES_SALES",
+              "name": "Units Sold",
+              "description": "Logical column Units Sold",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_SALES_QTY_SOLD"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_SALES_ORDER_COUNT",
+              "logical_table_id": "LT_FACT_SALES_SALES",
+              "name": "Order Count",
+              "description": "Logical column Order Count",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "COUNT",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_SALES_ORDER_COUNT"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_SALES_AVG_ORDER_VAL",
+              "logical_table_id": "LT_FACT_SALES_SALES",
+              "name": "Average Order Value",
+              "description": "Logical column Average Order Value",
+              "formula": "Logical Sales Revenue Net Revenue / Logical Sales Revenue Order Count",
+              "data_type": "DECIMAL(15,2)",
+              "aggregation_rule": "CUSTOM",
+              "is_measure": true,
+              "is_calculated": true,
+              "physical_mappings": [
+                "PHYC_FACT_SALES_AVG_ORDER_VAL"
+              ]
+            }
+          ]
+        },
+        {
+          "logical_table_id": "LT_FACT_ORDERS_SALES",
+          "business_model_id": "BM_SALES",
+          "name": "Fact Orders",
+          "description": "Logical Fact table for Fact Orders",
+          "table_type": "Fact",
+          "logical_level": "Detail",
+          "logical_columns": [
+            {
+              "logical_column_id": "LC_SALES_FACT_ORDERS_ORDER_KEY",
+              "logical_table_id": "LT_FACT_ORDERS_SALES",
+              "name": "Order Key",
+              "description": "Logical column Order Key",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "PRIMARY_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_ORDERS_ORDER_KEY"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_ORDERS_CUSTOMER_KEY",
+              "logical_table_id": "LT_FACT_ORDERS_SALES",
+              "name": "Customer Key",
+              "description": "Logical column Customer Key",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "FOREIGN_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_ORDERS_CUSTOMER_KEY"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_ORDERS_ORDER_DATE_KEY",
+              "logical_table_id": "LT_FACT_ORDERS_SALES",
+              "name": "Order Date Key",
+              "description": "Logical column Order Date Key",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "FOREIGN_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_ORDERS_ORDER_DATE_KEY"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_ORDERS_TOTAL_AMOUNT",
+              "logical_table_id": "LT_FACT_ORDERS_SALES",
+              "name": "Order Total",
+              "description": "Logical column Order Total",
+              "formula": null,
+              "data_type": "DECIMAL(15,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_ORDERS_TOTAL_AMOUNT"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_ORDERS_FREIGHT_COST",
+              "logical_table_id": "LT_FACT_ORDERS_SALES",
+              "name": "Freight Cost",
+              "description": "Logical column Freight Cost",
+              "formula": null,
+              "data_type": "DECIMAL(10,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_ORDERS_FREIGHT_COST"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_ORDERS_TAX_AMOUNT",
+              "logical_table_id": "LT_FACT_ORDERS_SALES",
+              "name": "Tax Amount",
+              "description": "Logical column Tax Amount",
+              "formula": null,
+              "data_type": "DECIMAL(10,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_ORDERS_TAX_AMOUNT"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_ORDERS_FULFILLMENT_DAYS",
+              "logical_table_id": "LT_FACT_ORDERS_SALES",
+              "name": "Fulfillment Duration Days",
+              "description": "Logical column Fulfillment Duration Days",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "AVG",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_ORDERS_FULFILLMENT_DAYS"
+              ]
+            }
+          ]
+        },
+        {
+          "logical_table_id": "LT_FACT_LEGACY_SALES_SALES",
+          "business_model_id": "BM_SALES",
+          "name": "Fact Legacy Sales",
+          "description": "Logical Fact table for Fact Legacy Sales",
+          "table_type": "Fact",
+          "logical_level": "Detail",
+          "logical_columns": [
+            {
+              "logical_column_id": "LC_SALES_FACT_LEGACY_SALES_LEGACY_ID",
+              "logical_table_id": "LT_FACT_LEGACY_SALES_SALES",
+              "name": "Legacy Sale ID",
+              "description": "Logical column Legacy Sale ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "PRIMARY_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_LEGACY_SALES_LEGACY_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_FACT_LEGACY_SALES_LEGACY_AMT",
+              "logical_table_id": "LT_FACT_LEGACY_SALES_SALES",
+              "name": "Legacy Revenue",
+              "description": "Logical column Legacy Revenue",
+              "formula": null,
+              "data_type": "DECIMAL(15,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_LEGACY_SALES_LEGACY_AMT"
+              ]
+            }
+          ]
+        },
+        {
+          "logical_table_id": "LT_DIM_CUSTOMER_SALES",
+          "business_model_id": "BM_SALES",
+          "name": "Dim Customer",
+          "description": "Logical Dimension table Dim Customer",
+          "table_type": "Dimension",
+          "logical_level": "Detail",
+          "logical_columns": [
+            {
+              "logical_column_id": "LC_SALES_DIM_CUSTOMER_CUSTOMER_ID",
+              "logical_table_id": "LT_DIM_CUSTOMER_SALES",
+              "name": "Customer ID",
+              "description": "Logical column Customer ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_CUSTOMER_CUSTOMER_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_CUSTOMER_CUST_NAME",
+              "logical_table_id": "LT_DIM_CUSTOMER_SALES",
+              "name": "Customer Name",
+              "description": "Logical column Customer Name",
+              "formula": null,
+              "data_type": "VARCHAR(100)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_CUSTOMER_CUST_NAME"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_CUSTOMER_SEGMENT",
+              "logical_table_id": "LT_DIM_CUSTOMER_SALES",
+              "name": "Customer Segment",
+              "description": "Logical column Customer Segment",
+              "formula": null,
+              "data_type": "VARCHAR(50)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_CUSTOMER_SEGMENT"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_CUSTOMER_REGION",
+              "logical_table_id": "LT_DIM_CUSTOMER_SALES",
+              "name": "Customer Region",
+              "description": "Logical column Customer Region",
+              "formula": null,
+              "data_type": "VARCHAR(50)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_CUSTOMER_REGION"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_CUSTOMER_COUNTRY",
+              "logical_table_id": "LT_DIM_CUSTOMER_SALES",
+              "name": "Customer Country",
+              "description": "Logical column Customer Country",
+              "formula": null,
+              "data_type": "VARCHAR(50)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_CUSTOMER_COUNTRY"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_CUSTOMER_CREDIT_LIMIT",
+              "logical_table_id": "LT_DIM_CUSTOMER_SALES",
+              "name": "Credit Limit",
+              "description": "Logical column Credit Limit",
+              "formula": null,
+              "data_type": "DECIMAL(12,2)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_CUSTOMER_CREDIT_LIMIT"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_CUSTOMER_STATUS",
+              "logical_table_id": "LT_DIM_CUSTOMER_SALES",
+              "name": "Account Status",
+              "description": "Logical column Account Status",
+              "formula": null,
+              "data_type": "VARCHAR(20)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_CUSTOMER_STATUS"
+              ]
+            }
+          ]
+        },
+        {
+          "logical_table_id": "LT_DIM_PRODUCT_SALES",
+          "business_model_id": "BM_SALES",
+          "name": "Dim Product",
+          "description": "Logical Dimension table Dim Product",
+          "table_type": "Dimension",
+          "logical_level": "Detail",
+          "logical_columns": [
+            {
+              "logical_column_id": "LC_SALES_DIM_PRODUCT_PRODUCT_ID",
+              "logical_table_id": "LT_DIM_PRODUCT_SALES",
+              "name": "Product ID",
+              "description": "Logical column Product ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_PRODUCT_PRODUCT_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_PRODUCT_PROD_NAME",
+              "logical_table_id": "LT_DIM_PRODUCT_SALES",
+              "name": "Product Name",
+              "description": "Logical column Product Name",
+              "formula": null,
+              "data_type": "VARCHAR(100)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_PRODUCT_PROD_NAME"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_PRODUCT_CATEGORY",
+              "logical_table_id": "LT_DIM_PRODUCT_SALES",
+              "name": "Product Category",
+              "description": "Logical column Product Category",
+              "formula": null,
+              "data_type": "VARCHAR(50)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_PRODUCT_CATEGORY"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_PRODUCT_SUBCATEGORY",
+              "logical_table_id": "LT_DIM_PRODUCT_SALES",
+              "name": "Product Subcategory",
+              "description": "Logical column Product Subcategory",
+              "formula": null,
+              "data_type": "VARCHAR(50)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_PRODUCT_SUBCATEGORY"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_PRODUCT_BRAND",
+              "logical_table_id": "LT_DIM_PRODUCT_SALES",
+              "name": "Brand",
+              "description": "Logical column Brand",
+              "formula": null,
+              "data_type": "VARCHAR(50)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_PRODUCT_BRAND"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_PRODUCT_LIST_PRICE",
+              "logical_table_id": "LT_DIM_PRODUCT_SALES",
+              "name": "Unit List Price",
+              "description": "Logical column Unit List Price",
+              "formula": null,
+              "data_type": "DECIMAL(10,2)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_PRODUCT_LIST_PRICE"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_PRODUCT_UNIT_COST",
+              "logical_table_id": "LT_DIM_PRODUCT_SALES",
+              "name": "Unit Cost",
+              "description": "Logical column Unit Cost",
+              "formula": null,
+              "data_type": "DECIMAL(10,2)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_PRODUCT_UNIT_COST"
+              ]
+            }
+          ]
+        },
+        {
+          "logical_table_id": "LT_DIM_DATE_SALES",
+          "business_model_id": "BM_SALES",
+          "name": "Dim Date",
+          "description": "Logical Dimension table Dim Date",
+          "table_type": "Dimension",
+          "logical_level": "Detail",
+          "logical_columns": [
+            {
+              "logical_column_id": "LC_SALES_DIM_DATE_DATE_ID",
+              "logical_table_id": "LT_DIM_DATE_SALES",
+              "name": "Date ID",
+              "description": "Logical column Date ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_DATE_DATE_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_DATE_FULL_DATE",
+              "logical_table_id": "LT_DIM_DATE_SALES",
+              "name": "Full Date",
+              "description": "Logical column Full Date",
+              "formula": null,
+              "data_type": "DATE",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_DATE_FULL_DATE"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_DATE_YEAR_NUM",
+              "logical_table_id": "LT_DIM_DATE_SALES",
+              "name": "Year",
+              "description": "Logical column Year",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_DATE_YEAR_NUM"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_DATE_QUARTER_NAME",
+              "logical_table_id": "LT_DIM_DATE_SALES",
+              "name": "Quarter",
+              "description": "Logical column Quarter",
+              "formula": null,
+              "data_type": "VARCHAR(10)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_DATE_QUARTER_NAME"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_DATE_MONTH_NAME",
+              "logical_table_id": "LT_DIM_DATE_SALES",
+              "name": "Month",
+              "description": "Logical column Month",
+              "formula": null,
+              "data_type": "VARCHAR(20)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_DATE_MONTH_NAME"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_DATE_MONTH_NUM",
+              "logical_table_id": "LT_DIM_DATE_SALES",
+              "name": "Month Number",
+              "description": "Logical column Month Number",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_DATE_MONTH_NUM"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_DATE_DAY_NAME",
+              "logical_table_id": "LT_DIM_DATE_SALES",
+              "name": "Day of Week",
+              "description": "Logical column Day of Week",
+              "formula": null,
+              "data_type": "VARCHAR(15)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_DATE_DAY_NAME"
+              ]
+            }
+          ]
+        },
+        {
+          "logical_table_id": "LT_DIM_EMPLOYEE_SALES",
+          "business_model_id": "BM_SALES",
+          "name": "Dim Employee",
+          "description": "Logical Dimension table Dim Employee",
+          "table_type": "Dimension",
+          "logical_level": "Detail",
+          "logical_columns": [
+            {
+              "logical_column_id": "LC_SALES_DIM_EMPLOYEE_EMPLOYEE_ID",
+              "logical_table_id": "LT_DIM_EMPLOYEE_SALES",
+              "name": "Employee ID",
+              "description": "Logical column Employee ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_EMPLOYEE_EMPLOYEE_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_EMPLOYEE_EMP_NAME",
+              "logical_table_id": "LT_DIM_EMPLOYEE_SALES",
+              "name": "Employee Name",
+              "description": "Logical column Employee Name",
+              "formula": null,
+              "data_type": "VARCHAR(100)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_EMPLOYEE_EMP_NAME"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_EMPLOYEE_JOB_TITLE",
+              "logical_table_id": "LT_DIM_EMPLOYEE_SALES",
+              "name": "Job Title",
+              "description": "Logical column Job Title",
+              "formula": null,
+              "data_type": "VARCHAR(50)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_EMPLOYEE_JOB_TITLE"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_EMPLOYEE_DEPT_NAME",
+              "logical_table_id": "LT_DIM_EMPLOYEE_SALES",
+              "name": "Department",
+              "description": "Logical column Department",
+              "formula": null,
+              "data_type": "VARCHAR(50)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_EMPLOYEE_DEPT_NAME"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SALES_DIM_EMPLOYEE_SALES_REGION",
+              "logical_table_id": "LT_DIM_EMPLOYEE_SALES",
+              "name": "Sales Region",
+              "description": "Logical column Sales Region",
+              "formula": null,
+              "data_type": "VARCHAR(50)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_EMPLOYEE_SALES_REGION"
+              ]
+            }
+          ]
+        }
+      ],
+      "logical_joins": [
+        {
+          "logical_join_id": "LJ_SALES_SALES_CUST",
+          "business_model_id": "BM_SALES",
+          "left_table_id": "LT_FACT_SALES_SALES",
+          "right_table_id": "LT_DIM_CUSTOMER_SALES",
+          "join_expression": "FACT_SALES.CUSTOMER_ID = DIM_CUSTOMER.CUSTOMER_ID",
+          "join_type": "INNER",
+          "cardinality": "N:1"
+        }
+      ]
+    },
+    {
+      "business_model_id": "BM_FINANCE",
+      "name": "Finance Analytics",
+      "description": "Financial ledgers, payments, profitability, revenue tracking, budget vs actual.",
+      "logical_tables": [
+        {
+          "logical_table_id": "LT_FACT_PAYMENTS_FINANCE",
+          "business_model_id": "BM_FINANCE",
+          "name": "Fact Payments",
+          "description": "Logical Fact table for Fact Payments",
+          "table_type": "Fact",
+          "logical_level": "Detail",
+          "logical_columns": [
+            {
+              "logical_column_id": "LC_FINANCE_FACT_PAYMENTS_PAYMENT_ID",
+              "logical_table_id": "LT_FACT_PAYMENTS_FINANCE",
+              "name": "Payment ID",
+              "description": "Logical column Payment ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "PRIMARY_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_PAYMENTS_PAYMENT_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID",
+              "logical_table_id": "LT_FACT_PAYMENTS_FINANCE",
+              "name": "Account ID",
+              "description": "Logical column Account ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "FOREIGN_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_PAYMENTS_ACCOUNT_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_FACT_PAYMENTS_DATE_ID",
+              "logical_table_id": "LT_FACT_PAYMENTS_FINANCE",
+              "name": "Date ID",
+              "description": "Logical column Date ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "FOREIGN_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_PAYMENTS_DATE_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT",
+              "logical_table_id": "LT_FACT_PAYMENTS_FINANCE",
+              "name": "Payment Amount",
+              "description": "Logical column Payment Amount",
+              "formula": null,
+              "data_type": "DECIMAL(15,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_PAYMENTS_PAYMENT_AMOUNT"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN",
+              "logical_table_id": "LT_FACT_PAYMENTS_FINANCE",
+              "name": "Discount Taken",
+              "description": "Logical column Discount Taken",
+              "formula": null,
+              "data_type": "DECIMAL(10,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_PAYMENTS_DISCOUNT_TAKEN"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_FACT_PAYMENTS_LATE_FEE",
+              "logical_table_id": "LT_FACT_PAYMENTS_FINANCE",
+              "name": "Late Fee Charged",
+              "description": "Logical column Late Fee Charged",
+              "formula": null,
+              "data_type": "DECIMAL(10,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_PAYMENTS_LATE_FEE"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_FACT_PAYMENTS_PROC_DAYS",
+              "logical_table_id": "LT_FACT_PAYMENTS_FINANCE",
+              "name": "Processing Days",
+              "description": "Logical column Processing Days",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "AVG",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_PAYMENTS_PROC_DAYS"
+              ]
+            }
+          ]
+        },
+        {
+          "logical_table_id": "LT_FACT_GL_BALANCES_FINANCE",
+          "business_model_id": "BM_FINANCE",
+          "name": "Fact General Ledger",
+          "description": "Logical Fact table for Fact General Ledger",
+          "table_type": "Fact",
+          "logical_level": "Detail",
+          "logical_columns": [
+            {
+              "logical_column_id": "LC_FINANCE_FACT_GL_BALANCES_GL_ID",
+              "logical_table_id": "LT_FACT_GL_BALANCES_FINANCE",
+              "name": "GL Entry ID",
+              "description": "Logical column GL Entry ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "PRIMARY_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_GL_BALANCES_GL_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_FACT_GL_BALANCES_ACCOUNT_ID",
+              "logical_table_id": "LT_FACT_GL_BALANCES_FINANCE",
+              "name": "Account ID",
+              "description": "Logical column Account ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "FOREIGN_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_GL_BALANCES_ACCOUNT_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_FACT_GL_BALANCES_DATE_ID",
+              "logical_table_id": "LT_FACT_GL_BALANCES_FINANCE",
+              "name": "Date ID",
+              "description": "Logical column Date ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "FOREIGN_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_GL_BALANCES_DATE_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_FACT_GL_BALANCES_DEBIT_AMT",
+              "logical_table_id": "LT_FACT_GL_BALANCES_FINANCE",
+              "name": "Debit Amount",
+              "description": "Logical column Debit Amount",
+              "formula": null,
+              "data_type": "DECIMAL(15,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_GL_BALANCES_DEBIT_AMT"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_FACT_GL_BALANCES_CREDIT_AMT",
+              "logical_table_id": "LT_FACT_GL_BALANCES_FINANCE",
+              "name": "Credit Amount",
+              "description": "Logical column Credit Amount",
+              "formula": null,
+              "data_type": "DECIMAL(15,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_GL_BALANCES_CREDIT_AMT"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_FACT_GL_BALANCES_NET_BAL",
+              "logical_table_id": "LT_FACT_GL_BALANCES_FINANCE",
+              "name": "Net Balance",
+              "description": "Logical column Net Balance",
+              "formula": null,
+              "data_type": "DECIMAL(15,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_GL_BALANCES_NET_BAL"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_FACT_GL_BALANCES_BUDGET_AMT",
+              "logical_table_id": "LT_FACT_GL_BALANCES_FINANCE",
+              "name": "Budget Amount",
+              "description": "Logical column Budget Amount",
+              "formula": null,
+              "data_type": "DECIMAL(15,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_GL_BALANCES_BUDGET_AMT"
+              ]
+            }
+          ]
+        },
+        {
+          "logical_table_id": "LT_DIM_GL_ACCOUNT_FINANCE",
+          "business_model_id": "BM_FINANCE",
+          "name": "Dim GL Account",
+          "description": "Logical Dimension table Dim GL Account",
+          "table_type": "Dimension",
+          "logical_level": "Detail",
+          "logical_columns": [
+            {
+              "logical_column_id": "LC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_ID",
+              "logical_table_id": "LT_DIM_GL_ACCOUNT_FINANCE",
+              "name": "Account ID",
+              "description": "Logical column Account ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_GL_ACCOUNT_ACCOUNT_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_NUM",
+              "logical_table_id": "LT_DIM_GL_ACCOUNT_FINANCE",
+              "name": "Account Number",
+              "description": "Logical column Account Number",
+              "formula": null,
+              "data_type": "VARCHAR(30)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_GL_ACCOUNT_ACCOUNT_NUM"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_NAME",
+              "logical_table_id": "LT_DIM_GL_ACCOUNT_FINANCE",
+              "name": "Account Name",
+              "description": "Logical column Account Name",
+              "formula": null,
+              "data_type": "VARCHAR(100)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_GL_ACCOUNT_ACCOUNT_NAME"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_TYPE",
+              "logical_table_id": "LT_DIM_GL_ACCOUNT_FINANCE",
+              "name": "Account Type",
+              "description": "Logical column Account Type",
+              "formula": null,
+              "data_type": "VARCHAR(30)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_GL_ACCOUNT_ACCOUNT_TYPE"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_DIM_GL_ACCOUNT_FS_LINE",
+              "logical_table_id": "LT_DIM_GL_ACCOUNT_FINANCE",
+              "name": "Financial Statement Line",
+              "description": "Logical column Financial Statement Line",
+              "formula": null,
+              "data_type": "VARCHAR(50)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_GL_ACCOUNT_FS_LINE"
+              ]
+            }
+          ]
+        },
+        {
+          "logical_table_id": "LT_DIM_DATE_FINANCE",
+          "business_model_id": "BM_FINANCE",
+          "name": "Dim Date",
+          "description": "Logical Dimension table Dim Date",
+          "table_type": "Dimension",
+          "logical_level": "Detail",
+          "logical_columns": [
+            {
+              "logical_column_id": "LC_FINANCE_DIM_DATE_DATE_ID",
+              "logical_table_id": "LT_DIM_DATE_FINANCE",
+              "name": "Date ID",
+              "description": "Logical column Date ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_DATE_DATE_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_DIM_DATE_FULL_DATE",
+              "logical_table_id": "LT_DIM_DATE_FINANCE",
+              "name": "Full Date",
+              "description": "Logical column Full Date",
+              "formula": null,
+              "data_type": "DATE",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_DATE_FULL_DATE"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_DIM_DATE_YEAR_NUM",
+              "logical_table_id": "LT_DIM_DATE_FINANCE",
+              "name": "Year",
+              "description": "Logical column Year",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_DATE_YEAR_NUM"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_DIM_DATE_QUARTER_NAME",
+              "logical_table_id": "LT_DIM_DATE_FINANCE",
+              "name": "Quarter",
+              "description": "Logical column Quarter",
+              "formula": null,
+              "data_type": "VARCHAR(10)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_DATE_QUARTER_NAME"
+              ]
+            },
+            {
+              "logical_column_id": "LC_FINANCE_DIM_DATE_MONTH_NAME",
+              "logical_table_id": "LT_DIM_DATE_FINANCE",
+              "name": "Month",
+              "description": "Logical column Month",
+              "formula": null,
+              "data_type": "VARCHAR(20)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_DATE_MONTH_NAME"
+              ]
+            }
+          ]
+        }
+      ],
+      "logical_joins": [
+        {
+          "logical_join_id": "LJ_FINANCE_SALES_CUST",
+          "business_model_id": "BM_FINANCE",
+          "left_table_id": "LT_FACT_PAYMENTS_FINANCE",
+          "right_table_id": "LT_DIM_GL_ACCOUNT_FINANCE",
+          "join_expression": "FACT_PAYMENTS.CUSTOMER_ID = DIM_GL_ACCOUNT.CUSTOMER_ID",
+          "join_type": "INNER",
+          "cardinality": "N:1"
+        }
+      ]
+    },
+    {
+      "business_model_id": "BM_CUSTOMER",
+      "name": "Customer Analytics",
+      "description": "Customer 360 view, engagement, lifetime value, churn risk, credit.",
+      "logical_tables": [
+        {
+          "logical_table_id": "LT_FACT_CUSTOMER_METRICS_CUSTOMER",
+          "business_model_id": "BM_CUSTOMER",
+          "name": "Fact Customer Metrics",
+          "description": "Logical Fact table for Fact Customer Metrics",
+          "table_type": "Fact",
+          "logical_level": "Detail",
+          "logical_columns": [
+            {
+              "logical_column_id": "LC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID",
+              "logical_table_id": "LT_FACT_CUSTOMER_METRICS_CUSTOMER",
+              "name": "Metric ID",
+              "description": "Logical column Metric ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "PRIMARY_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_CUSTOMER_METRICS_METRIC_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID",
+              "logical_table_id": "LT_FACT_CUSTOMER_METRICS_CUSTOMER",
+              "name": "Customer ID",
+              "description": "Logical column Customer ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "FOREIGN_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_CUSTOMER_METRICS_CUSTOMER_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID",
+              "logical_table_id": "LT_FACT_CUSTOMER_METRICS_CUSTOMER",
+              "name": "Date ID",
+              "description": "Logical column Date ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "FOREIGN_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_CUSTOMER_METRICS_DATE_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL",
+              "logical_table_id": "LT_FACT_CUSTOMER_METRICS_CUSTOMER",
+              "name": "Lifetime Value",
+              "description": "Logical column Lifetime Value",
+              "formula": null,
+              "data_type": "DECIMAL(15,2)",
+              "aggregation_rule": "MAX",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_CUSTOMER_METRICS_LIFETIME_VAL"
+              ]
+            },
+            {
+              "logical_column_id": "LC_CUSTOMER_FACT_CUSTOMER_METRICS_TICKET_COUNT",
+              "logical_table_id": "LT_FACT_CUSTOMER_METRICS_CUSTOMER",
+              "name": "Support Tickets Count",
+              "description": "Logical column Support Tickets Count",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_CUSTOMER_METRICS_TICKET_COUNT"
+              ]
+            },
+            {
+              "logical_column_id": "LC_CUSTOMER_FACT_CUSTOMER_METRICS_CSAT_SCORE",
+              "logical_table_id": "LT_FACT_CUSTOMER_METRICS_CUSTOMER",
+              "name": "Satisfaction Score",
+              "description": "Logical column Satisfaction Score",
+              "formula": null,
+              "data_type": "DECIMAL(3,2)",
+              "aggregation_rule": "AVG",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_CUSTOMER_METRICS_CSAT_SCORE"
+              ]
+            },
+            {
+              "logical_column_id": "LC_CUSTOMER_FACT_CUSTOMER_METRICS_CHURN_RISK",
+              "logical_table_id": "LT_FACT_CUSTOMER_METRICS_CUSTOMER",
+              "name": "Churn Risk Index",
+              "description": "Logical column Churn Risk Index",
+              "formula": null,
+              "data_type": "DECIMAL(5,2)",
+              "aggregation_rule": "AVG",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_CUSTOMER_METRICS_CHURN_RISK"
+              ]
+            }
+          ]
+        },
+        {
+          "logical_table_id": "LT_DIM_CUSTOMER_CUSTOMER",
+          "business_model_id": "BM_CUSTOMER",
+          "name": "Dim Customer Details",
+          "description": "Logical Dimension table Dim Customer Details",
+          "table_type": "Dimension",
+          "logical_level": "Detail",
+          "logical_columns": [
+            {
+              "logical_column_id": "LC_CUSTOMER_DIM_CUSTOMER_CUSTOMER_ID",
+              "logical_table_id": "LT_DIM_CUSTOMER_CUSTOMER",
+              "name": "Customer ID",
+              "description": "Logical column Customer ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_CUSTOMER_CUSTOMER_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_CUSTOMER_DIM_CUSTOMER_CUST_NAME",
+              "logical_table_id": "LT_DIM_CUSTOMER_CUSTOMER",
+              "name": "Customer Name",
+              "description": "Logical column Customer Name",
+              "formula": null,
+              "data_type": "VARCHAR(100)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_CUSTOMER_CUST_NAME"
+              ]
+            },
+            {
+              "logical_column_id": "LC_CUSTOMER_DIM_CUSTOMER_EMAIL_DOMAIN",
+              "logical_table_id": "LT_DIM_CUSTOMER_CUSTOMER",
+              "name": "Email Domain",
+              "description": "Logical column Email Domain",
+              "formula": null,
+              "data_type": "VARCHAR(50)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_CUSTOMER_EMAIL_DOMAIN"
+              ]
+            },
+            {
+              "logical_column_id": "LC_CUSTOMER_DIM_CUSTOMER_INDUSTRY",
+              "logical_table_id": "LT_DIM_CUSTOMER_CUSTOMER",
+              "name": "Industry",
+              "description": "Logical column Industry",
+              "formula": null,
+              "data_type": "VARCHAR(50)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_CUSTOMER_INDUSTRY"
+              ]
+            },
+            {
+              "logical_column_id": "LC_CUSTOMER_DIM_CUSTOMER_TIER_LEVEL",
+              "logical_table_id": "LT_DIM_CUSTOMER_CUSTOMER",
+              "name": "Tier Level",
+              "description": "Logical column Tier Level",
+              "formula": null,
+              "data_type": "VARCHAR(20)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_CUSTOMER_TIER_LEVEL"
+              ]
+            }
+          ]
+        }
+      ],
+      "logical_joins": [
+        {
+          "logical_join_id": "LJ_CUSTOMER_SALES_CUST",
+          "business_model_id": "BM_CUSTOMER",
+          "left_table_id": "LT_FACT_CUSTOMER_METRICS_CUSTOMER",
+          "right_table_id": "LT_DIM_CUSTOMER_CUSTOMER",
+          "join_expression": "FACT_CUSTOMER_METRICS.CUSTOMER_ID = DIM_CUSTOMER.CUSTOMER_ID",
+          "join_type": "INNER",
+          "cardinality": "N:1"
+        }
+      ]
+    },
+    {
+      "business_model_id": "BM_SUPPLY_CHAIN",
+      "name": "Supply Chain Analytics",
+      "description": "Inventory levels, warehouse management, supplier performance, shipping status.",
+      "logical_tables": [
+        {
+          "logical_table_id": "LT_FACT_INVENTORY_SUPPLY_CHAIN",
+          "business_model_id": "BM_SUPPLY_CHAIN",
+          "name": "Fact Inventory",
+          "description": "Logical Fact table for Fact Inventory",
+          "table_type": "Fact",
+          "logical_level": "Detail",
+          "logical_columns": [
+            {
+              "logical_column_id": "LC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID",
+              "logical_table_id": "LT_FACT_INVENTORY_SUPPLY_CHAIN",
+              "name": "Inventory Snapshot ID",
+              "description": "Logical column Inventory Snapshot ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "PRIMARY_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_INVENTORY_SNAPSHOT_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID",
+              "logical_table_id": "LT_FACT_INVENTORY_SUPPLY_CHAIN",
+              "name": "Product ID",
+              "description": "Logical column Product ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "FOREIGN_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_INVENTORY_PRODUCT_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID",
+              "logical_table_id": "LT_FACT_INVENTORY_SUPPLY_CHAIN",
+              "name": "Supplier ID",
+              "description": "Logical column Supplier ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "FOREIGN_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_INVENTORY_SUPPLIER_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID",
+              "logical_table_id": "LT_FACT_INVENTORY_SUPPLY_CHAIN",
+              "name": "Date ID",
+              "description": "Logical column Date ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "FOREIGN_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_INVENTORY_DATE_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_HAND",
+              "logical_table_id": "LT_FACT_INVENTORY_SUPPLY_CHAIN",
+              "name": "Quantity On Hand",
+              "description": "Logical column Quantity On Hand",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_INVENTORY_QTY_ON_HAND"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_ORDER",
+              "logical_table_id": "LT_FACT_INVENTORY_SUPPLY_CHAIN",
+              "name": "Quantity On Order",
+              "description": "Logical column Quantity On Order",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_INVENTORY_QTY_ON_ORDER"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SUPPLY_CHAIN_FACT_INVENTORY_INV_VAL",
+              "logical_table_id": "LT_FACT_INVENTORY_SUPPLY_CHAIN",
+              "name": "Inventory Value",
+              "description": "Logical column Inventory Value",
+              "formula": null,
+              "data_type": "DECIMAL(15,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_INVENTORY_INV_VAL"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SUPPLY_CHAIN_FACT_INVENTORY_STOCKOUT_DAYS",
+              "logical_table_id": "LT_FACT_INVENTORY_SUPPLY_CHAIN",
+              "name": "Stockout Days",
+              "description": "Logical column Stockout Days",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_INVENTORY_STOCKOUT_DAYS"
+              ]
+            }
+          ]
+        },
+        {
+          "logical_table_id": "LT_DIM_SUPPLIER_SUPPLY_CHAIN",
+          "business_model_id": "BM_SUPPLY_CHAIN",
+          "name": "Dim Supplier",
+          "description": "Logical Dimension table Dim Supplier",
+          "table_type": "Dimension",
+          "logical_level": "Detail",
+          "logical_columns": [
+            {
+              "logical_column_id": "LC_SUPPLY_CHAIN_DIM_SUPPLIER_SUPPLIER_ID",
+              "logical_table_id": "LT_DIM_SUPPLIER_SUPPLY_CHAIN",
+              "name": "Supplier ID",
+              "description": "Logical column Supplier ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_SUPPLIER_SUPPLIER_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SUPPLY_CHAIN_DIM_SUPPLIER_SUPP_NAME",
+              "logical_table_id": "LT_DIM_SUPPLIER_SUPPLY_CHAIN",
+              "name": "Supplier Name",
+              "description": "Logical column Supplier Name",
+              "formula": null,
+              "data_type": "VARCHAR(100)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_SUPPLIER_SUPP_NAME"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SUPPLY_CHAIN_DIM_SUPPLIER_RATING",
+              "logical_table_id": "LT_DIM_SUPPLIER_SUPPLY_CHAIN",
+              "name": "Supplier Rating",
+              "description": "Logical column Supplier Rating",
+              "formula": null,
+              "data_type": "VARCHAR(10)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_SUPPLIER_RATING"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SUPPLY_CHAIN_DIM_SUPPLIER_LEAD_TIME_DAYS",
+              "logical_table_id": "LT_DIM_SUPPLIER_SUPPLY_CHAIN",
+              "name": "Lead Time Days",
+              "description": "Logical column Lead Time Days",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_SUPPLIER_LEAD_TIME_DAYS"
+              ]
+            }
+          ]
+        },
+        {
+          "logical_table_id": "LT_DIM_PRODUCT_SUPPLY_CHAIN",
+          "business_model_id": "BM_SUPPLY_CHAIN",
+          "name": "Dim Product",
+          "description": "Logical Dimension table Dim Product",
+          "table_type": "Dimension",
+          "logical_level": "Detail",
+          "logical_columns": [
+            {
+              "logical_column_id": "LC_SUPPLY_CHAIN_DIM_PRODUCT_PRODUCT_ID",
+              "logical_table_id": "LT_DIM_PRODUCT_SUPPLY_CHAIN",
+              "name": "Product ID",
+              "description": "Logical column Product ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_PRODUCT_PRODUCT_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_SUPPLY_CHAIN_DIM_PRODUCT_PROD_NAME",
+              "logical_table_id": "LT_DIM_PRODUCT_SUPPLY_CHAIN",
+              "name": "Product Name",
+              "description": "Logical column Product Name",
+              "formula": null,
+              "data_type": "VARCHAR(100)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_PRODUCT_PROD_NAME"
+              ]
+            }
+          ]
+        }
+      ],
+      "logical_joins": [
+        {
+          "logical_join_id": "LJ_SUPPLY_CHAIN_SALES_CUST",
+          "business_model_id": "BM_SUPPLY_CHAIN",
+          "left_table_id": "LT_FACT_INVENTORY_SUPPLY_CHAIN",
+          "right_table_id": "LT_DIM_SUPPLIER_SUPPLY_CHAIN",
+          "join_expression": "FACT_INVENTORY.CUSTOMER_ID = DIM_SUPPLIER.CUSTOMER_ID",
+          "join_type": "INNER",
+          "cardinality": "N:1"
+        }
+      ]
+    },
+    {
+      "business_model_id": "BM_HR",
+      "name": "HR Analytics",
+      "description": "Workforce planning, employee turnover, headcount, payroll costs.",
+      "logical_tables": [
+        {
+          "logical_table_id": "LT_FACT_PAYROLL_HR",
+          "business_model_id": "BM_HR",
+          "name": "Fact Payroll",
+          "description": "Logical Fact table for Fact Payroll",
+          "table_type": "Fact",
+          "logical_level": "Detail",
+          "logical_columns": [
+            {
+              "logical_column_id": "LC_HR_FACT_PAYROLL_PAYROLL_ID",
+              "logical_table_id": "LT_FACT_PAYROLL_HR",
+              "name": "Payroll ID",
+              "description": "Logical column Payroll ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "PRIMARY_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_PAYROLL_PAYROLL_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_HR_FACT_PAYROLL_EMPLOYEE_ID",
+              "logical_table_id": "LT_FACT_PAYROLL_HR",
+              "name": "Employee ID",
+              "description": "Logical column Employee ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "FOREIGN_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_PAYROLL_EMPLOYEE_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_HR_FACT_PAYROLL_DATE_ID",
+              "logical_table_id": "LT_FACT_PAYROLL_HR",
+              "name": "Date ID",
+              "description": "Logical column Date ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "FOREIGN_KEY",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_PAYROLL_DATE_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_HR_FACT_PAYROLL_BASE_SALARY",
+              "logical_table_id": "LT_FACT_PAYROLL_HR",
+              "name": "Base Salary Amount",
+              "description": "Logical column Base Salary Amount",
+              "formula": null,
+              "data_type": "DECIMAL(12,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_PAYROLL_BASE_SALARY"
+              ]
+            },
+            {
+              "logical_column_id": "LC_HR_FACT_PAYROLL_BONUS_AMT",
+              "logical_table_id": "LT_FACT_PAYROLL_HR",
+              "name": "Bonus Amount",
+              "description": "Logical column Bonus Amount",
+              "formula": null,
+              "data_type": "DECIMAL(12,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_PAYROLL_BONUS_AMT"
+              ]
+            },
+            {
+              "logical_column_id": "LC_HR_FACT_PAYROLL_OT_HOURS",
+              "logical_table_id": "LT_FACT_PAYROLL_HR",
+              "name": "Overtime Hours",
+              "description": "Logical column Overtime Hours",
+              "formula": null,
+              "data_type": "DECIMAL(6,2)",
+              "aggregation_rule": "SUM",
+              "is_measure": true,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_FACT_PAYROLL_OT_HOURS"
+              ]
+            }
+          ]
+        },
+        {
+          "logical_table_id": "LT_DIM_EMPLOYEE_HR",
+          "business_model_id": "BM_HR",
+          "name": "Dim Employee Details",
+          "description": "Logical Dimension table Dim Employee Details",
+          "table_type": "Dimension",
+          "logical_level": "Detail",
+          "logical_columns": [
+            {
+              "logical_column_id": "LC_HR_DIM_EMPLOYEE_EMPLOYEE_ID",
+              "logical_table_id": "LT_DIM_EMPLOYEE_HR",
+              "name": "Employee ID",
+              "description": "Logical column Employee ID",
+              "formula": null,
+              "data_type": "INTEGER",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_EMPLOYEE_EMPLOYEE_ID"
+              ]
+            },
+            {
+              "logical_column_id": "LC_HR_DIM_EMPLOYEE_EMP_NAME",
+              "logical_table_id": "LT_DIM_EMPLOYEE_HR",
+              "name": "Employee Name",
+              "description": "Logical column Employee Name",
+              "formula": null,
+              "data_type": "VARCHAR(100)",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_EMPLOYEE_EMP_NAME"
+              ]
+            },
+            {
+              "logical_column_id": "LC_HR_DIM_EMPLOYEE_HIRE_DATE",
+              "logical_table_id": "LT_DIM_EMPLOYEE_HR",
+              "name": "Hire Date",
+              "description": "Logical column Hire Date",
+              "formula": null,
+              "data_type": "DATE",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_EMPLOYEE_HIRE_DATE"
+              ]
+            },
+            {
+              "logical_column_id": "LC_HR_DIM_EMPLOYEE_TERM_DATE",
+              "logical_table_id": "LT_DIM_EMPLOYEE_HR",
+              "name": "Termination Date",
+              "description": "Logical column Termination Date",
+              "formula": null,
+              "data_type": "DATE",
+              "aggregation_rule": "NONE",
+              "is_measure": false,
+              "is_calculated": false,
+              "physical_mappings": [
+                "PHYC_DIM_EMPLOYEE_TERM_DATE"
+              ]
+            }
+          ]
+        }
+      ],
+      "logical_joins": [
+        {
+          "logical_join_id": "LJ_HR_SALES_CUST",
+          "business_model_id": "BM_HR",
+          "left_table_id": "LT_FACT_PAYROLL_HR",
+          "right_table_id": "LT_DIM_EMPLOYEE_HR",
+          "join_expression": "FACT_PAYROLL.CUSTOMER_ID = DIM_EMPLOYEE.CUSTOMER_ID",
+          "join_type": "INNER",
+          "cardinality": "N:1"
+        }
+      ]
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_id": "SA_SALES",
+      "name": "Sales",
+      "description": "Sales metrics, revenue, profit, orders, and customer purchase patterns.",
+      "business_model_id": "BM_SALES",
+      "object_path": "/Subject Areas/Sales",
+      "is_enabled": true,
+      "presentation_tables": [
+        {
+          "presentation_table_id": "PT_FACT_SALES_SALES",
+          "subject_area_id": "SA_SALES",
+          "name": "Fact Sales",
+          "description": "Presentation table for Fact Sales",
+          "display_order": 1,
+          "presentation_columns": [
+            {
+              "presentation_column_id": "PC_SALES_FACT_SALES_SALES_ID",
+              "presentation_table_id": "PT_FACT_SALES_SALES",
+              "name": "Sales ID",
+              "description": "Presentation column Sales ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_FACT_SALES_SALES_ID",
+              "display_order": 1,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_ID",
+              "presentation_table_id": "PT_FACT_SALES_SALES",
+              "name": "Order ID",
+              "description": "Presentation column Order ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_FACT_SALES_ORDER_ID",
+              "display_order": 2,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_SALES_CUSTOMER_ID",
+              "presentation_table_id": "PT_FACT_SALES_SALES",
+              "name": "Customer ID",
+              "description": "Presentation column Customer ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_FACT_SALES_CUSTOMER_ID",
+              "display_order": 3,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_SALES_PRODUCT_ID",
+              "presentation_table_id": "PT_FACT_SALES_SALES",
+              "name": "Product ID",
+              "description": "Presentation column Product ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_FACT_SALES_PRODUCT_ID",
+              "display_order": 4,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_SALES_DATE_ID",
+              "presentation_table_id": "PT_FACT_SALES_SALES",
+              "name": "Date ID",
+              "description": "Presentation column Date ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_FACT_SALES_DATE_ID",
+              "display_order": 5,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_SALES_EMPLOYEE_ID",
+              "presentation_table_id": "PT_FACT_SALES_SALES",
+              "name": "Employee ID",
+              "description": "Presentation column Employee ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_FACT_SALES_EMPLOYEE_ID",
+              "display_order": 6,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_SALES_GROSS_AMOUNT",
+              "presentation_table_id": "PT_FACT_SALES_SALES",
+              "name": "Gross Revenue",
+              "description": "Presentation column Gross Revenue",
+              "data_type": "DECIMAL(15,2)",
+              "logical_column_id": "LC_SALES_FACT_SALES_GROSS_AMOUNT",
+              "display_order": 7,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_SALES_DISCOUNT_AMOUNT",
+              "presentation_table_id": "PT_FACT_SALES_SALES",
+              "name": "Discount Amount",
+              "description": "Presentation column Discount Amount",
+              "data_type": "DECIMAL(15,2)",
+              "logical_column_id": "LC_SALES_FACT_SALES_DISCOUNT_AMOUNT",
+              "display_order": 8,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_SALES_NET_AMOUNT",
+              "presentation_table_id": "PT_FACT_SALES_SALES",
+              "name": "Net Revenue",
+              "description": "Presentation column Net Revenue",
+              "data_type": "DECIMAL(15,2)",
+              "logical_column_id": "LC_SALES_FACT_SALES_NET_AMOUNT",
+              "display_order": 9,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_SALES_COST_AMOUNT",
+              "presentation_table_id": "PT_FACT_SALES_SALES",
+              "name": "Cost",
+              "description": "Presentation column Cost",
+              "data_type": "DECIMAL(15,2)",
+              "logical_column_id": "LC_SALES_FACT_SALES_COST_AMOUNT",
+              "display_order": 10,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_SALES_GROSS_PROFIT",
+              "presentation_table_id": "PT_FACT_SALES_SALES",
+              "name": "Gross Profit",
+              "description": "Presentation column Gross Profit",
+              "data_type": "DECIMAL(15,2)",
+              "logical_column_id": "LC_SALES_FACT_SALES_GROSS_PROFIT",
+              "display_order": 11,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_SALES_MARGIN_PCT",
+              "presentation_table_id": "PT_FACT_SALES_SALES",
+              "name": "Margin %",
+              "description": "Presentation column Margin %",
+              "data_type": "DECIMAL(5,2)",
+              "logical_column_id": "LC_SALES_FACT_SALES_MARGIN_PCT",
+              "display_order": 12,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_SALES_QTY_SOLD",
+              "presentation_table_id": "PT_FACT_SALES_SALES",
+              "name": "Units Sold",
+              "description": "Presentation column Units Sold",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_FACT_SALES_QTY_SOLD",
+              "display_order": 13,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_SALES_ORDER_COUNT",
+              "presentation_table_id": "PT_FACT_SALES_SALES",
+              "name": "Order Count",
+              "description": "Presentation column Order Count",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_FACT_SALES_ORDER_COUNT",
+              "display_order": 14,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_SALES_AVG_ORDER_VAL",
+              "presentation_table_id": "PT_FACT_SALES_SALES",
+              "name": "Average Order Value",
+              "description": "Presentation column Average Order Value",
+              "data_type": "DECIMAL(15,2)",
+              "logical_column_id": "LC_SALES_FACT_SALES_AVG_ORDER_VAL",
+              "display_order": 15,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_ORPHAN_TEST_COL",
+              "presentation_table_id": "PT_FACT_SALES_SALES",
+              "name": "Synthetic Unmapped Flag",
+              "description": "Synthetic broken relationship test condition \u2014 no logical column mapping",
+              "data_type": "VARCHAR(10)",
+              "logical_column_id": "LC_NON_EXISTENT_9999",
+              "display_order": 99,
+              "is_measure": false
+            }
+          ]
+        },
+        {
+          "presentation_table_id": "PT_FACT_ORDERS_SALES",
+          "subject_area_id": "SA_SALES",
+          "name": "Fact Orders",
+          "description": "Presentation table for Fact Orders",
+          "display_order": 2,
+          "presentation_columns": [
+            {
+              "presentation_column_id": "PC_SALES_FACT_ORDERS_ORDER_KEY",
+              "presentation_table_id": "PT_FACT_ORDERS_SALES",
+              "name": "Order Key",
+              "description": "Presentation column Order Key",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_FACT_ORDERS_ORDER_KEY",
+              "display_order": 1,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_ORDERS_CUSTOMER_KEY",
+              "presentation_table_id": "PT_FACT_ORDERS_SALES",
+              "name": "Customer Key",
+              "description": "Presentation column Customer Key",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_FACT_ORDERS_CUSTOMER_KEY",
+              "display_order": 2,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_ORDERS_ORDER_DATE_KEY",
+              "presentation_table_id": "PT_FACT_ORDERS_SALES",
+              "name": "Order Date Key",
+              "description": "Presentation column Order Date Key",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_FACT_ORDERS_ORDER_DATE_KEY",
+              "display_order": 3,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_ORDERS_TOTAL_AMOUNT",
+              "presentation_table_id": "PT_FACT_ORDERS_SALES",
+              "name": "Order Total",
+              "description": "Presentation column Order Total",
+              "data_type": "DECIMAL(15,2)",
+              "logical_column_id": "LC_SALES_FACT_ORDERS_TOTAL_AMOUNT",
+              "display_order": 4,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_ORDERS_FREIGHT_COST",
+              "presentation_table_id": "PT_FACT_ORDERS_SALES",
+              "name": "Freight Cost",
+              "description": "Presentation column Freight Cost",
+              "data_type": "DECIMAL(10,2)",
+              "logical_column_id": "LC_SALES_FACT_ORDERS_FREIGHT_COST",
+              "display_order": 5,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_ORDERS_TAX_AMOUNT",
+              "presentation_table_id": "PT_FACT_ORDERS_SALES",
+              "name": "Tax Amount",
+              "description": "Presentation column Tax Amount",
+              "data_type": "DECIMAL(10,2)",
+              "logical_column_id": "LC_SALES_FACT_ORDERS_TAX_AMOUNT",
+              "display_order": 6,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_ORDERS_FULFILLMENT_DAYS",
+              "presentation_table_id": "PT_FACT_ORDERS_SALES",
+              "name": "Fulfillment Duration Days",
+              "description": "Presentation column Fulfillment Duration Days",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_FACT_ORDERS_FULFILLMENT_DAYS",
+              "display_order": 7,
+              "is_measure": true
+            }
+          ]
+        },
+        {
+          "presentation_table_id": "PT_FACT_LEGACY_SALES_SALES",
+          "subject_area_id": "SA_SALES",
+          "name": "Fact Legacy Sales",
+          "description": "Presentation table for Fact Legacy Sales",
+          "display_order": 3,
+          "presentation_columns": [
+            {
+              "presentation_column_id": "PC_SALES_FACT_LEGACY_SALES_LEGACY_ID",
+              "presentation_table_id": "PT_FACT_LEGACY_SALES_SALES",
+              "name": "Legacy Sale ID",
+              "description": "Presentation column Legacy Sale ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_FACT_LEGACY_SALES_LEGACY_ID",
+              "display_order": 1,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_FACT_LEGACY_SALES_LEGACY_AMT",
+              "presentation_table_id": "PT_FACT_LEGACY_SALES_SALES",
+              "name": "Legacy Revenue",
+              "description": "Presentation column Legacy Revenue",
+              "data_type": "DECIMAL(15,2)",
+              "logical_column_id": "LC_SALES_FACT_LEGACY_SALES_LEGACY_AMT",
+              "display_order": 2,
+              "is_measure": true
+            }
+          ]
+        },
+        {
+          "presentation_table_id": "PT_DIM_CUSTOMER_SALES",
+          "subject_area_id": "SA_SALES",
+          "name": "Dim Customer",
+          "description": "Presentation dimension table Dim Customer",
+          "display_order": 4,
+          "presentation_columns": [
+            {
+              "presentation_column_id": "PC_SALES_DIM_CUSTOMER_CUSTOMER_ID",
+              "presentation_table_id": "PT_DIM_CUSTOMER_SALES",
+              "name": "Customer ID",
+              "description": "Presentation column Customer ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_DIM_CUSTOMER_CUSTOMER_ID",
+              "display_order": 1,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_CUSTOMER_CUST_NAME",
+              "presentation_table_id": "PT_DIM_CUSTOMER_SALES",
+              "name": "Customer Name",
+              "description": "Presentation column Customer Name",
+              "data_type": "VARCHAR(100)",
+              "logical_column_id": "LC_SALES_DIM_CUSTOMER_CUST_NAME",
+              "display_order": 2,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_CUSTOMER_SEGMENT",
+              "presentation_table_id": "PT_DIM_CUSTOMER_SALES",
+              "name": "Customer Segment",
+              "description": "Presentation column Customer Segment",
+              "data_type": "VARCHAR(50)",
+              "logical_column_id": "LC_SALES_DIM_CUSTOMER_SEGMENT",
+              "display_order": 3,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_CUSTOMER_REGION",
+              "presentation_table_id": "PT_DIM_CUSTOMER_SALES",
+              "name": "Customer Region",
+              "description": "Presentation column Customer Region",
+              "data_type": "VARCHAR(50)",
+              "logical_column_id": "LC_SALES_DIM_CUSTOMER_REGION",
+              "display_order": 4,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_CUSTOMER_COUNTRY",
+              "presentation_table_id": "PT_DIM_CUSTOMER_SALES",
+              "name": "Customer Country",
+              "description": "Presentation column Customer Country",
+              "data_type": "VARCHAR(50)",
+              "logical_column_id": "LC_SALES_DIM_CUSTOMER_COUNTRY",
+              "display_order": 5,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_CUSTOMER_CREDIT_LIMIT",
+              "presentation_table_id": "PT_DIM_CUSTOMER_SALES",
+              "name": "Credit Limit",
+              "description": "Presentation column Credit Limit",
+              "data_type": "DECIMAL(12,2)",
+              "logical_column_id": "LC_SALES_DIM_CUSTOMER_CREDIT_LIMIT",
+              "display_order": 6,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_CUSTOMER_STATUS",
+              "presentation_table_id": "PT_DIM_CUSTOMER_SALES",
+              "name": "Account Status",
+              "description": "Presentation column Account Status",
+              "data_type": "VARCHAR(20)",
+              "logical_column_id": "LC_SALES_DIM_CUSTOMER_STATUS",
+              "display_order": 7,
+              "is_measure": false
+            }
+          ]
+        },
+        {
+          "presentation_table_id": "PT_DIM_PRODUCT_SALES",
+          "subject_area_id": "SA_SALES",
+          "name": "Dim Product",
+          "description": "Presentation dimension table Dim Product",
+          "display_order": 5,
+          "presentation_columns": [
+            {
+              "presentation_column_id": "PC_SALES_DIM_PRODUCT_PRODUCT_ID",
+              "presentation_table_id": "PT_DIM_PRODUCT_SALES",
+              "name": "Product ID",
+              "description": "Presentation column Product ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_DIM_PRODUCT_PRODUCT_ID",
+              "display_order": 1,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_PRODUCT_PROD_NAME",
+              "presentation_table_id": "PT_DIM_PRODUCT_SALES",
+              "name": "Product Name",
+              "description": "Presentation column Product Name",
+              "data_type": "VARCHAR(100)",
+              "logical_column_id": "LC_SALES_DIM_PRODUCT_PROD_NAME",
+              "display_order": 2,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_PRODUCT_CATEGORY",
+              "presentation_table_id": "PT_DIM_PRODUCT_SALES",
+              "name": "Product Category",
+              "description": "Presentation column Product Category",
+              "data_type": "VARCHAR(50)",
+              "logical_column_id": "LC_SALES_DIM_PRODUCT_CATEGORY",
+              "display_order": 3,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_PRODUCT_SUBCATEGORY",
+              "presentation_table_id": "PT_DIM_PRODUCT_SALES",
+              "name": "Product Subcategory",
+              "description": "Presentation column Product Subcategory",
+              "data_type": "VARCHAR(50)",
+              "logical_column_id": "LC_SALES_DIM_PRODUCT_SUBCATEGORY",
+              "display_order": 4,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_PRODUCT_BRAND",
+              "presentation_table_id": "PT_DIM_PRODUCT_SALES",
+              "name": "Brand",
+              "description": "Presentation column Brand",
+              "data_type": "VARCHAR(50)",
+              "logical_column_id": "LC_SALES_DIM_PRODUCT_BRAND",
+              "display_order": 5,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_PRODUCT_LIST_PRICE",
+              "presentation_table_id": "PT_DIM_PRODUCT_SALES",
+              "name": "Unit List Price",
+              "description": "Presentation column Unit List Price",
+              "data_type": "DECIMAL(10,2)",
+              "logical_column_id": "LC_SALES_DIM_PRODUCT_LIST_PRICE",
+              "display_order": 6,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_PRODUCT_UNIT_COST",
+              "presentation_table_id": "PT_DIM_PRODUCT_SALES",
+              "name": "Unit Cost",
+              "description": "Presentation column Unit Cost",
+              "data_type": "DECIMAL(10,2)",
+              "logical_column_id": "LC_SALES_DIM_PRODUCT_UNIT_COST",
+              "display_order": 7,
+              "is_measure": false
+            }
+          ]
+        },
+        {
+          "presentation_table_id": "PT_DIM_DATE_SALES",
+          "subject_area_id": "SA_SALES",
+          "name": "Dim Date",
+          "description": "Presentation dimension table Dim Date",
+          "display_order": 6,
+          "presentation_columns": [
+            {
+              "presentation_column_id": "PC_SALES_DIM_DATE_DATE_ID",
+              "presentation_table_id": "PT_DIM_DATE_SALES",
+              "name": "Date ID",
+              "description": "Presentation column Date ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_DIM_DATE_DATE_ID",
+              "display_order": 1,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_DATE_FULL_DATE",
+              "presentation_table_id": "PT_DIM_DATE_SALES",
+              "name": "Full Date",
+              "description": "Presentation column Full Date",
+              "data_type": "DATE",
+              "logical_column_id": "LC_SALES_DIM_DATE_FULL_DATE",
+              "display_order": 2,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_DATE_YEAR_NUM",
+              "presentation_table_id": "PT_DIM_DATE_SALES",
+              "name": "Year",
+              "description": "Presentation column Year",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_DIM_DATE_YEAR_NUM",
+              "display_order": 3,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_DATE_QUARTER_NAME",
+              "presentation_table_id": "PT_DIM_DATE_SALES",
+              "name": "Quarter",
+              "description": "Presentation column Quarter",
+              "data_type": "VARCHAR(10)",
+              "logical_column_id": "LC_SALES_DIM_DATE_QUARTER_NAME",
+              "display_order": 4,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_DATE_MONTH_NAME",
+              "presentation_table_id": "PT_DIM_DATE_SALES",
+              "name": "Month",
+              "description": "Presentation column Month",
+              "data_type": "VARCHAR(20)",
+              "logical_column_id": "LC_SALES_DIM_DATE_MONTH_NAME",
+              "display_order": 5,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_DATE_MONTH_NUM",
+              "presentation_table_id": "PT_DIM_DATE_SALES",
+              "name": "Month Number",
+              "description": "Presentation column Month Number",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_DIM_DATE_MONTH_NUM",
+              "display_order": 6,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_DATE_DAY_NAME",
+              "presentation_table_id": "PT_DIM_DATE_SALES",
+              "name": "Day of Week",
+              "description": "Presentation column Day of Week",
+              "data_type": "VARCHAR(15)",
+              "logical_column_id": "LC_SALES_DIM_DATE_DAY_NAME",
+              "display_order": 7,
+              "is_measure": false
+            }
+          ]
+        },
+        {
+          "presentation_table_id": "PT_DIM_EMPLOYEE_SALES",
+          "subject_area_id": "SA_SALES",
+          "name": "Dim Employee",
+          "description": "Presentation dimension table Dim Employee",
+          "display_order": 7,
+          "presentation_columns": [
+            {
+              "presentation_column_id": "PC_SALES_DIM_EMPLOYEE_EMPLOYEE_ID",
+              "presentation_table_id": "PT_DIM_EMPLOYEE_SALES",
+              "name": "Employee ID",
+              "description": "Presentation column Employee ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SALES_DIM_EMPLOYEE_EMPLOYEE_ID",
+              "display_order": 1,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_EMPLOYEE_EMP_NAME",
+              "presentation_table_id": "PT_DIM_EMPLOYEE_SALES",
+              "name": "Employee Name",
+              "description": "Presentation column Employee Name",
+              "data_type": "VARCHAR(100)",
+              "logical_column_id": "LC_SALES_DIM_EMPLOYEE_EMP_NAME",
+              "display_order": 2,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_EMPLOYEE_JOB_TITLE",
+              "presentation_table_id": "PT_DIM_EMPLOYEE_SALES",
+              "name": "Job Title",
+              "description": "Presentation column Job Title",
+              "data_type": "VARCHAR(50)",
+              "logical_column_id": "LC_SALES_DIM_EMPLOYEE_JOB_TITLE",
+              "display_order": 3,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_EMPLOYEE_DEPT_NAME",
+              "presentation_table_id": "PT_DIM_EMPLOYEE_SALES",
+              "name": "Department",
+              "description": "Presentation column Department",
+              "data_type": "VARCHAR(50)",
+              "logical_column_id": "LC_SALES_DIM_EMPLOYEE_DEPT_NAME",
+              "display_order": 4,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SALES_DIM_EMPLOYEE_SALES_REGION",
+              "presentation_table_id": "PT_DIM_EMPLOYEE_SALES",
+              "name": "Sales Region",
+              "description": "Presentation column Sales Region",
+              "data_type": "VARCHAR(50)",
+              "logical_column_id": "LC_SALES_DIM_EMPLOYEE_SALES_REGION",
+              "display_order": 5,
+              "is_measure": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_area_id": "SA_FINANCE",
+      "name": "Finance",
+      "description": "Financial ledgers, payments, profitability, revenue tracking, budget vs actual.",
+      "business_model_id": "BM_FINANCE",
+      "object_path": "/Subject Areas/Finance",
+      "is_enabled": true,
+      "presentation_tables": [
+        {
+          "presentation_table_id": "PT_FACT_PAYMENTS_FINANCE",
+          "subject_area_id": "SA_FINANCE",
+          "name": "Fact Payments",
+          "description": "Presentation table for Fact Payments",
+          "display_order": 1,
+          "presentation_columns": [
+            {
+              "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_ID",
+              "presentation_table_id": "PT_FACT_PAYMENTS_FINANCE",
+              "name": "Payment ID",
+              "description": "Presentation column Payment ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_FINANCE_FACT_PAYMENTS_PAYMENT_ID",
+              "display_order": 1,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID",
+              "presentation_table_id": "PT_FACT_PAYMENTS_FINANCE",
+              "name": "Account ID",
+              "description": "Presentation column Account ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_FINANCE_FACT_PAYMENTS_ACCOUNT_ID",
+              "display_order": 2,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DATE_ID",
+              "presentation_table_id": "PT_FACT_PAYMENTS_FINANCE",
+              "name": "Date ID",
+              "description": "Presentation column Date ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_FINANCE_FACT_PAYMENTS_DATE_ID",
+              "display_order": 3,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT",
+              "presentation_table_id": "PT_FACT_PAYMENTS_FINANCE",
+              "name": "Payment Amount",
+              "description": "Presentation column Payment Amount",
+              "data_type": "DECIMAL(15,2)",
+              "logical_column_id": "LC_FINANCE_FACT_PAYMENTS_PAYMENT_AMOUNT",
+              "display_order": 4,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN",
+              "presentation_table_id": "PT_FACT_PAYMENTS_FINANCE",
+              "name": "Discount Taken",
+              "description": "Presentation column Discount Taken",
+              "data_type": "DECIMAL(10,2)",
+              "logical_column_id": "LC_FINANCE_FACT_PAYMENTS_DISCOUNT_TAKEN",
+              "display_order": 5,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_LATE_FEE",
+              "presentation_table_id": "PT_FACT_PAYMENTS_FINANCE",
+              "name": "Late Fee Charged",
+              "description": "Presentation column Late Fee Charged",
+              "data_type": "DECIMAL(10,2)",
+              "logical_column_id": "LC_FINANCE_FACT_PAYMENTS_LATE_FEE",
+              "display_order": 6,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_FACT_PAYMENTS_PROC_DAYS",
+              "presentation_table_id": "PT_FACT_PAYMENTS_FINANCE",
+              "name": "Processing Days",
+              "description": "Presentation column Processing Days",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_FINANCE_FACT_PAYMENTS_PROC_DAYS",
+              "display_order": 7,
+              "is_measure": true
+            }
+          ]
+        },
+        {
+          "presentation_table_id": "PT_FACT_GL_BALANCES_FINANCE",
+          "subject_area_id": "SA_FINANCE",
+          "name": "Fact General Ledger",
+          "description": "Presentation table for Fact General Ledger",
+          "display_order": 2,
+          "presentation_columns": [
+            {
+              "presentation_column_id": "PC_FINANCE_FACT_GL_BALANCES_GL_ID",
+              "presentation_table_id": "PT_FACT_GL_BALANCES_FINANCE",
+              "name": "GL Entry ID",
+              "description": "Presentation column GL Entry ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_FINANCE_FACT_GL_BALANCES_GL_ID",
+              "display_order": 1,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_FACT_GL_BALANCES_ACCOUNT_ID",
+              "presentation_table_id": "PT_FACT_GL_BALANCES_FINANCE",
+              "name": "Account ID",
+              "description": "Presentation column Account ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_FINANCE_FACT_GL_BALANCES_ACCOUNT_ID",
+              "display_order": 2,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_FACT_GL_BALANCES_DATE_ID",
+              "presentation_table_id": "PT_FACT_GL_BALANCES_FINANCE",
+              "name": "Date ID",
+              "description": "Presentation column Date ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_FINANCE_FACT_GL_BALANCES_DATE_ID",
+              "display_order": 3,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_FACT_GL_BALANCES_DEBIT_AMT",
+              "presentation_table_id": "PT_FACT_GL_BALANCES_FINANCE",
+              "name": "Debit Amount",
+              "description": "Presentation column Debit Amount",
+              "data_type": "DECIMAL(15,2)",
+              "logical_column_id": "LC_FINANCE_FACT_GL_BALANCES_DEBIT_AMT",
+              "display_order": 4,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_FACT_GL_BALANCES_CREDIT_AMT",
+              "presentation_table_id": "PT_FACT_GL_BALANCES_FINANCE",
+              "name": "Credit Amount",
+              "description": "Presentation column Credit Amount",
+              "data_type": "DECIMAL(15,2)",
+              "logical_column_id": "LC_FINANCE_FACT_GL_BALANCES_CREDIT_AMT",
+              "display_order": 5,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_FACT_GL_BALANCES_NET_BAL",
+              "presentation_table_id": "PT_FACT_GL_BALANCES_FINANCE",
+              "name": "Net Balance",
+              "description": "Presentation column Net Balance",
+              "data_type": "DECIMAL(15,2)",
+              "logical_column_id": "LC_FINANCE_FACT_GL_BALANCES_NET_BAL",
+              "display_order": 6,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_FACT_GL_BALANCES_BUDGET_AMT",
+              "presentation_table_id": "PT_FACT_GL_BALANCES_FINANCE",
+              "name": "Budget Amount",
+              "description": "Presentation column Budget Amount",
+              "data_type": "DECIMAL(15,2)",
+              "logical_column_id": "LC_FINANCE_FACT_GL_BALANCES_BUDGET_AMT",
+              "display_order": 7,
+              "is_measure": true
+            }
+          ]
+        },
+        {
+          "presentation_table_id": "PT_DIM_GL_ACCOUNT_FINANCE",
+          "subject_area_id": "SA_FINANCE",
+          "name": "Dim GL Account",
+          "description": "Presentation dimension table Dim GL Account",
+          "display_order": 3,
+          "presentation_columns": [
+            {
+              "presentation_column_id": "PC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_ID",
+              "presentation_table_id": "PT_DIM_GL_ACCOUNT_FINANCE",
+              "name": "Account ID",
+              "description": "Presentation column Account ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_ID",
+              "display_order": 1,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_NUM",
+              "presentation_table_id": "PT_DIM_GL_ACCOUNT_FINANCE",
+              "name": "Account Number",
+              "description": "Presentation column Account Number",
+              "data_type": "VARCHAR(30)",
+              "logical_column_id": "LC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_NUM",
+              "display_order": 2,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_NAME",
+              "presentation_table_id": "PT_DIM_GL_ACCOUNT_FINANCE",
+              "name": "Account Name",
+              "description": "Presentation column Account Name",
+              "data_type": "VARCHAR(100)",
+              "logical_column_id": "LC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_NAME",
+              "display_order": 3,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_TYPE",
+              "presentation_table_id": "PT_DIM_GL_ACCOUNT_FINANCE",
+              "name": "Account Type",
+              "description": "Presentation column Account Type",
+              "data_type": "VARCHAR(30)",
+              "logical_column_id": "LC_FINANCE_DIM_GL_ACCOUNT_ACCOUNT_TYPE",
+              "display_order": 4,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_DIM_GL_ACCOUNT_FS_LINE",
+              "presentation_table_id": "PT_DIM_GL_ACCOUNT_FINANCE",
+              "name": "Financial Statement Line",
+              "description": "Presentation column Financial Statement Line",
+              "data_type": "VARCHAR(50)",
+              "logical_column_id": "LC_FINANCE_DIM_GL_ACCOUNT_FS_LINE",
+              "display_order": 5,
+              "is_measure": false
+            }
+          ]
+        },
+        {
+          "presentation_table_id": "PT_DIM_DATE_FINANCE",
+          "subject_area_id": "SA_FINANCE",
+          "name": "Dim Date",
+          "description": "Presentation dimension table Dim Date",
+          "display_order": 4,
+          "presentation_columns": [
+            {
+              "presentation_column_id": "PC_FINANCE_DIM_DATE_DATE_ID",
+              "presentation_table_id": "PT_DIM_DATE_FINANCE",
+              "name": "Date ID",
+              "description": "Presentation column Date ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_FINANCE_DIM_DATE_DATE_ID",
+              "display_order": 1,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_DIM_DATE_FULL_DATE",
+              "presentation_table_id": "PT_DIM_DATE_FINANCE",
+              "name": "Full Date",
+              "description": "Presentation column Full Date",
+              "data_type": "DATE",
+              "logical_column_id": "LC_FINANCE_DIM_DATE_FULL_DATE",
+              "display_order": 2,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_DIM_DATE_YEAR_NUM",
+              "presentation_table_id": "PT_DIM_DATE_FINANCE",
+              "name": "Year",
+              "description": "Presentation column Year",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_FINANCE_DIM_DATE_YEAR_NUM",
+              "display_order": 3,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_DIM_DATE_QUARTER_NAME",
+              "presentation_table_id": "PT_DIM_DATE_FINANCE",
+              "name": "Quarter",
+              "description": "Presentation column Quarter",
+              "data_type": "VARCHAR(10)",
+              "logical_column_id": "LC_FINANCE_DIM_DATE_QUARTER_NAME",
+              "display_order": 4,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_FINANCE_DIM_DATE_MONTH_NAME",
+              "presentation_table_id": "PT_DIM_DATE_FINANCE",
+              "name": "Month",
+              "description": "Presentation column Month",
+              "data_type": "VARCHAR(20)",
+              "logical_column_id": "LC_FINANCE_DIM_DATE_MONTH_NAME",
+              "display_order": 5,
+              "is_measure": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_area_id": "SA_CUSTOMER",
+      "name": "Customer",
+      "description": "Customer 360 view, engagement, lifetime value, churn risk, credit.",
+      "business_model_id": "BM_CUSTOMER",
+      "object_path": "/Subject Areas/Customer",
+      "is_enabled": true,
+      "presentation_tables": [
+        {
+          "presentation_table_id": "PT_FACT_CUSTOMER_METRICS_CUSTOMER",
+          "subject_area_id": "SA_CUSTOMER",
+          "name": "Fact Customer Metrics",
+          "description": "Presentation table for Fact Customer Metrics",
+          "display_order": 1,
+          "presentation_columns": [
+            {
+              "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID",
+              "presentation_table_id": "PT_FACT_CUSTOMER_METRICS_CUSTOMER",
+              "name": "Metric ID",
+              "description": "Presentation column Metric ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_CUSTOMER_FACT_CUSTOMER_METRICS_METRIC_ID",
+              "display_order": 1,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID",
+              "presentation_table_id": "PT_FACT_CUSTOMER_METRICS_CUSTOMER",
+              "name": "Customer ID",
+              "description": "Presentation column Customer ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_CUSTOMER_FACT_CUSTOMER_METRICS_CUSTOMER_ID",
+              "display_order": 2,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID",
+              "presentation_table_id": "PT_FACT_CUSTOMER_METRICS_CUSTOMER",
+              "name": "Date ID",
+              "description": "Presentation column Date ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_CUSTOMER_FACT_CUSTOMER_METRICS_DATE_ID",
+              "display_order": 3,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL",
+              "presentation_table_id": "PT_FACT_CUSTOMER_METRICS_CUSTOMER",
+              "name": "Lifetime Value",
+              "description": "Presentation column Lifetime Value",
+              "data_type": "DECIMAL(15,2)",
+              "logical_column_id": "LC_CUSTOMER_FACT_CUSTOMER_METRICS_LIFETIME_VAL",
+              "display_order": 4,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_TICKET_COUNT",
+              "presentation_table_id": "PT_FACT_CUSTOMER_METRICS_CUSTOMER",
+              "name": "Support Tickets Count",
+              "description": "Presentation column Support Tickets Count",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_CUSTOMER_FACT_CUSTOMER_METRICS_TICKET_COUNT",
+              "display_order": 5,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_CSAT_SCORE",
+              "presentation_table_id": "PT_FACT_CUSTOMER_METRICS_CUSTOMER",
+              "name": "Satisfaction Score",
+              "description": "Presentation column Satisfaction Score",
+              "data_type": "DECIMAL(3,2)",
+              "logical_column_id": "LC_CUSTOMER_FACT_CUSTOMER_METRICS_CSAT_SCORE",
+              "display_order": 6,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_CUSTOMER_FACT_CUSTOMER_METRICS_CHURN_RISK",
+              "presentation_table_id": "PT_FACT_CUSTOMER_METRICS_CUSTOMER",
+              "name": "Churn Risk Index",
+              "description": "Presentation column Churn Risk Index",
+              "data_type": "DECIMAL(5,2)",
+              "logical_column_id": "LC_CUSTOMER_FACT_CUSTOMER_METRICS_CHURN_RISK",
+              "display_order": 7,
+              "is_measure": true
+            }
+          ]
+        },
+        {
+          "presentation_table_id": "PT_DIM_CUSTOMER_CUSTOMER",
+          "subject_area_id": "SA_CUSTOMER",
+          "name": "Dim Customer Details",
+          "description": "Presentation dimension table Dim Customer Details",
+          "display_order": 2,
+          "presentation_columns": [
+            {
+              "presentation_column_id": "PC_CUSTOMER_DIM_CUSTOMER_CUSTOMER_ID",
+              "presentation_table_id": "PT_DIM_CUSTOMER_CUSTOMER",
+              "name": "Customer ID",
+              "description": "Presentation column Customer ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_CUSTOMER_DIM_CUSTOMER_CUSTOMER_ID",
+              "display_order": 1,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_CUSTOMER_DIM_CUSTOMER_CUST_NAME",
+              "presentation_table_id": "PT_DIM_CUSTOMER_CUSTOMER",
+              "name": "Customer Name",
+              "description": "Presentation column Customer Name",
+              "data_type": "VARCHAR(100)",
+              "logical_column_id": "LC_CUSTOMER_DIM_CUSTOMER_CUST_NAME",
+              "display_order": 2,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_CUSTOMER_DIM_CUSTOMER_EMAIL_DOMAIN",
+              "presentation_table_id": "PT_DIM_CUSTOMER_CUSTOMER",
+              "name": "Email Domain",
+              "description": "Presentation column Email Domain",
+              "data_type": "VARCHAR(50)",
+              "logical_column_id": "LC_CUSTOMER_DIM_CUSTOMER_EMAIL_DOMAIN",
+              "display_order": 3,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_CUSTOMER_DIM_CUSTOMER_INDUSTRY",
+              "presentation_table_id": "PT_DIM_CUSTOMER_CUSTOMER",
+              "name": "Industry",
+              "description": "Presentation column Industry",
+              "data_type": "VARCHAR(50)",
+              "logical_column_id": "LC_CUSTOMER_DIM_CUSTOMER_INDUSTRY",
+              "display_order": 4,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_CUSTOMER_DIM_CUSTOMER_TIER_LEVEL",
+              "presentation_table_id": "PT_DIM_CUSTOMER_CUSTOMER",
+              "name": "Tier Level",
+              "description": "Presentation column Tier Level",
+              "data_type": "VARCHAR(20)",
+              "logical_column_id": "LC_CUSTOMER_DIM_CUSTOMER_TIER_LEVEL",
+              "display_order": 5,
+              "is_measure": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_area_id": "SA_SUPPLY_CHAIN",
+      "name": "Supply Chain",
+      "description": "Inventory levels, warehouse management, supplier performance, shipping status.",
+      "business_model_id": "BM_SUPPLY_CHAIN",
+      "object_path": "/Subject Areas/Supply Chain",
+      "is_enabled": true,
+      "presentation_tables": [
+        {
+          "presentation_table_id": "PT_FACT_INVENTORY_SUPPLY_CHAIN",
+          "subject_area_id": "SA_SUPPLY_CHAIN",
+          "name": "Fact Inventory",
+          "description": "Presentation table for Fact Inventory",
+          "display_order": 1,
+          "presentation_columns": [
+            {
+              "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID",
+              "presentation_table_id": "PT_FACT_INVENTORY_SUPPLY_CHAIN",
+              "name": "Inventory Snapshot ID",
+              "description": "Presentation column Inventory Snapshot ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SUPPLY_CHAIN_FACT_INVENTORY_SNAPSHOT_ID",
+              "display_order": 1,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID",
+              "presentation_table_id": "PT_FACT_INVENTORY_SUPPLY_CHAIN",
+              "name": "Product ID",
+              "description": "Presentation column Product ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SUPPLY_CHAIN_FACT_INVENTORY_PRODUCT_ID",
+              "display_order": 2,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID",
+              "presentation_table_id": "PT_FACT_INVENTORY_SUPPLY_CHAIN",
+              "name": "Supplier ID",
+              "description": "Presentation column Supplier ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SUPPLY_CHAIN_FACT_INVENTORY_SUPPLIER_ID",
+              "display_order": 3,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID",
+              "presentation_table_id": "PT_FACT_INVENTORY_SUPPLY_CHAIN",
+              "name": "Date ID",
+              "description": "Presentation column Date ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SUPPLY_CHAIN_FACT_INVENTORY_DATE_ID",
+              "display_order": 4,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_HAND",
+              "presentation_table_id": "PT_FACT_INVENTORY_SUPPLY_CHAIN",
+              "name": "Quantity On Hand",
+              "description": "Presentation column Quantity On Hand",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_HAND",
+              "display_order": 5,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_ORDER",
+              "presentation_table_id": "PT_FACT_INVENTORY_SUPPLY_CHAIN",
+              "name": "Quantity On Order",
+              "description": "Presentation column Quantity On Order",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SUPPLY_CHAIN_FACT_INVENTORY_QTY_ON_ORDER",
+              "display_order": 6,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_INV_VAL",
+              "presentation_table_id": "PT_FACT_INVENTORY_SUPPLY_CHAIN",
+              "name": "Inventory Value",
+              "description": "Presentation column Inventory Value",
+              "data_type": "DECIMAL(15,2)",
+              "logical_column_id": "LC_SUPPLY_CHAIN_FACT_INVENTORY_INV_VAL",
+              "display_order": 7,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_SUPPLY_CHAIN_FACT_INVENTORY_STOCKOUT_DAYS",
+              "presentation_table_id": "PT_FACT_INVENTORY_SUPPLY_CHAIN",
+              "name": "Stockout Days",
+              "description": "Presentation column Stockout Days",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SUPPLY_CHAIN_FACT_INVENTORY_STOCKOUT_DAYS",
+              "display_order": 8,
+              "is_measure": true
+            }
+          ]
+        },
+        {
+          "presentation_table_id": "PT_DIM_SUPPLIER_SUPPLY_CHAIN",
+          "subject_area_id": "SA_SUPPLY_CHAIN",
+          "name": "Dim Supplier",
+          "description": "Presentation dimension table Dim Supplier",
+          "display_order": 2,
+          "presentation_columns": [
+            {
+              "presentation_column_id": "PC_SUPPLY_CHAIN_DIM_SUPPLIER_SUPPLIER_ID",
+              "presentation_table_id": "PT_DIM_SUPPLIER_SUPPLY_CHAIN",
+              "name": "Supplier ID",
+              "description": "Presentation column Supplier ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SUPPLY_CHAIN_DIM_SUPPLIER_SUPPLIER_ID",
+              "display_order": 1,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SUPPLY_CHAIN_DIM_SUPPLIER_SUPP_NAME",
+              "presentation_table_id": "PT_DIM_SUPPLIER_SUPPLY_CHAIN",
+              "name": "Supplier Name",
+              "description": "Presentation column Supplier Name",
+              "data_type": "VARCHAR(100)",
+              "logical_column_id": "LC_SUPPLY_CHAIN_DIM_SUPPLIER_SUPP_NAME",
+              "display_order": 2,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SUPPLY_CHAIN_DIM_SUPPLIER_RATING",
+              "presentation_table_id": "PT_DIM_SUPPLIER_SUPPLY_CHAIN",
+              "name": "Supplier Rating",
+              "description": "Presentation column Supplier Rating",
+              "data_type": "VARCHAR(10)",
+              "logical_column_id": "LC_SUPPLY_CHAIN_DIM_SUPPLIER_RATING",
+              "display_order": 3,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SUPPLY_CHAIN_DIM_SUPPLIER_LEAD_TIME_DAYS",
+              "presentation_table_id": "PT_DIM_SUPPLIER_SUPPLY_CHAIN",
+              "name": "Lead Time Days",
+              "description": "Presentation column Lead Time Days",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SUPPLY_CHAIN_DIM_SUPPLIER_LEAD_TIME_DAYS",
+              "display_order": 4,
+              "is_measure": false
+            }
+          ]
+        },
+        {
+          "presentation_table_id": "PT_DIM_PRODUCT_SUPPLY_CHAIN",
+          "subject_area_id": "SA_SUPPLY_CHAIN",
+          "name": "Dim Product",
+          "description": "Presentation dimension table Dim Product",
+          "display_order": 3,
+          "presentation_columns": [
+            {
+              "presentation_column_id": "PC_SUPPLY_CHAIN_DIM_PRODUCT_PRODUCT_ID",
+              "presentation_table_id": "PT_DIM_PRODUCT_SUPPLY_CHAIN",
+              "name": "Product ID",
+              "description": "Presentation column Product ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_SUPPLY_CHAIN_DIM_PRODUCT_PRODUCT_ID",
+              "display_order": 1,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_SUPPLY_CHAIN_DIM_PRODUCT_PROD_NAME",
+              "presentation_table_id": "PT_DIM_PRODUCT_SUPPLY_CHAIN",
+              "name": "Product Name",
+              "description": "Presentation column Product Name",
+              "data_type": "VARCHAR(100)",
+              "logical_column_id": "LC_SUPPLY_CHAIN_DIM_PRODUCT_PROD_NAME",
+              "display_order": 2,
+              "is_measure": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_area_id": "SA_HR",
+      "name": "Human Resources",
+      "description": "Workforce planning, employee turnover, headcount, payroll costs.",
+      "business_model_id": "BM_HR",
+      "object_path": "/Subject Areas/Human Resources",
+      "is_enabled": true,
+      "presentation_tables": [
+        {
+          "presentation_table_id": "PT_FACT_PAYROLL_HR",
+          "subject_area_id": "SA_HR",
+          "name": "Fact Payroll",
+          "description": "Presentation table for Fact Payroll",
+          "display_order": 1,
+          "presentation_columns": [
+            {
+              "presentation_column_id": "PC_HR_FACT_PAYROLL_PAYROLL_ID",
+              "presentation_table_id": "PT_FACT_PAYROLL_HR",
+              "name": "Payroll ID",
+              "description": "Presentation column Payroll ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_HR_FACT_PAYROLL_PAYROLL_ID",
+              "display_order": 1,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_HR_FACT_PAYROLL_EMPLOYEE_ID",
+              "presentation_table_id": "PT_FACT_PAYROLL_HR",
+              "name": "Employee ID",
+              "description": "Presentation column Employee ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_HR_FACT_PAYROLL_EMPLOYEE_ID",
+              "display_order": 2,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_HR_FACT_PAYROLL_DATE_ID",
+              "presentation_table_id": "PT_FACT_PAYROLL_HR",
+              "name": "Date ID",
+              "description": "Presentation column Date ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_HR_FACT_PAYROLL_DATE_ID",
+              "display_order": 3,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_HR_FACT_PAYROLL_BASE_SALARY",
+              "presentation_table_id": "PT_FACT_PAYROLL_HR",
+              "name": "Base Salary Amount",
+              "description": "Presentation column Base Salary Amount",
+              "data_type": "DECIMAL(12,2)",
+              "logical_column_id": "LC_HR_FACT_PAYROLL_BASE_SALARY",
+              "display_order": 4,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_HR_FACT_PAYROLL_BONUS_AMT",
+              "presentation_table_id": "PT_FACT_PAYROLL_HR",
+              "name": "Bonus Amount",
+              "description": "Presentation column Bonus Amount",
+              "data_type": "DECIMAL(12,2)",
+              "logical_column_id": "LC_HR_FACT_PAYROLL_BONUS_AMT",
+              "display_order": 5,
+              "is_measure": true
+            },
+            {
+              "presentation_column_id": "PC_HR_FACT_PAYROLL_OT_HOURS",
+              "presentation_table_id": "PT_FACT_PAYROLL_HR",
+              "name": "Overtime Hours",
+              "description": "Presentation column Overtime Hours",
+              "data_type": "DECIMAL(6,2)",
+              "logical_column_id": "LC_HR_FACT_PAYROLL_OT_HOURS",
+              "display_order": 6,
+              "is_measure": true
+            }
+          ]
+        },
+        {
+          "presentation_table_id": "PT_DIM_EMPLOYEE_HR",
+          "subject_area_id": "SA_HR",
+          "name": "Dim Employee Details",
+          "description": "Presentation dimension table Dim Employee Details",
+          "display_order": 2,
+          "presentation_columns": [
+            {
+              "presentation_column_id": "PC_HR_DIM_EMPLOYEE_EMPLOYEE_ID",
+              "presentation_table_id": "PT_DIM_EMPLOYEE_HR",
+              "name": "Employee ID",
+              "description": "Presentation column Employee ID",
+              "data_type": "INTEGER",
+              "logical_column_id": "LC_HR_DIM_EMPLOYEE_EMPLOYEE_ID",
+              "display_order": 1,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_HR_DIM_EMPLOYEE_EMP_NAME",
+              "presentation_table_id": "PT_DIM_EMPLOYEE_HR",
+              "name": "Employee Name",
+              "description": "Presentation column Employee Name",
+              "data_type": "VARCHAR(100)",
+              "logical_column_id": "LC_HR_DIM_EMPLOYEE_EMP_NAME",
+              "display_order": 2,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_HR_DIM_EMPLOYEE_HIRE_DATE",
+              "presentation_table_id": "PT_DIM_EMPLOYEE_HR",
+              "name": "Hire Date",
+              "description": "Presentation column Hire Date",
+              "data_type": "DATE",
+              "logical_column_id": "LC_HR_DIM_EMPLOYEE_HIRE_DATE",
+              "display_order": 3,
+              "is_measure": false
+            },
+            {
+              "presentation_column_id": "PC_HR_DIM_EMPLOYEE_TERM_DATE",
+              "presentation_table_id": "PT_DIM_EMPLOYEE_HR",
+              "name": "Termination Date",
+              "description": "Presentation column Termination Date",
+              "data_type": "DATE",
+              "logical_column_id": "LC_HR_DIM_EMPLOYEE_TERM_DATE",
+              "display_order": 4,
+              "is_measure": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "physical_tables": [
+    {
+      "physical_table_id": "PHY_FACT_SALES",
+      "physical_database_id": "PDB_ORACLE_DW",
+      "schema_name": "ACME_DW",
+      "name": "FACT_SALES",
+      "alias_name": "A_FACT_SALES",
+      "description": "Physical data warehouse table FACT_SALES",
+      "table_type": "TABLE",
+      "physical_columns": [
+        {
+          "physical_column_id": "PHYC_FACT_SALES_SALES_ID",
+          "physical_table_id": "PHY_FACT_SALES",
+          "name": "SALES_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column SALES_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_SALES_ORDER_ID",
+          "physical_table_id": "PHY_FACT_SALES",
+          "name": "ORDER_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column ORDER_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_SALES_CUSTOMER_ID",
+          "physical_table_id": "PHY_FACT_SALES",
+          "name": "CUSTOMER_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column CUSTOMER_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_SALES_PRODUCT_ID",
+          "physical_table_id": "PHY_FACT_SALES",
+          "name": "PRODUCT_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column PRODUCT_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_SALES_DATE_ID",
+          "physical_table_id": "PHY_FACT_SALES",
+          "name": "DATE_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column DATE_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_SALES_EMPLOYEE_ID",
+          "physical_table_id": "PHY_FACT_SALES",
+          "name": "EMPLOYEE_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column EMPLOYEE_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_SALES_GROSS_AMOUNT",
+          "physical_table_id": "PHY_FACT_SALES",
+          "name": "GROSS_AMOUNT",
+          "data_type": "DECIMAL(15,2)",
+          "nullable": true,
+          "description": "Source physical column GROSS_AMOUNT"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_SALES_DISCOUNT_AMOUNT",
+          "physical_table_id": "PHY_FACT_SALES",
+          "name": "DISCOUNT_AMOUNT",
+          "data_type": "DECIMAL(15,2)",
+          "nullable": true,
+          "description": "Source physical column DISCOUNT_AMOUNT"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_SALES_NET_AMOUNT",
+          "physical_table_id": "PHY_FACT_SALES",
+          "name": "NET_AMOUNT",
+          "data_type": "DECIMAL(15,2)",
+          "nullable": true,
+          "description": "Source physical column NET_AMOUNT"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_SALES_COST_AMOUNT",
+          "physical_table_id": "PHY_FACT_SALES",
+          "name": "COST_AMOUNT",
+          "data_type": "DECIMAL(15,2)",
+          "nullable": true,
+          "description": "Source physical column COST_AMOUNT"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_SALES_GROSS_PROFIT",
+          "physical_table_id": "PHY_FACT_SALES",
+          "name": "GROSS_PROFIT",
+          "data_type": "DECIMAL(15,2)",
+          "nullable": true,
+          "description": "Source physical column GROSS_PROFIT"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_SALES_MARGIN_PCT",
+          "physical_table_id": "PHY_FACT_SALES",
+          "name": "MARGIN_PCT",
+          "data_type": "DECIMAL(5,2)",
+          "nullable": true,
+          "description": "Source physical column MARGIN_PCT"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_SALES_QTY_SOLD",
+          "physical_table_id": "PHY_FACT_SALES",
+          "name": "QTY_SOLD",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Source physical column QTY_SOLD"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_SALES_ORDER_COUNT",
+          "physical_table_id": "PHY_FACT_SALES",
+          "name": "ORDER_COUNT",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Source physical column ORDER_COUNT"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_SALES_AVG_ORDER_VAL",
+          "physical_table_id": "PHY_FACT_SALES",
+          "name": "AVG_ORDER_VAL",
+          "data_type": "DECIMAL(15,2)",
+          "nullable": true,
+          "description": "Source physical column AVG_ORDER_VAL"
+        }
+      ]
+    },
+    {
+      "physical_table_id": "PHY_FACT_ORDERS",
+      "physical_database_id": "PDB_ORACLE_DW",
+      "schema_name": "ACME_DW",
+      "name": "FACT_ORDERS",
+      "alias_name": "A_FACT_ORDERS",
+      "description": "Physical data warehouse table FACT_ORDERS",
+      "table_type": "TABLE",
+      "physical_columns": [
+        {
+          "physical_column_id": "PHYC_FACT_ORDERS_ORDER_KEY",
+          "physical_table_id": "PHY_FACT_ORDERS",
+          "name": "ORDER_KEY",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column ORDER_KEY"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_ORDERS_CUSTOMER_KEY",
+          "physical_table_id": "PHY_FACT_ORDERS",
+          "name": "CUSTOMER_KEY",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column CUSTOMER_KEY"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_ORDERS_ORDER_DATE_KEY",
+          "physical_table_id": "PHY_FACT_ORDERS",
+          "name": "ORDER_DATE_KEY",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column ORDER_DATE_KEY"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_ORDERS_TOTAL_AMOUNT",
+          "physical_table_id": "PHY_FACT_ORDERS",
+          "name": "TOTAL_AMOUNT",
+          "data_type": "DECIMAL(15,2)",
+          "nullable": true,
+          "description": "Source physical column TOTAL_AMOUNT"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_ORDERS_FREIGHT_COST",
+          "physical_table_id": "PHY_FACT_ORDERS",
+          "name": "FREIGHT_COST",
+          "data_type": "DECIMAL(10,2)",
+          "nullable": true,
+          "description": "Source physical column FREIGHT_COST"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_ORDERS_TAX_AMOUNT",
+          "physical_table_id": "PHY_FACT_ORDERS",
+          "name": "TAX_AMOUNT",
+          "data_type": "DECIMAL(10,2)",
+          "nullable": true,
+          "description": "Source physical column TAX_AMOUNT"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_ORDERS_FULFILLMENT_DAYS",
+          "physical_table_id": "PHY_FACT_ORDERS",
+          "name": "FULFILLMENT_DAYS",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Source physical column FULFILLMENT_DAYS"
+        }
+      ]
+    },
+    {
+      "physical_table_id": "PHY_FACT_LEGACY_SALES",
+      "physical_database_id": "PDB_ORACLE_DW",
+      "schema_name": "ACME_DW",
+      "name": "FACT_LEGACY_SALES",
+      "alias_name": "A_FACT_LEGACY_SALES",
+      "description": "Physical data warehouse table FACT_LEGACY_SALES",
+      "table_type": "TABLE",
+      "physical_columns": [
+        {
+          "physical_column_id": "PHYC_FACT_LEGACY_SALES_LEGACY_ID",
+          "physical_table_id": "PHY_FACT_LEGACY_SALES",
+          "name": "LEGACY_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column LEGACY_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_LEGACY_SALES_LEGACY_AMT",
+          "physical_table_id": "PHY_FACT_LEGACY_SALES",
+          "name": "LEGACY_AMT",
+          "data_type": "DECIMAL(15,2)",
+          "nullable": true,
+          "description": "Source physical column LEGACY_AMT"
+        }
+      ]
+    },
+    {
+      "physical_table_id": "PHY_DIM_CUSTOMER",
+      "physical_database_id": "PDB_ORACLE_DW",
+      "schema_name": "ACME_DW",
+      "name": "DIM_CUSTOMER",
+      "alias_name": "A_DIM_CUSTOMER",
+      "description": "Physical dimension table DIM_CUSTOMER",
+      "table_type": "TABLE",
+      "physical_columns": [
+        {
+          "physical_column_id": "PHYC_DIM_CUSTOMER_CUSTOMER_ID",
+          "physical_table_id": "PHY_DIM_CUSTOMER",
+          "name": "CUSTOMER_ID",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Physical column CUSTOMER_ID"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_CUSTOMER_CUST_NAME",
+          "physical_table_id": "PHY_DIM_CUSTOMER",
+          "name": "CUST_NAME",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Physical column CUST_NAME"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_CUSTOMER_SEGMENT",
+          "physical_table_id": "PHY_DIM_CUSTOMER",
+          "name": "SEGMENT",
+          "data_type": "VARCHAR(50)",
+          "nullable": true,
+          "description": "Physical column SEGMENT"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_CUSTOMER_REGION",
+          "physical_table_id": "PHY_DIM_CUSTOMER",
+          "name": "REGION",
+          "data_type": "VARCHAR(50)",
+          "nullable": true,
+          "description": "Physical column REGION"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_CUSTOMER_COUNTRY",
+          "physical_table_id": "PHY_DIM_CUSTOMER",
+          "name": "COUNTRY",
+          "data_type": "VARCHAR(50)",
+          "nullable": true,
+          "description": "Physical column COUNTRY"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_CUSTOMER_CREDIT_LIMIT",
+          "physical_table_id": "PHY_DIM_CUSTOMER",
+          "name": "CREDIT_LIMIT",
+          "data_type": "DECIMAL(12,2)",
+          "nullable": true,
+          "description": "Physical column CREDIT_LIMIT"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_CUSTOMER_STATUS",
+          "physical_table_id": "PHY_DIM_CUSTOMER",
+          "name": "STATUS",
+          "data_type": "VARCHAR(20)",
+          "nullable": true,
+          "description": "Physical column STATUS"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_CUSTOMER_EMAIL_DOMAIN",
+          "physical_table_id": "PHY_DIM_CUSTOMER",
+          "name": "EMAIL_DOMAIN",
+          "data_type": "VARCHAR(50)",
+          "nullable": true,
+          "description": "Physical column EMAIL_DOMAIN"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_CUSTOMER_INDUSTRY",
+          "physical_table_id": "PHY_DIM_CUSTOMER",
+          "name": "INDUSTRY",
+          "data_type": "VARCHAR(50)",
+          "nullable": true,
+          "description": "Physical column INDUSTRY"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_CUSTOMER_TIER_LEVEL",
+          "physical_table_id": "PHY_DIM_CUSTOMER",
+          "name": "TIER_LEVEL",
+          "data_type": "VARCHAR(20)",
+          "nullable": true,
+          "description": "Physical column TIER_LEVEL"
+        }
+      ]
+    },
+    {
+      "physical_table_id": "PHY_DIM_PRODUCT",
+      "physical_database_id": "PDB_ORACLE_DW",
+      "schema_name": "ACME_DW",
+      "name": "DIM_PRODUCT",
+      "alias_name": "A_DIM_PRODUCT",
+      "description": "Physical dimension table DIM_PRODUCT",
+      "table_type": "TABLE",
+      "physical_columns": [
+        {
+          "physical_column_id": "PHYC_DIM_PRODUCT_PRODUCT_ID",
+          "physical_table_id": "PHY_DIM_PRODUCT",
+          "name": "PRODUCT_ID",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Physical column PRODUCT_ID"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_PRODUCT_PROD_NAME",
+          "physical_table_id": "PHY_DIM_PRODUCT",
+          "name": "PROD_NAME",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Physical column PROD_NAME"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_PRODUCT_CATEGORY",
+          "physical_table_id": "PHY_DIM_PRODUCT",
+          "name": "CATEGORY",
+          "data_type": "VARCHAR(50)",
+          "nullable": true,
+          "description": "Physical column CATEGORY"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_PRODUCT_SUBCATEGORY",
+          "physical_table_id": "PHY_DIM_PRODUCT",
+          "name": "SUBCATEGORY",
+          "data_type": "VARCHAR(50)",
+          "nullable": true,
+          "description": "Physical column SUBCATEGORY"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_PRODUCT_BRAND",
+          "physical_table_id": "PHY_DIM_PRODUCT",
+          "name": "BRAND",
+          "data_type": "VARCHAR(50)",
+          "nullable": true,
+          "description": "Physical column BRAND"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_PRODUCT_LIST_PRICE",
+          "physical_table_id": "PHY_DIM_PRODUCT",
+          "name": "LIST_PRICE",
+          "data_type": "DECIMAL(10,2)",
+          "nullable": true,
+          "description": "Physical column LIST_PRICE"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_PRODUCT_UNIT_COST",
+          "physical_table_id": "PHY_DIM_PRODUCT",
+          "name": "UNIT_COST",
+          "data_type": "DECIMAL(10,2)",
+          "nullable": true,
+          "description": "Physical column UNIT_COST"
+        }
+      ]
+    },
+    {
+      "physical_table_id": "PHY_DIM_DATE",
+      "physical_database_id": "PDB_ORACLE_DW",
+      "schema_name": "ACME_DW",
+      "name": "DIM_DATE",
+      "alias_name": "A_DIM_DATE",
+      "description": "Physical dimension table DIM_DATE",
+      "table_type": "TABLE",
+      "physical_columns": [
+        {
+          "physical_column_id": "PHYC_DIM_DATE_DATE_ID",
+          "physical_table_id": "PHY_DIM_DATE",
+          "name": "DATE_ID",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Physical column DATE_ID"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_DATE_FULL_DATE",
+          "physical_table_id": "PHY_DIM_DATE",
+          "name": "FULL_DATE",
+          "data_type": "DATE",
+          "nullable": true,
+          "description": "Physical column FULL_DATE"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_DATE_YEAR_NUM",
+          "physical_table_id": "PHY_DIM_DATE",
+          "name": "YEAR_NUM",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Physical column YEAR_NUM"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_DATE_QUARTER_NAME",
+          "physical_table_id": "PHY_DIM_DATE",
+          "name": "QUARTER_NAME",
+          "data_type": "VARCHAR(10)",
+          "nullable": true,
+          "description": "Physical column QUARTER_NAME"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_DATE_MONTH_NAME",
+          "physical_table_id": "PHY_DIM_DATE",
+          "name": "MONTH_NAME",
+          "data_type": "VARCHAR(20)",
+          "nullable": true,
+          "description": "Physical column MONTH_NAME"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_DATE_MONTH_NUM",
+          "physical_table_id": "PHY_DIM_DATE",
+          "name": "MONTH_NUM",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Physical column MONTH_NUM"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_DATE_DAY_NAME",
+          "physical_table_id": "PHY_DIM_DATE",
+          "name": "DAY_NAME",
+          "data_type": "VARCHAR(15)",
+          "nullable": true,
+          "description": "Physical column DAY_NAME"
+        }
+      ]
+    },
+    {
+      "physical_table_id": "PHY_DIM_EMPLOYEE",
+      "physical_database_id": "PDB_ORACLE_DW",
+      "schema_name": "ACME_DW",
+      "name": "DIM_EMPLOYEE",
+      "alias_name": "A_DIM_EMPLOYEE",
+      "description": "Physical dimension table DIM_EMPLOYEE",
+      "table_type": "TABLE",
+      "physical_columns": [
+        {
+          "physical_column_id": "PHYC_DIM_EMPLOYEE_EMPLOYEE_ID",
+          "physical_table_id": "PHY_DIM_EMPLOYEE",
+          "name": "EMPLOYEE_ID",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Physical column EMPLOYEE_ID"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_EMPLOYEE_EMP_NAME",
+          "physical_table_id": "PHY_DIM_EMPLOYEE",
+          "name": "EMP_NAME",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Physical column EMP_NAME"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_EMPLOYEE_JOB_TITLE",
+          "physical_table_id": "PHY_DIM_EMPLOYEE",
+          "name": "JOB_TITLE",
+          "data_type": "VARCHAR(50)",
+          "nullable": true,
+          "description": "Physical column JOB_TITLE"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_EMPLOYEE_DEPT_NAME",
+          "physical_table_id": "PHY_DIM_EMPLOYEE",
+          "name": "DEPT_NAME",
+          "data_type": "VARCHAR(50)",
+          "nullable": true,
+          "description": "Physical column DEPT_NAME"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_EMPLOYEE_SALES_REGION",
+          "physical_table_id": "PHY_DIM_EMPLOYEE",
+          "name": "SALES_REGION",
+          "data_type": "VARCHAR(50)",
+          "nullable": true,
+          "description": "Physical column SALES_REGION"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_EMPLOYEE_HIRE_DATE",
+          "physical_table_id": "PHY_DIM_EMPLOYEE",
+          "name": "HIRE_DATE",
+          "data_type": "DATE",
+          "nullable": true,
+          "description": "Physical column HIRE_DATE"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_EMPLOYEE_TERM_DATE",
+          "physical_table_id": "PHY_DIM_EMPLOYEE",
+          "name": "TERM_DATE",
+          "data_type": "DATE",
+          "nullable": true,
+          "description": "Physical column TERM_DATE"
+        }
+      ]
+    },
+    {
+      "physical_table_id": "PHY_FACT_PAYMENTS",
+      "physical_database_id": "PDB_ORACLE_DW",
+      "schema_name": "ACME_DW",
+      "name": "FACT_PAYMENTS",
+      "alias_name": "A_FACT_PAYMENTS",
+      "description": "Physical data warehouse table FACT_PAYMENTS",
+      "table_type": "TABLE",
+      "physical_columns": [
+        {
+          "physical_column_id": "PHYC_FACT_PAYMENTS_PAYMENT_ID",
+          "physical_table_id": "PHY_FACT_PAYMENTS",
+          "name": "PAYMENT_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column PAYMENT_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_PAYMENTS_ACCOUNT_ID",
+          "physical_table_id": "PHY_FACT_PAYMENTS",
+          "name": "ACCOUNT_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column ACCOUNT_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_PAYMENTS_DATE_ID",
+          "physical_table_id": "PHY_FACT_PAYMENTS",
+          "name": "DATE_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column DATE_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_PAYMENTS_PAYMENT_AMOUNT",
+          "physical_table_id": "PHY_FACT_PAYMENTS",
+          "name": "PAYMENT_AMOUNT",
+          "data_type": "DECIMAL(15,2)",
+          "nullable": true,
+          "description": "Source physical column PAYMENT_AMOUNT"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_PAYMENTS_DISCOUNT_TAKEN",
+          "physical_table_id": "PHY_FACT_PAYMENTS",
+          "name": "DISCOUNT_TAKEN",
+          "data_type": "DECIMAL(10,2)",
+          "nullable": true,
+          "description": "Source physical column DISCOUNT_TAKEN"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_PAYMENTS_LATE_FEE",
+          "physical_table_id": "PHY_FACT_PAYMENTS",
+          "name": "LATE_FEE",
+          "data_type": "DECIMAL(10,2)",
+          "nullable": true,
+          "description": "Source physical column LATE_FEE"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_PAYMENTS_PROC_DAYS",
+          "physical_table_id": "PHY_FACT_PAYMENTS",
+          "name": "PROC_DAYS",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Source physical column PROC_DAYS"
+        }
+      ]
+    },
+    {
+      "physical_table_id": "PHY_FACT_GL_BALANCES",
+      "physical_database_id": "PDB_ORACLE_DW",
+      "schema_name": "ACME_DW",
+      "name": "FACT_GL_BALANCES",
+      "alias_name": "A_FACT_GL_BALANCES",
+      "description": "Physical data warehouse table FACT_GL_BALANCES",
+      "table_type": "TABLE",
+      "physical_columns": [
+        {
+          "physical_column_id": "PHYC_FACT_GL_BALANCES_GL_ID",
+          "physical_table_id": "PHY_FACT_GL_BALANCES",
+          "name": "GL_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column GL_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_GL_BALANCES_ACCOUNT_ID",
+          "physical_table_id": "PHY_FACT_GL_BALANCES",
+          "name": "ACCOUNT_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column ACCOUNT_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_GL_BALANCES_DATE_ID",
+          "physical_table_id": "PHY_FACT_GL_BALANCES",
+          "name": "DATE_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column DATE_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_GL_BALANCES_DEBIT_AMT",
+          "physical_table_id": "PHY_FACT_GL_BALANCES",
+          "name": "DEBIT_AMT",
+          "data_type": "DECIMAL(15,2)",
+          "nullable": true,
+          "description": "Source physical column DEBIT_AMT"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_GL_BALANCES_CREDIT_AMT",
+          "physical_table_id": "PHY_FACT_GL_BALANCES",
+          "name": "CREDIT_AMT",
+          "data_type": "DECIMAL(15,2)",
+          "nullable": true,
+          "description": "Source physical column CREDIT_AMT"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_GL_BALANCES_NET_BAL",
+          "physical_table_id": "PHY_FACT_GL_BALANCES",
+          "name": "NET_BAL",
+          "data_type": "DECIMAL(15,2)",
+          "nullable": true,
+          "description": "Source physical column NET_BAL"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_GL_BALANCES_BUDGET_AMT",
+          "physical_table_id": "PHY_FACT_GL_BALANCES",
+          "name": "BUDGET_AMT",
+          "data_type": "DECIMAL(15,2)",
+          "nullable": true,
+          "description": "Source physical column BUDGET_AMT"
+        }
+      ]
+    },
+    {
+      "physical_table_id": "PHY_DIM_GL_ACCOUNT",
+      "physical_database_id": "PDB_ORACLE_DW",
+      "schema_name": "ACME_DW",
+      "name": "DIM_GL_ACCOUNT",
+      "alias_name": "A_DIM_GL_ACCOUNT",
+      "description": "Physical dimension table DIM_GL_ACCOUNT",
+      "table_type": "TABLE",
+      "physical_columns": [
+        {
+          "physical_column_id": "PHYC_DIM_GL_ACCOUNT_ACCOUNT_ID",
+          "physical_table_id": "PHY_DIM_GL_ACCOUNT",
+          "name": "ACCOUNT_ID",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Physical column ACCOUNT_ID"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_GL_ACCOUNT_ACCOUNT_NUM",
+          "physical_table_id": "PHY_DIM_GL_ACCOUNT",
+          "name": "ACCOUNT_NUM",
+          "data_type": "VARCHAR(30)",
+          "nullable": true,
+          "description": "Physical column ACCOUNT_NUM"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_GL_ACCOUNT_ACCOUNT_NAME",
+          "physical_table_id": "PHY_DIM_GL_ACCOUNT",
+          "name": "ACCOUNT_NAME",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Physical column ACCOUNT_NAME"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_GL_ACCOUNT_ACCOUNT_TYPE",
+          "physical_table_id": "PHY_DIM_GL_ACCOUNT",
+          "name": "ACCOUNT_TYPE",
+          "data_type": "VARCHAR(30)",
+          "nullable": true,
+          "description": "Physical column ACCOUNT_TYPE"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_GL_ACCOUNT_FS_LINE",
+          "physical_table_id": "PHY_DIM_GL_ACCOUNT",
+          "name": "FS_LINE",
+          "data_type": "VARCHAR(50)",
+          "nullable": true,
+          "description": "Physical column FS_LINE"
+        }
+      ]
+    },
+    {
+      "physical_table_id": "PHY_FACT_CUSTOMER_METRICS",
+      "physical_database_id": "PDB_ORACLE_DW",
+      "schema_name": "ACME_DW",
+      "name": "FACT_CUSTOMER_METRICS",
+      "alias_name": "A_FACT_CUSTOMER_METRICS",
+      "description": "Physical data warehouse table FACT_CUSTOMER_METRICS",
+      "table_type": "TABLE",
+      "physical_columns": [
+        {
+          "physical_column_id": "PHYC_FACT_CUSTOMER_METRICS_METRIC_ID",
+          "physical_table_id": "PHY_FACT_CUSTOMER_METRICS",
+          "name": "METRIC_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column METRIC_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_CUSTOMER_METRICS_CUSTOMER_ID",
+          "physical_table_id": "PHY_FACT_CUSTOMER_METRICS",
+          "name": "CUSTOMER_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column CUSTOMER_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_CUSTOMER_METRICS_DATE_ID",
+          "physical_table_id": "PHY_FACT_CUSTOMER_METRICS",
+          "name": "DATE_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column DATE_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_CUSTOMER_METRICS_LIFETIME_VAL",
+          "physical_table_id": "PHY_FACT_CUSTOMER_METRICS",
+          "name": "LIFETIME_VAL",
+          "data_type": "DECIMAL(15,2)",
+          "nullable": true,
+          "description": "Source physical column LIFETIME_VAL"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_CUSTOMER_METRICS_TICKET_COUNT",
+          "physical_table_id": "PHY_FACT_CUSTOMER_METRICS",
+          "name": "TICKET_COUNT",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Source physical column TICKET_COUNT"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_CUSTOMER_METRICS_CSAT_SCORE",
+          "physical_table_id": "PHY_FACT_CUSTOMER_METRICS",
+          "name": "CSAT_SCORE",
+          "data_type": "DECIMAL(3,2)",
+          "nullable": true,
+          "description": "Source physical column CSAT_SCORE"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_CUSTOMER_METRICS_CHURN_RISK",
+          "physical_table_id": "PHY_FACT_CUSTOMER_METRICS",
+          "name": "CHURN_RISK",
+          "data_type": "DECIMAL(5,2)",
+          "nullable": true,
+          "description": "Source physical column CHURN_RISK"
+        }
+      ]
+    },
+    {
+      "physical_table_id": "PHY_FACT_INVENTORY",
+      "physical_database_id": "PDB_ORACLE_DW",
+      "schema_name": "ACME_DW",
+      "name": "FACT_INVENTORY",
+      "alias_name": "A_FACT_INVENTORY",
+      "description": "Physical data warehouse table FACT_INVENTORY",
+      "table_type": "TABLE",
+      "physical_columns": [
+        {
+          "physical_column_id": "PHYC_FACT_INVENTORY_SNAPSHOT_ID",
+          "physical_table_id": "PHY_FACT_INVENTORY",
+          "name": "SNAPSHOT_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column SNAPSHOT_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_INVENTORY_PRODUCT_ID",
+          "physical_table_id": "PHY_FACT_INVENTORY",
+          "name": "PRODUCT_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column PRODUCT_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_INVENTORY_SUPPLIER_ID",
+          "physical_table_id": "PHY_FACT_INVENTORY",
+          "name": "SUPPLIER_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column SUPPLIER_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_INVENTORY_DATE_ID",
+          "physical_table_id": "PHY_FACT_INVENTORY",
+          "name": "DATE_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column DATE_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_INVENTORY_QTY_ON_HAND",
+          "physical_table_id": "PHY_FACT_INVENTORY",
+          "name": "QTY_ON_HAND",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Source physical column QTY_ON_HAND"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_INVENTORY_QTY_ON_ORDER",
+          "physical_table_id": "PHY_FACT_INVENTORY",
+          "name": "QTY_ON_ORDER",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Source physical column QTY_ON_ORDER"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_INVENTORY_INV_VAL",
+          "physical_table_id": "PHY_FACT_INVENTORY",
+          "name": "INV_VAL",
+          "data_type": "DECIMAL(15,2)",
+          "nullable": true,
+          "description": "Source physical column INV_VAL"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_INVENTORY_STOCKOUT_DAYS",
+          "physical_table_id": "PHY_FACT_INVENTORY",
+          "name": "STOCKOUT_DAYS",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Source physical column STOCKOUT_DAYS"
+        }
+      ]
+    },
+    {
+      "physical_table_id": "PHY_DIM_SUPPLIER",
+      "physical_database_id": "PDB_ORACLE_DW",
+      "schema_name": "ACME_DW",
+      "name": "DIM_SUPPLIER",
+      "alias_name": "A_DIM_SUPPLIER",
+      "description": "Physical dimension table DIM_SUPPLIER",
+      "table_type": "TABLE",
+      "physical_columns": [
+        {
+          "physical_column_id": "PHYC_DIM_SUPPLIER_SUPPLIER_ID",
+          "physical_table_id": "PHY_DIM_SUPPLIER",
+          "name": "SUPPLIER_ID",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Physical column SUPPLIER_ID"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_SUPPLIER_SUPP_NAME",
+          "physical_table_id": "PHY_DIM_SUPPLIER",
+          "name": "SUPP_NAME",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Physical column SUPP_NAME"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_SUPPLIER_RATING",
+          "physical_table_id": "PHY_DIM_SUPPLIER",
+          "name": "RATING",
+          "data_type": "VARCHAR(10)",
+          "nullable": true,
+          "description": "Physical column RATING"
+        },
+        {
+          "physical_column_id": "PHYC_DIM_SUPPLIER_LEAD_TIME_DAYS",
+          "physical_table_id": "PHY_DIM_SUPPLIER",
+          "name": "LEAD_TIME_DAYS",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Physical column LEAD_TIME_DAYS"
+        }
+      ]
+    },
+    {
+      "physical_table_id": "PHY_FACT_PAYROLL",
+      "physical_database_id": "PDB_ORACLE_DW",
+      "schema_name": "ACME_DW",
+      "name": "FACT_PAYROLL",
+      "alias_name": "A_FACT_PAYROLL",
+      "description": "Physical data warehouse table FACT_PAYROLL",
+      "table_type": "TABLE",
+      "physical_columns": [
+        {
+          "physical_column_id": "PHYC_FACT_PAYROLL_PAYROLL_ID",
+          "physical_table_id": "PHY_FACT_PAYROLL",
+          "name": "PAYROLL_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column PAYROLL_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_PAYROLL_EMPLOYEE_ID",
+          "physical_table_id": "PHY_FACT_PAYROLL",
+          "name": "EMPLOYEE_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column EMPLOYEE_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_PAYROLL_DATE_ID",
+          "physical_table_id": "PHY_FACT_PAYROLL",
+          "name": "DATE_ID",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Source physical column DATE_ID"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_PAYROLL_BASE_SALARY",
+          "physical_table_id": "PHY_FACT_PAYROLL",
+          "name": "BASE_SALARY",
+          "data_type": "DECIMAL(12,2)",
+          "nullable": true,
+          "description": "Source physical column BASE_SALARY"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_PAYROLL_BONUS_AMT",
+          "physical_table_id": "PHY_FACT_PAYROLL",
+          "name": "BONUS_AMT",
+          "data_type": "DECIMAL(12,2)",
+          "nullable": true,
+          "description": "Source physical column BONUS_AMT"
+        },
+        {
+          "physical_column_id": "PHYC_FACT_PAYROLL_OT_HOURS",
+          "physical_table_id": "PHY_FACT_PAYROLL",
+          "name": "OT_HOURS",
+          "data_type": "DECIMAL(6,2)",
+          "nullable": true,
+          "description": "Source physical column OT_HOURS"
+        }
+      ]
+    }
+  ],
+  "logical_joins": []
+}
